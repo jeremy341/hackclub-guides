@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#338eda"/><stop offset="1" stop-color="#1f6fb5"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" opacity="0.16"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<rect width="800" height="450" fill="url(#d)"/>
+<path transform="translate(49 396) rotate(6)" d="M0 -43.888888888888886L39.5 24.6875L-39.5 24.6875Z" fill="#ffffff" stroke="#ffffff" stroke-width="9.875" stroke-linejoin="round" opacity="0.11"/>
+<circle transform="translate(747 380) rotate(69)" r="59.583333333333336" fill="none" stroke="#ffffff" stroke-width="20.428571428571427" opacity="0.17"/>
+<rect transform="translate(38 146) rotate(36)" x="-97.85714285714286" y="-27.4" width="191.79999999999998" height="54.8" rx="27.4" fill="#5bc0de" opacity="0.9"/>
+<rect transform="translate(751 206) rotate(15)" x="-62.5" y="-62.5" width="125" height="125" rx="25" fill="#ffffff" opacity="0.22"/>
+<circle transform="translate(136 299) rotate(48)" r="71" fill="#ffffff" opacity="0.12"/>
+<circle cx="406" cy="235" r="86" fill="#000" opacity="0.12"/>
+<circle cx="400" cy="225" r="86" fill="#fff"/>
+<svg x="354" y="179" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="92" height="92" fill="none" overflow="visible" style="color:#338eda"><g data-l="all"><g data-l="ring"><path d="M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="west"><path d="M12 2.75A4.6 9.25 0 0 0 12 21.25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="east"><path d="M12 2.75A4.6 9.25 0 0 1 12 21.25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="equator"><path d="M2.75 12L21.25 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="back" opacity="0"><path d="M12 2.75A8.993 9.25 0 0 0 12 21.25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g></g></svg>
+</svg>

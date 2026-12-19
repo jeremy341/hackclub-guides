@@ -1,0 +1,338 @@
+{
+  "count": 37,
+  "programs": [
+    {
+      "slug": "advent",
+      "name": "Advent",
+      "description": "A new mission and guide every day from 15 to 25 December.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/advent/",
+      "site": "https://advent.hackclub.com"
+    },
+    {
+      "slug": "bashed",
+      "name": "Bashed",
+      "description": "Write shell scripts, beat challenges and earn loot.",
+      "status": "running",
+      "guides": 3,
+      "url": "https://hackclub-guides.vercel.app/ysws/bashed/",
+      "site": "https://bashed.hackclub.com"
+    },
+    {
+      "slug": "battletown",
+      "name": "Battletown",
+      "description": "Make projects, fight bosses and get loot.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/battletown/",
+      "site": "https://battletown.hackclub.com"
+    },
+    {
+      "slug": "castoff",
+      "name": "Castoff",
+      "description": "Build a beginner rhythm game and publish it on itch.io.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/castoff/",
+      "site": "https://castoff.hackclub.com"
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "description": "Make projects, earn shells and camp out on a beach in Australia.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/coral/",
+      "site": "https://coral.hackclub.com"
+    },
+    {
+      "slug": "cupid",
+      "name": "Cupid",
+      "description": "Build LÖVE games in a web editor and earn prizes.",
+      "status": "running",
+      "guides": 1,
+      "url": "https://hackclub-guides.vercel.app/ysws/cupid/",
+      "site": "https://cupid.hackclub.com"
+    },
+    {
+      "slug": "embassy",
+      "name": "Embassy",
+      "description": "Earn a custom Hack Club passport and ID to bring to events.",
+      "status": "running",
+      "guides": 1,
+      "url": "https://hackclub-guides.vercel.app/ysws/embassy/",
+      "site": "https://embassy.hackclub.com"
+    },
+    {
+      "slug": "explorables",
+      "name": "Explorables Challenge",
+      "description": "Make an explorable explanation and win prizes, with a hackathon in San Francisco for the top 50.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/explorables/",
+      "site": "https://explorables.hackclub.com"
+    },
+    {
+      "slug": "fabricate",
+      "name": "Fabricate",
+      "description": "Design a hardware project and we will pay for it.",
+      "status": "running",
+      "guides": 1,
+      "url": "https://hackclub-guides.vercel.app/ysws/fabricate/",
+      "site": "https://fabricate.hackclub.com"
+    },
+    {
+      "slug": "folktale",
+      "name": "Folktale",
+      "description": "Learn Python, make a game and get free stickers.",
+      "status": "running",
+      "guides": 1,
+      "url": "https://hackclub-guides.vercel.app/ysws/folktale/",
+      "site": "https://folktale.hackclub.com"
+    },
+    {
+      "slug": "forge",
+      "name": "Forge",
+      "description": "Design and build hardware projects, get funding and a ticket to Hackaday Supercon.",
+      "status": "running",
+      "guides": 9,
+      "url": "https://hackclub-guides.vercel.app/ysws/forge/",
+      "site": "https://forge.hackclub.com"
+    },
+    {
+      "slug": "hackcraft",
+      "name": "Hackcraft",
+      "description": "Create a Minecraft mod and earn a free copy of the game and server hosting.",
+      "status": "running",
+      "guides": 1,
+      "url": "https://hackclub-guides.vercel.app/ysws/hackcraft/",
+      "site": "https://hackcraft.hackclub.com"
+    },
+    {
+      "slug": "haggle",
+      "name": "Haggle",
+      "description": "Haggle runs from 18 November 2026 to 15 January 2027. Its guide shows how to catch fraud with machine learning.",
+      "status": "running",
+      "guides": 1,
+      "url": "https://hackclub-guides.vercel.app/ysws/haggle/",
+      "site": "https://haggle.hackclub.com"
+    },
+    {
+      "slug": "hideout",
+      "name": "Hideout",
+      "description": "Ship a software project, then spend a week finding bugs in other people's.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/hideout/",
+      "site": "https://hideout.hackclub.com"
+    },
+    {
+      "slug": "mipmap",
+      "name": "Mipmap",
+      "description": "Make a game without an engine and earn prizes down your tech tree.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/mipmap/",
+      "site": "https://mipmap.hackclub.com"
+    },
+    {
+      "slug": "phantom",
+      "name": "Phantom",
+      "description": "An escape room hackathon for teens in Philadelphia, from 12 to 14 February 2027. Build for 50 hours to earn an invite.",
+      "status": "running",
+      "guides": 4,
+      "url": "https://hackclub-guides.vercel.app/ysws/phantom/",
+      "site": "https://phantom.hackclub.com"
+    },
+    {
+      "slug": "shredder",
+      "name": "Shredder",
+      "description": "Make rhythm games and play other people's.",
+      "status": "running",
+      "guides": 3,
+      "url": "https://hackclub-guides.vercel.app/ysws/shredder/",
+      "site": "https://shredder.hackclub.com"
+    },
+    {
+      "slug": "sprig",
+      "name": "Sprig",
+      "description": "Build a JavaScript game and play it on your own Sprig console.",
+      "status": "running",
+      "guides": 1,
+      "url": "https://hackclub-guides.vercel.app/ysws/sprig/",
+      "site": "https://sprig.hackclub.com"
+    },
+    {
+      "slug": "storyboard",
+      "name": "Storyboard",
+      "description": "Work on a visual novel and earn prizes.",
+      "status": "running",
+      "guides": 3,
+      "url": "https://hackclub-guides.vercel.app/ysws/storyboard/",
+      "site": "https://storyboard.hackclub.com"
+    },
+    {
+      "slug": "syscall",
+      "name": "Syscall",
+      "description": "Your first step into systems programming.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/syscall/",
+      "site": "https://syscall.hackclub.com"
+    },
+    {
+      "slug": "torque",
+      "name": "Torque",
+      "description": "Build a project with motors, get it funded and earn tools in the shop.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/torque/",
+      "site": "https://torque.hackclub.com"
+    },
+    {
+      "slug": "tty",
+      "name": "TTY",
+      "description": "Ship terminal apps and earn prizes in Hack Club's terminal app program.",
+      "status": "running",
+      "guides": 4,
+      "url": "https://hackclub-guides.vercel.app/ysws/tty/",
+      "site": "https://tty.hackclub.com"
+    },
+    {
+      "slug": "twisted",
+      "name": "Twisted",
+      "description": "Build projects, beat challenges and work through a roadmap to earn a PC.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/twisted/",
+      "site": "https://twisted.hackclub.com"
+    },
+    {
+      "slug": "voyage",
+      "name": "Voyage",
+      "description": "Explore Treasure Island with friends, join campaigns and win prizes.",
+      "status": "running",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/voyage/",
+      "site": "https://voyage.hackclub.com"
+    },
+    {
+      "slug": "blueprint",
+      "name": "Blueprint",
+      "description": "Design a hardware project, like a macropad, and get it sent to you by Hack Club. It ended on 31 March 2026.",
+      "status": "ended",
+      "guides": 2,
+      "url": "https://hackclub-guides.vercel.app/ysws/blueprint/",
+      "site": "https://blueprint.hackclub.com"
+    },
+    {
+      "slug": "cloudfall",
+      "name": "CloudFALL",
+      "description": "Build your own cloud instead of paying for one. It ended on 5 November 2026.",
+      "status": "ended",
+      "guides": 13,
+      "url": "https://hackclub-guides.vercel.app/ysws/cloudfall/",
+      "site": "https://cloudfall.hackclub.com"
+    },
+    {
+      "slug": "crescent",
+      "name": "Crescent",
+      "description": "Four different challenges each week. Pick a card, then ship something!",
+      "status": "ended",
+      "guides": 28,
+      "url": "https://hackclub-guides.vercel.app/ysws/crescent/",
+      "site": "https://crescent.hackclub.com"
+    },
+    {
+      "slug": "cubed",
+      "name": "Cubed",
+      "description": "Ship a science project and get science gear. It ended on 20 November 2026.",
+      "status": "ended",
+      "guides": 6,
+      "url": "https://hackclub-guides.vercel.app/ysws/cubed/",
+      "site": "https://cubed.hackclub.com"
+    },
+    {
+      "slug": "fallen",
+      "name": "Fallen",
+      "description": "Build a hardware project for free and present it in Shenzhen. It ended on 14 December 2026.",
+      "status": "ended",
+      "guides": 23,
+      "url": "https://hackclub-guides.vercel.app/ysws/fallen/",
+      "site": "https://fallen.hackclub.com"
+    },
+    {
+      "slug": "highway",
+      "name": "Highway",
+      "description": "Hardware projects of every size, from blinking LEDs to robots. It ended in 2025.",
+      "status": "ended",
+      "guides": 10,
+      "url": "https://hackclub-guides.vercel.app/ysws/highway/",
+      "site": "https://highway.hackclub.com"
+    },
+    {
+      "slug": "horizons",
+      "name": "Horizons",
+      "description": "Hack Club's flagship hackathons for high schoolers around the world. It has closed.",
+      "status": "ended",
+      "guides": 1,
+      "url": "https://hackclub-guides.vercel.app/ysws/horizons/",
+      "site": "https://horizons.hackclub.com"
+    },
+    {
+      "slug": "macondo",
+      "name": "Macondo",
+      "description": "Macondo has ended. Its guides are kept for reference.",
+      "status": "ended",
+      "guides": 3,
+      "url": "https://hackclub-guides.vercel.app/ysws/macondo/",
+      "site": "https://macondo.hackclub.com"
+    },
+    {
+      "slug": "raspapi",
+      "name": "RaspAPI",
+      "description": "Build an API and earn a Raspberry Pi Zero 2 W. It ended on 10 March 2025.",
+      "status": "ended",
+      "guides": 8,
+      "url": "https://hackclub-guides.vercel.app/ysws/raspapi/",
+      "site": "https://raspapi.hackclub.com"
+    },
+    {
+      "slug": "snowglobe",
+      "name": "Snowglobe",
+      "description": "Code for 50 hours and go to the largest all-girls hackathon in San Francisco. It ended on 22 November 2026.",
+      "status": "ended",
+      "guides": 0,
+      "url": "https://hackclub-guides.vercel.app/ysws/snowglobe/",
+      "site": "https://snowglobe.hackclub.com"
+    },
+    {
+      "slug": "solder",
+      "name": "Solder",
+      "description": "Design your first circuit board and build it with a free kit. It ended on 19 October 2026.",
+      "status": "ended",
+      "guides": 4,
+      "url": "https://hackclub-guides.vercel.app/ysws/solder/",
+      "site": "https://solder.hackclub.com"
+    },
+    {
+      "slug": "stardance",
+      "name": "Stardance",
+      "description": "Hack Club's big summer STEM event, made with NASA, AMD and GitHub. It ended on 31 October 2026.",
+      "status": "ended",
+      "guides": 7,
+      "url": "https://hackclub-guides.vercel.app/ysws/stardance/",
+      "site": "https://stardance.hackclub.com"
+    },
+    {
+      "slug": "stasis",
+      "name": "Stasis",
+      "description": "Hardware projects funded by Hack Club, and a hardware hackathon in Austin, Texas. It ended on 30 June 2026.",
+      "status": "ended",
+      "guides": 22,
+      "url": "https://hackclub-guides.vercel.app/ysws/stasis/",
+      "site": "https://stasis.hackclub.com"
+    }
+  ]
+}

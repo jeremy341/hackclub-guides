@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fa8c7"/><stop offset="1" stop-color="#1d84a1"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" opacity="0.16"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<rect width="800" height="450" fill="url(#d)"/>
+<rect transform="translate(150 288) rotate(16)" x="-80" y="-80" width="160" height="160" rx="32" fill="#ffffff" opacity="0.20"/>
+<circle transform="translate(725 135) rotate(70)" r="50.5" fill="#ffffff" opacity="0.20"/>
+<rect transform="translate(64 173) rotate(23)" x="-39" y="-39" width="78" height="78" rx="15.6" fill="#33d6a6" opacity="0.9"/>
+<circle transform="translate(573 209) rotate(59)" r="37.5" fill="#ffffff" opacity="0.14"/>
+<rect transform="translate(37 196) rotate(71)" x="-40" y="-11.2" width="78.39999999999999" height="22.4" rx="11.2" fill="#ffffff" opacity="0.17"/>
+<circle cx="406" cy="235" r="86" fill="#000" opacity="0.12"/>
+<circle cx="400" cy="225" r="86" fill="#fff"/>
+<svg x="354" y="179" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="92" height="92" fill="none" overflow="visible" style="color:#2fa8c7"><g data-l="all"><g data-l="antenna"><path d="M12 4L12 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="tip"><path d="M10.4 3.6A1.6 1.6 0 1 1 13.6 3.6A1.6 1.6 0 1 1 10.4 3.6Z" fill="currentColor"/></g><g data-l="ears"><path d="M2.75 14L4 14M20 14L21.25 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="head"><path d="M4.75 14C4.75 12.185 4.75 10.654 5.702 9.702C6.654 8.75 8.185 8.75 10 8.75L14 8.75C15.815 8.75 17.346 8.75 18.298 9.702C19.25 10.654 19.25 12.185 19.25 14L19.25 14C19.25 15.815 19.25 17.346 18.298 18.298C17.346 19.25 15.815 19.25 14 19.25L10 19.25C8.185 19.25 6.654 19.25 5.702 18.298C4.75 17.346 4.75 15.815 4.75 14Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="eyes"><path d="M9 13L9 15M15 13L15 15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g></g></svg>
+</svg>

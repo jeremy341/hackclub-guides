@@ -1,0 +1,41 @@
+{
+  "count": 9,
+  "topics": [
+    {
+      "name": "Web",
+      "guides": 167
+    },
+    {
+      "name": "Games",
+      "guides": 70
+    },
+    {
+      "name": "Hardware",
+      "guides": 152
+    },
+    {
+      "name": "CAD",
+      "guides": 61
+    },
+    {
+      "name": "Bots",
+      "guides": 6
+    },
+    {
+      "name": "Terminal",
+      "guides": 53
+    },
+    {
+      "name": "AI",
+      "guides": 12
+    },
+    {
+      "name": "Clubs",
+      "guides": 17
+    },
+    {
+      "name": "Tools",
+      "guides": 23
+    }
+  ]
+}

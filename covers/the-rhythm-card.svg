@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a633d6"/><stop offset="1" stop-color="#7d22a6"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" opacity="0.16"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<rect width="800" height="450" fill="url(#d)"/>
+<rect transform="translate(180 78) rotate(74)" x="-70.71428571428572" y="-19.8" width="138.6" height="39.6" rx="19.8" fill="#ffffff" opacity="0.12"/>
+<rect transform="translate(757 47) rotate(23)" x="-88.57142857142858" y="-24.8" width="173.6" height="49.6" rx="24.8" fill="#ffffff" opacity="0.19"/>
+<circle transform="translate(203 307) rotate(5)" r="31.25" fill="none" stroke="#ec3750" stroke-width="10.714285714285714" opacity="0.9"/>
+<rect transform="translate(626 384) rotate(50)" x="-32.5" y="-32.5" width="65" height="65" rx="13" fill="#ffffff" opacity="0.14"/>
+<circle transform="translate(119 265) rotate(58)" r="47.91666666666667" fill="none" stroke="#ffffff" stroke-width="16.428571428571427" opacity="0.21"/>
+<circle cx="406" cy="235" r="86" fill="#000" opacity="0.12"/>
+<circle cx="400" cy="225" r="86" fill="#fff"/>
+<svg x="354" y="179" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="92" height="92" fill="none" overflow="visible" style="color:#a633d6"><g data-l="all"><g data-l="pad"><path d="M2.75 10.6C2.75 8.185 2.75 6.654 3.702 5.702C4.654 4.75 6.185 4.75 8.6 4.75L15.4 4.75C17.815 4.75 19.346 4.75 20.298 5.702C21.25 6.654 21.25 8.185 21.25 10.6L21.25 14.856C21.25 16.343 21.25 17.639 20.445 18.445C19.639 19.25 18.343 19.25 16.856 19.25L16.856 19.25C16.397 19.25 15.967 19.25 15.656 19.03C15.344 18.809 15.201 18.404 15.049 17.971L14.636 16.801C14.373 16.058 14.194 15.551 13.805 15.275C13.416 15 12.878 15 12.09 15L11.91 15C11.122 15 10.584 15 10.195 15.275C9.806 15.551 9.627 16.058 9.364 16.801L8.951 17.971C8.799 18.404 8.656 18.809 8.344 19.03C8.033 19.25 7.603 19.25 7.144 19.25L7.144 19.25C5.657 19.25 4.361 19.25 3.555 18.445C2.75 17.639 2.75 16.343 2.75 14.856Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="dpad"><path d="M6 10L10 10M8 8L8 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="b0"><path d="M13.5 11.5A1 1 0 1 1 15.5 11.5A1 1 0 1 1 13.5 11.5Z" fill="currentColor"/></g><g data-l="b1"><path d="M16.25 8.75A1 1 0 1 1 18.25 8.75A1 1 0 1 1 16.25 8.75Z" fill="currentColor"/></g></g></svg>
+</svg>

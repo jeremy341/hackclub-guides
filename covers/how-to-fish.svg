@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#21b58b"/><stop offset="1" stop-color="#148a68"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" opacity="0.16"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<rect width="800" height="450" fill="url(#d)"/>
+<rect transform="translate(39 96) rotate(35)" x="-74" y="-74" width="148" height="148" rx="29.6" fill="#ffffff" opacity="0.12"/>
+<rect transform="translate(588 398) rotate(44)" x="-79.5" y="-79.5" width="159" height="159" rx="31.8" fill="#ffffff" opacity="0.19"/>
+<rect transform="translate(54 150) rotate(65)" x="-39.5" y="-39.5" width="79" height="79" rx="15.8" fill="#17171d" opacity="0.9"/>
+<path transform="translate(598 207) rotate(56)" d="M0 -61.666666666666664L55.5 34.6875L-55.5 34.6875Z" fill="#ffffff" stroke="#ffffff" stroke-width="13.875" stroke-linejoin="round" opacity="0.14"/>
+<circle transform="translate(82 292) rotate(81)" r="76.5" fill="#ffffff" opacity="0.15"/>
+<circle cx="406" cy="235" r="86" fill="#000" opacity="0.12"/>
+<circle cx="400" cy="225" r="86" fill="#fff"/>
+<svg x="354" y="179" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="92" height="92" fill="none" overflow="visible" style="color:#21b58b"><g data-l="all"><g data-l="window"><path d="M3.75 10.05C3.75 7.45 3.75 5.8 4.775 4.775C5.8 3.75 7.45 3.75 10.05 3.75L13.95 3.75C16.55 3.75 18.2 3.75 19.225 4.775C20.25 5.8 20.25 7.45 20.25 10.05L20.25 13.95C20.25 16.55 20.25 18.2 19.225 19.225C18.2 20.25 16.55 20.25 13.95 20.25L10.05 20.25C7.45 20.25 5.8 20.25 4.775 19.225C3.75 18.2 3.75 16.55 3.75 13.95Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="prompt"><path d="M8 9L11 12L8 15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g data-l="cursor"><path d="M13.5 15L16 15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g></g></svg>
+</svg>
