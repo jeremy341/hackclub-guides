@@ -3,6 +3,7 @@
   import Dropdown from './Dropdown.svelte';
   import Facet, { type FacetOption } from './Facet.svelte';
   import { colorFor, sortTopics } from '../lib/topics';
+  import { untrack } from 'svelte';
   // Kubai line icons (https://icons.kubai.design, MIT). They move when their row or card is hovered.
   import {
     ArrowRight, ArrowUpRight, BookOpen, Bot, ChevronDown, Cpu, Cube, FlagTriangleRight, Gamepad, Globe,
@@ -103,7 +104,9 @@
   });
 
   // Filters live in the URL, so a filtered list can be shared as a link.
-  $effect(() => {
+  // The link is read once, when the page loads. This reads `topic` after setting it, so without untrack it
+  // would run again on every topic click, read the old link and put the topic straight back to "All topics".
+  $effect(() => untrack(() => {
     const p = new URLSearchParams(location.search);
     q = p.get('q') ?? '';
     const askedTopic = p.get('topic') ?? '';
@@ -128,7 +131,7 @@
     sort = ['az', 'easy', 'short', 'new'].includes(askedSort) ? askedSort : 'az';
     // "Show all" in the sidebar lands here ready to type.
     if (p.get('focus') === 'search') requestAnimationFrame(() => { searchBox?.focus({ preventScroll: true }); searchBox?.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
-  });
+  }));
   $effect(() => {
     const p = new URLSearchParams();
     if (q) p.set('q', q);
