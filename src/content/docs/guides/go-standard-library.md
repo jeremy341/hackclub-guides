@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/building/go.md"
 license: "none"
 ysws: raspapi
-topics: [Web]
+topics: [Servers]
 languages: ["Go", "Bash", "HTML"]
 difficulty: beginner
 time: "30 minutes"

@@ -1,7 +1,7 @@
 ---
 title: "Immich"
 description: "Install Immich, a self-hosted photo library, and take it for a test drive."
-topics: [Tools]
+topics: [Servers]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/immich.md

@@ -7,7 +7,7 @@ authors:
 source: "https://github.com/hackclub/tty/blob/main/guides/opentui.mdx"
 license: "MIT"
 ysws: tty
-topics: [Terminal, Web]
+topics: [Terminal]
 languages: ["Bash"]
 difficulty: beginner
 time: "30 minutes"

@@ -10,7 +10,7 @@ credits:
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/building/ts-hono.md"
 license: "none"
 ysws: raspapi
-topics: [Web]
+topics: [Servers]
 languages: ["TypeScript", "SQL", "Bash"]
 difficulty: beginner
 time: "1 hour"

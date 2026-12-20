@@ -10,7 +10,7 @@ credits:
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/building/c-mongoose.md"
 license: "none"
 ysws: raspapi
-topics: [Web]
+topics: [Servers]
 languages: ["C", "Bash"]
 difficulty: beginner
 time: "1 hour"

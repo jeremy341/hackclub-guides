@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/bittorrent.md"
 license: "none"
 ysws: cloudfall
-topics: [Hardware]
+topics: [Servers]
 difficulty: beginner
 time: "20 minutes"
 imported: true

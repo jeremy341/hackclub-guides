@@ -1,7 +1,7 @@
 ---
 title: "Navidrome"
 description: "Run Navidrome to stream your music library from your own server."
-topics: [Tools]
+topics: [Servers]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/navidrome.md

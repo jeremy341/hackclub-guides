@@ -1,7 +1,7 @@
 ---
 title: "Tube Archivist"
 description: "Set up Tube Archivist with Docker to archive and search YouTube channels."
-topics: [Tools]
+topics: [Servers]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/tubearchivist.md

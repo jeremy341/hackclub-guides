@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/navidrome.md"
 license: "none"
 ysws: cloudfall
-topics: [Web]
+topics: [Servers]
 languages: ["Bash"]
 difficulty: beginner
 time: "30 minutes"

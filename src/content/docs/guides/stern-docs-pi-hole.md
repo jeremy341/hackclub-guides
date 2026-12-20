@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole"
 description: "Block ads and trackers across your whole network with Pi-hole."
-topics: [Tools]
+topics: [Servers]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/pi-hole.md

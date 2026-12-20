@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/hardlinks.md"
 license: "none"
 ysws: cloudfall
-topics: [Web]
+topics: [Servers]
 difficulty: beginner
 time: "30 minutes"
 imported: true

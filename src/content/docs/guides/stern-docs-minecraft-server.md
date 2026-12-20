@@ -1,7 +1,7 @@
 ---
 title: "Minecraft server"
 description: "Host your own Minecraft server for you and your friends."
-topics: [Games]
+topics: [Servers]
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/minecraft-server.md

@@ -1,7 +1,7 @@
 ---
 title: "Jellyfin"
 description: "Run Jellyfin, an open-source media server, to stream your own movies and music."
-topics: [Tools]
+topics: [Servers]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/jellyfin.md

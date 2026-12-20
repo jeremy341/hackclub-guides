@@ -58,6 +58,18 @@ export const topicCategories: Record<string, CategorySet> = {
     rest: 'Web apps and tools',
     categoriesOnly: true,
   },
+  // Self-hosting (CloudFALL), containers and building or hosting APIs (RaspAPI).
+  Servers: {
+    rules: [
+      ['Put it online', /\b(tunnels?|ngrok|nest|online|domain)\b/i],
+      ['Build an API', /\b(apis?|fastapi|hono|mongoose|backend)\b/i],
+      ['Containers', /\b(containers?|compose|docker)\b/i],
+    ],
+    order: ['Containers', 'Build an API', 'Put it online'],
+    rest: 'Self-hosted apps',
+    restFirst: true,
+    categoriesOnly: true,
+  },
   Hardware: {
     rules: [
       ['Keyboards and macropads', /\b(keyboards?|macropad|hackpad|qmk|midi)\b/i],

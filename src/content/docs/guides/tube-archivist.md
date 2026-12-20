@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/tubearchivist.md"
 license: "none"
 ysws: cloudfall
-topics: [Web]
+topics: [Servers]
 difficulty: beginner
 time: "45-60 minutes"
 imported: true

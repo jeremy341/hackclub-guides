@@ -9,6 +9,7 @@ export const topicOrder: { name: string; blurb: string; color: string }[] = [
   { name: 'Bots', color: 'var(--hc-cyan)', blurb: 'Bots for Slack, Discord and anywhere else people chat.' },
   { name: 'Terminal', color: 'var(--hc-green)', blurb: 'Scripts and tools that run in the terminal, many of them in Python.' },
   { name: 'AI', color: 'var(--hc-yellow)', blurb: 'Projects that learn, talk or see.' },
+  { name: 'Servers', color: 'var(--hc-cyan)', blurb: 'Run your own server: self-host apps, use containers, build APIs and put them online.' },
   { name: 'Clubs', color: 'var(--hc-muted)', blurb: 'Run your club: first meetings, leaders and workshops for your members.' },
   { name: 'Tools', color: 'var(--hc-gray)', blurb: 'Tools you use while you build: git, GitHub, the command line and design tools like Spline.' },
   { name: 'Graphics', color: 'var(--hc-red-light)', blurb: 'Draw with code: shaders, fractals and art made from math.' },
