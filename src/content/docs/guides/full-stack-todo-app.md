@@ -98,13 +98,13 @@ Make sure you copy your web app's Firebase configuration(`firebaseConfig` object
 
 Hop on to the forked Repl and create a new component, `Firebase.js` inside the `src` folder.
 
-In the `Firebase.js` component, import the `firebase` module, which is already installed, and paste the data you copied from Firebase. Your `Firebase.js` file will be like this with **your API keys**.
+In the `Firebase.js` component, import the `firebase` module, which is already installed, and paste the data you copied from Firebase. Your `Firebase.js` file will be like this with **your API keys**. Put your own key where it says `YOUR_FIREBASE_API_KEY`.
 
 ```jsx
 import firebase from 'firebase' // <–– importing firebase
 
 var firebaseConfig = {
-    apiKey: "AIzaSyCFg0consEutzxGmXo5zxcibJ2-ZUkGRps",
+    apiKey: "YOUR_FIREBASE_API_KEY",
     authDomain: "todo-app-9f5a0.firebaseapp.com",
     databaseURL: "https://todo-app-9f5a0.firebaseio.com",
     projectId: "todo-app-9f5a0",

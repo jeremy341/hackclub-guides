@@ -211,14 +211,14 @@ So here is what your HTML code should look like so far:
 
 As you can see, both divisions are being displayed on the same page. You need to display the second division after the user successfully logged-in as it contains the logout button.
 
-For that, you need to use JavaScript. But before moving on, remember you saved some lines of JavaScript code from Firebase? They should look something like this:
+For that, you need to use JavaScript. But before moving on, remember you saved some lines of JavaScript code from Firebase? They should look something like this: Use the values from your own Firebase project, since `YOUR_FIREBASE_API_KEY` below is only a placeholder.
 
 ```html
 <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
 <script>
   // Your web app's Firebase configuration
   var firebaseConfig = {
-    apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+    apiKey: 'YOUR_FIREBASE_API_KEY',
     authDomain: 'loginauth-12.firebaseapp.com',
     databaseURL: 'https://loginauth-12.firebaseio.com',
     projectId: 'loginauth-12',
@@ -251,7 +251,7 @@ After adding it, your code should look like this:
 <script>
   // Your web app's Firebase configuration
   var firebaseConfig = {
-    apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+    apiKey: 'YOUR_FIREBASE_API_KEY',
     authDomain: 'loginauth-12.firebaseapp.com',
     databaseURL: 'https://loginauth-12.firebaseio.com',
     projectId: 'loginauth-12',
@@ -293,7 +293,7 @@ Here is your final HTML code:
     <script>
       // Your web app's Firebase configuration
       var firebaseConfig = {
-        apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+        apiKey: 'YOUR_FIREBASE_API_KEY',
         authDomain: 'loginauth-12.firebaseapp.com',
         databaseURL: 'https://loginauth-12.firebaseio.com',
         projectId: 'loginauth-12',
