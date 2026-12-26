@@ -1,6 +1,6 @@
-// Temporary: how long the real pictures take, with a pretend CDN that saves one file at a time (0.3 s each).
+// Temporary: how long the real pictures take, with a pretend CDN that saves one file at a time (0.18 s each, as measured).
 import http from 'node:http'; import { spawn } from 'node:child_process'; import { writeFileSync, mkdirSync } from 'node:fs';
-let n = 0, bytes = 0, lock = Promise.resolve(); const save = () => (lock = lock.then(() => new Promise((r) => setTimeout(r, 300))));
+let n = 0, bytes = 0, lock = Promise.resolve(); const save = () => (lock = lock.then(() => new Promise((r) => setTimeout(r, 180))));
 const up = (filename, type = 'image/png') => ({ id: `id${++n}`, filename, content_type: type, url: `https://cdn.hackclub.com/id${n}/${encodeURIComponent(filename)}` });
 const srv = http.createServer(async (q, r) => { const b = []; for await (const c of q) b.push(c); const body = Buffer.concat(b); const j = (s, o) => { r.writeHead(s, { 'content-type': 'application/json' }); r.end(JSON.stringify(o)); };
   if (q.url === '/me') return j(200, { storage_used: 0, storage_limit: 2 ** 36, quota_tier: 'test' });

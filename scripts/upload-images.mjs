@@ -336,14 +336,16 @@ const SEND = 20;                                                    // files in 
 const SENDING = 2;                                                  // uploads in flight
 const MAX_FILE = 100 * 2 ** 20;
 const MAX_WAITING = 200 * 2 ** 20;                                  // downloaded and not uploaded yet, so memory stays small
-const GENTLE = /(^|\.)archive\.org$/;                               // asks scripts to go one at a time
+const GIVE_UP = 8;                                                  // busy answers in a row before a site is left for the next run
+// The Internet Archive wants one request at a time and turns GitHub's machines away, so the CDN fetches those.
+const GENTLE = /(^|\.)archive\.org$/;
 
 const hostOf = (u) => { try { return new URL(u).host; } catch { return "?"; } };
 const hosts = new Map(); // host -> { max, slots, gap, nextAt, busy }
 const hostState = (h) => {
   if (!hosts.has(h)) {
     const max = GENTLE.test(h) ? 1 : PER_HOST;
-    hosts.set(h, { max, slots: max, gap: max === 1 ? BASE_GAP : 0, nextAt: 0, busy: 0 });
+    hosts.set(h, { max, slots: max, gap: max === 1 ? BASE_GAP : 0, nextAt: 0, busy: 0, failed: 0 });
   }
   return hosts.get(h);
 };
@@ -354,6 +356,7 @@ function slowDown(hs, seconds) {
 }
 // Every picture that comes through eases a slowed-down site back toward its normal pace.
 function speedUp(hs) {
+  hs.failed = 0;
   if (hs.max === 1) hs.gap = Math.max(BASE_GAP, hs.gap * 0.8);
   else if (hs.gap > BASE_GAP / 2) hs.gap *= 0.8;
   else { hs.gap = 0; hs.slots = Math.min(hs.max, hs.slots + 1); }
@@ -440,6 +443,9 @@ async function tryAnotherCopy(job) {
 }
 // Busy or not reachable just now: back in the queue, later each time.
 function later(job, h, why) {
+  const hs = hostState(h);
+  if (++hs.failed === GIVE_UP) console.warn(`  ${h} keeps saying no, the rest of its pictures are left for the next run`);
+  if (hs.failed >= GIVE_UP) return deferred.push(job.u);
   if (++job.tries >= MAX_TRIES) {
     deferred.push(job.u);
     return console.warn(`  still busy after ${MAX_TRIES} tries, left for the next run: ${job.u}`);
@@ -454,6 +460,7 @@ function later(job, h, why) {
 const outbox = []; // { hash, buf, jobs, name }
 const underway = new Map(); // hash -> the item, until the CDN has answered
 let waiting = 0; // bytes
+let lastAdded = 0;
 function putInOutbox(job, buf, kind) {
   const hash = createHash("sha256").update(buf).digest("hex");
   if (manifest[hash]) return finish(job, manifest[hash]);
@@ -462,6 +469,7 @@ function putInOutbox(job, buf, kind) {
   underway.set(hash, item);
   outbox.push(item);
   waiting += buf.length;
+  lastAdded = Date.now();
 }
 async function upload(items) {
   const settle = (item) => { underway.delete(item.hash); waiting -= item.buf.length; };
@@ -533,6 +541,7 @@ async function letCdnFetch(job, h, hs) {
 
 async function copyOne(job) {
   const h = hostOf(job.src), hs = hostState(h);
+  if (GENTLE.test(h)) job.askCdn = true;
   hs.busy++;
   const viaCdn = job.askCdn;
   if (viaCdn) asking++;
@@ -555,13 +564,14 @@ while (queue.length || running.size || outbox.length || sending.size) {
   for (let i = 0; !late && i < queue.length && running.size < CONCURRENCY && waiting < MAX_WAITING; i++) {
     const job = queue[i];
     const hs = hostState(hostOf((job.src ??= sourceUrl(job.u))));
+    if (hs.failed >= GIVE_UP) { queue.splice(i--, 1); deferred.push(job.u); continue; }
     if (job.readyAt > now || hs.busy >= hs.slots || hs.nextAt > now || (job.askCdn && asking >= SENDING)) continue;
     queue.splice(i--, 1);
     track(running, copyOne(job));
     startedOne = true;
   }
-  // Upload a full batch, or what there is when nothing else is on its way.
-  const quiet = !running.size && (late || !queue.some((j) => j.readyAt <= now));
+  // Upload a full batch, or what there is when nothing was added for two seconds.
+  const quiet = late || now - lastAdded > 2000;
   while (sending.size < SENDING && outbox.length && (outbox.length >= SEND || waiting > MAX_WAITING / 2 || quiet)) {
     const items = [];
     for (let bytes = 0; outbox.length && items.length < SEND; ) {
