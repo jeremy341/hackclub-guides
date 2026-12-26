@@ -1,0 +1,149 @@
+{
+ "version": "159.0.8154.58",
+ "tests": [
+  {
+   "site": "files",
+   "what": "home page opens",
+   "ok": true,
+   "note": "66 cards"
+  },
+  {
+   "site": "files",
+   "what": "level dropdown filters",
+   "ok": true,
+   "note": "393 guides found"
+  },
+  {
+   "site": "files",
+   "what": "topic tab filters, address follows, reload keeps it, clear works",
+   "ok": true,
+   "note": "144 guides found"
+  },
+  {
+   "site": "files",
+   "what": "filtered link opens filtered, show more adds cards",
+   "ok": true,
+   "note": "24 then 48, 87 guides found"
+  },
+  {
+   "site": "files",
+   "what": "search: Escape closes, nonsense says none",
+   "ok": true,
+   "note": "says none"
+  },
+  {
+   "site": "files",
+   "what": "search: Ctrl K, names, inside guides, Enter opens",
+   "ok": true,
+   "note": "10 rows, opened /guides/uno/"
+  },
+  {
+   "site": "files",
+   "what": "theme: light, survives reload",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "less motion: nothing moves",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "card picture flies into the guide and back",
+   "ok": false,
+   "note": "[\"::view-transition-group(cover-guides/your-first-ship)\",\"::view-transition-old(root)\",\"::view-transition-old(_t_0_)\",\"::view-transition-new(cover-guides/your-first-ship)\",\"::view-transition-old(cover-guides/your-first-ship)\",\"::view-transition-new(_t_1_)\"]",
+   "error": "page problems: console: Failed to load resource: the server responded with a status of 404 (Not Found) @http://localhost:4000/favicon.ico"
+  },
+  {
+   "site": "files",
+   "what": "card far down the list flies too, back returns to the same spot",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: table of contents follows, links jump",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: copy button copies code",
+   "ok": true,
+   "note": "import { Hono } from \"hono\";\n\nconst app = new Hono();\n\napp.g"
+  },
+  {
+   "site": "files",
+   "what": "guide: video plays only on a press",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "sidebar: opens a topic, stays open on the next page, marks it, hides",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: copy button works after moving there from another page",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: picture viewer opens and closes",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "program page: header, list and its own search",
+   "ok": true,
+   "note": "4 then 1"
+  },
+  {
+   "site": "files",
+   "what": "guide: leaving while the PDF loads is clean",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "404 suggests a guide",
+   "ok": true,
+   "note": "Blink"
+  },
+  {
+   "site": "files",
+   "what": "old address leads to the guide",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "finished project opens",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: PDF, 3D model and checklist",
+   "ok": true,
+   "note": "1 model canvas"
+  },
+  {
+   "site": "files",
+   "what": "phone: menu opens, a link closes it",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "docs: menu moves between pages and back to the guides",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "phone: card flies into the guide",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "phone: filter sheet",
+   "ok": true,
+   "note": "393 guides found"
+  }
+ ],
+ "notes": {}
+}
