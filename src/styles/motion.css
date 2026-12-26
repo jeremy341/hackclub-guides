@@ -41,7 +41,8 @@
   ::view-transition-old(.page) { animation: m-fade-out 160ms var(--m-fluid) both; }
   ::view-transition-new(.page) { animation: m-settle-in var(--m-morph) var(--m-fluid) both; }
 
-  /* A guide's picture flies from the card you clicked into the top of the guide, and back. */
+  /* A guide's picture flies from the card you clicked into the top of the guide, and back when you
+     follow a link home. The browser's own back button doesn't animate: React skips it there, so you land on the same spot. */
   ::view-transition-group(.cover) { animation-duration: var(--m-morph); animation-timing-function: var(--m-spring-soft); overflow: clip; border-radius: 1rem; }
   ::view-transition-old(.cover), ::view-transition-new(.cover) { height: 100%; object-fit: cover; animation-duration: var(--m-morph); }
   /* A click while something still moves goes through to the page. */

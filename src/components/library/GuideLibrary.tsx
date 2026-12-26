@@ -59,7 +59,7 @@ export function GuideLibrary({ programs, starters = [], rows = [], total = 0, se
   const [guides, setGuides] = useState(own);
   const [failed, setFailed] = useState(false);
   const [limit, setLimit] = useState(PAGE);
-  // The card opened last. Its picture flies into the guide, and back into the same card when you return.
+  // The card opened last. Its picture flies into the guide, and back into the same card when a link brings you home.
   const [opened, setOpened] = useState(lastOpened);
   const open = (place: string) => setOpened((lastOpened = place));
   const [sheet, setSheet] = useState(false); // on phones the filters fold away behind one button
