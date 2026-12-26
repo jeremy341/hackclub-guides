@@ -12,6 +12,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [server, files, pages]
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
@@ -19,17 +23,17 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm i --no-save playwright-core@1
-      - run: npm run build:static
-      - run: npm run build
+      - run: ${{ matrix.part == 'server' && 'npm run build' || 'npm run build:static' }}
       - run: node browser-test/run.mjs
+        env: { PART: '${{ matrix.part }}' }
         continue-on-error: true
         timeout-minutes: 14
       - name: Save the results on their own branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan browser-test-results
+          git checkout --orphan browser-test-${{ matrix.part }}
           git rm -rfq --cached .
           git add -f browser-test/out
           git commit -qm "Browser test results for $GITHUB_SHA"
-          git push -f origin browser-test-results
+          git push -f origin browser-test-${{ matrix.part }}

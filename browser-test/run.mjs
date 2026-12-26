@@ -6,7 +6,7 @@ import path from 'node:path';
 import { chromium } from 'playwright-core';
 import sharp from 'sharp';
 
-const OUT = 'browser-test/out'; mkdirSync(OUT, { recursive: true });
+const PART = process.env.PART; const OUT = `browser-test/out/${PART}`; mkdirSync(OUT, { recursive: true });
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.md': 'text/markdown', '.pdf': 'application/pdf', '.wasm': 'application/wasm', '.xml': 'application/xml' };
 http.createServer((q, r) => { // what a file host does: folders give index.html, the rest is the 404 page
   let p = path.join('dist', decodeURIComponent(new URL(q.url, 'http://x').pathname));
@@ -14,8 +14,8 @@ http.createServer((q, r) => { // what a file host does: folders give index.html,
   const ok = existsSync(p) && statSync(p).isFile(); if (!ok) p = 'dist/404.html';
   r.writeHead(ok ? 200 : 404, { 'content-type': types[path.extname(p)] ?? 'application/octet-stream' }); createReadStream(p).pipe(r);
 }).listen(4000);
-const next = spawn('node', ['node_modules/next/dist/bin/next', 'start', '-p', '3000'], { stdio: 'inherit' });
-for (let i = 0; i < 60; i++) { try { if ((await fetch('http://localhost:3000/robots.txt')).ok) break; } catch {} await new Promise((r) => setTimeout(r, 500)); }
+const next = PART === 'server' && spawn('node', ['node_modules/next/dist/bin/next', 'start', '-p', '3000'], { stdio: 'inherit' });
+for (let i = 0; next && i < 60; i++) { try { if ((await fetch('http://localhost:3000/robots.txt')).ok) break; } catch {} await new Promise((r) => setTimeout(r, 500)); }
 
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader', '--use-gl=swiftshader'] });
 const report = { version: browser.version(), tests: [], notes: {} };
@@ -34,10 +34,12 @@ const ok = (v, what) => { if (!v) throw new Error(what); };
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function suite(name, base) {
-  const test = async (what, opts, fn) => {
+  const all = []; let slots = 3; const queue = [];
+  const test = (what, opts, fn) => { all.push((async () => { if (!slots) await new Promise((go) => queue.push(go)); else slots--; await run(what, opts, fn); const n = queue.shift(); if (n) n(); else slots++; })()); };
+  const run = async (what, opts, fn) => {
     const page = await open(opts); const t = { site: name, what, ok: true };
     try { t.note = (await fn(page)) ?? undefined; if (page.problems.length && !opts?.allow) throw new Error('page problems: ' + [...new Set(page.problems)].slice(0, 6).join(' | ')); }
-    catch (e) { t.ok = false; t.error = String(e.message ?? e).slice(0, 900); await page.screenshot({ path: `${OUT}/FAIL-${name}-${report.tests.length}.png` }).catch(() => {}); }
+    catch (e) { t.ok = false; t.error = String(e.message ?? e).slice(0, 900); await page.screenshot({ path: `${OUT}/FAIL-${what.replace(/\W+/g, '-').slice(0, 40)}.png` }).catch(() => {}); }
     report.tests.push(t); console.log(t.ok ? 'PASS' : 'FAIL', name, what, t.error ?? t.note ?? ''); await page.context().close();
   };
   const go = (page, p) => page.goto(base + p, { waitUntil: 'load' });
@@ -45,7 +47,7 @@ async function suite(name, base) {
   // Records every view transition: which parts moved.
   const spy = (page) => page.addInitScript(() => {
     window.vt = []; const real = Document.prototype.startViewTransition;
-    Document.prototype.startViewTransition = function (...a) { const t = real.apply(this, a); t.ready.then(() => { const anims = document.getAnimations().filter((x) => x.effect?.pseudoElement?.startsWith('::view-transition')); window.vt.push(anims.map((x) => x.effect.pseudoElement)); if (window.freeze) anims.forEach((x) => { x.pause(); x.currentTime = window.freeze; }); }).catch((e) => window.vt.push(['skipped: ' + e.message])); return t; };
+    Document.prototype.startViewTransition = function (...a) { const t = real.apply(this, a); t.ready.then(() => { const anims = document.getAnimations().filter((x) => x.effect?.pseudoElement?.startsWith('::view-transition')); window.vt.push(anims.filter((x) => x.effect.getComputedTiming().duration > 0).map((x) => x.effect.pseudoElement.replace(/r-([A-Za-z0-9]+)/, (m, b) => { try { return atob(b); } catch { return m; } }))); if (window.freeze) anims.forEach((x) => { x.pause(); x.currentTime = window.freeze; }); }).catch((e) => window.vt.push(['skipped: ' + e.message])); return t; };
   });
 
   await test('home page opens', {}, async (p) => { await go(p, '/'); eq(await p.locator('h1').innerText(), 'Hack Club Guides'); await wait(800); return `${await p.locator('a.card').count()} cards`; });
@@ -58,7 +60,7 @@ async function suite(name, base) {
   await test('search: Ctrl K, names, inside guides, Enter opens', {}, async (p) => {
     await go(p, '/'); await p.keyboard.press('Control+k'); await p.keyboard.type('arduino', { delay: 30 }); await p.waitForSelector('#find-panel .row'); await p.waitForSelector('#find-panel .row.deep');
     const n = await p.locator('#find-panel .row').count(); await p.screenshot({ path: `${OUT}/${name}-search.png` }); const href = await p.locator('#find-panel .row').first().getAttribute('href'); await p.keyboard.press('Enter'); await p.waitForURL('**' + href); return `${n} rows, opened ${href}`; });
-  await test('search: Escape closes, nonsense says none', {}, async (p) => { await go(p, '/docs/'); await p.keyboard.press('/'); await p.keyboard.type('zzqqxx'); await p.waitForSelector('.none'); await p.keyboard.press('Escape'); await p.waitForSelector('.find[data-state=closed]'); });
+  await test('search: Escape closes, nonsense says none', {}, async (p) => { await go(p, '/docs/'); await p.keyboard.press('/'); await p.keyboard.type('qwxvkjqh'); await p.waitForSelector('.none'); await p.keyboard.press('Escape'); await p.waitForSelector('.find[data-state=closed]'); });
   await test('theme: light, survives reload', {}, async (p) => { await go(p, '/'); eq(await p.locator('html').getAttribute('data-theme'), 'dark'); await p.locator('header .tm .trigger').click(); await p.locator('header .tm .item[data-choice=light]').click(); await p.waitForSelector('html[data-theme=light]'); await wait(900); await p.reload(); eq(await p.locator('html').getAttribute('data-theme'), 'light'); });
   await test('card picture flies into the guide and back', {}, async (p) => {
     await spy(p); await go(p, '/'); const card = p.locator('a.starter').first(); await card.scrollIntoViewIfNeeded(); await p.waitForFunction(() => document.querySelector('a.starter .pic')?.complete); await wait(500);
@@ -74,7 +76,7 @@ async function suite(name, base) {
     const vt = await p.evaluate(() => window.vt); ok(vt.flat().some((x) => /cover/.test(x)), 'no flight: ' + JSON.stringify(vt)); eq(await p.evaluate(() => scrollY), 0, 'guide starts at the top:'); await p.goBack(); await p.waitForSelector('ul.cards a.card'); await wait(1200); const y2 = await p.evaluate(() => scrollY); ok(Math.abs(y - y2) < 60, `scroll ${y} came back as ${y2}`); });
   await test('less motion: nothing moves', { reducedMotion: 'reduce' }, async (p) => { await spy(p); await go(p, '/'); await p.locator('a.starter').first().click(); await p.waitForURL('**/guides/**'); await wait(500); const n = (await p.evaluate(() => window.vt)).flat().filter((x) => x.startsWith('::')); eq(n.length, 0, 'moving parts:'); });
   await test('sidebar: opens a topic, stays open on the next page, marks it, hides', {}, async (p) => {
-    await go(p, '/'); const s = p.locator('#starlight__sidebar'); await s.locator('summary', { hasText: 'Games' }).first().click(); const link = s.locator('details[open] details[open] a[href^="/guides/"], details[open] a[href^="/guides/"]').first(); await link.waitFor(); const href = await link.getAttribute('href'); await link.click(); await p.waitForURL('**' + href);
+    await go(p, '/'); const s = p.locator('#starlight__sidebar'); await s.locator('summary', { hasText: 'Games' }).first().click(); await wait(500); const inner = s.locator('details details details summary:visible').first(); if (await inner.count()) await inner.click(); await wait(500); const link = s.locator('a[href^="/guides/"]:visible').first(); await link.waitFor(); const href = await link.getAttribute('href'); await link.click(); await p.waitForURL('**' + href);
     ok(await s.locator(`a[href="${href}"][aria-current=page]`).first().isVisible(), 'current link not marked'); await p.locator('.fold').click(); await p.reload(); eq(await p.locator('html').getAttribute('data-sidebar'), 'hidden'); });
   await test('guide: table of contents follows, links jump', {}, async (p) => { await go(p, '/guides/blink/'); const l = p.locator('.right-sidebar-panel .toc a').nth(2); const h = await l.getAttribute('href'); await l.click(); await wait(900); eq(new URL(p.url()).hash, h); ok(await p.locator('.right-sidebar-panel .toc a[aria-current=true]').count(), 'none marked'); });
   await test('guide: copy button copies code', {}, async (p) => { await go(p, '/guides/typescript-with-hono/'); await p.locator('.expressive-code').first().scrollIntoViewIfNeeded(); await p.locator('.expressive-code').first().hover(); await p.locator('.expressive-code .copy button').first().click(); await wait(300); const t = await p.evaluate(() => navigator.clipboard.readText()); ok(t.length > 3, 'empty clipboard'); return t.slice(0, 60); });
@@ -83,26 +85,28 @@ async function suite(name, base) {
   await test('guide: picture viewer opens and closes', {}, async (p) => { await go(p, '/guides/blink/'); const i = p.locator('img.zoomable').first(); await i.scrollIntoViewIfNeeded(); await i.click(); await p.waitForSelector('dialog.viewer[open]'); await p.keyboard.press('Escape'); await p.waitForSelector('dialog.viewer[open]', { state: 'detached' }).catch(async () => ok(!(await p.locator('dialog.viewer[open]').count()), 'still open')); });
   await test('guide: PDF, 3D model and checklist', {}, async (p) => {
     await go(p, '/guides/zz-embeds/'); await p.waitForSelector('canvas.pdf-page'); const inked = () => p.evaluate(() => { const c = document.querySelector('canvas.pdf-page'); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 3] && d[i] < 100) n++; return n; }); await wait(1500); ok((await inked()) > 50, 'the PDF page is blank'); await p.locator('.pdf-more').click(); await wait(600); eq(await p.locator('canvas.pdf-page:visible').count(), 2);
-    await p.locator('#a-model').scrollIntoViewIfNeeded(); await wait(4000); await p.locator('li.task-list-item input').first().click(); await p.screenshot({ path: `${OUT}/${name}-embeds.png`, fullPage: true }); await p.reload(); await wait(500); ok(await p.locator('li.task-list-item input').first().isChecked(), 'tick forgotten'); return `${await p.locator('[data-model] canvas, .model canvas').count()} model canvas`; });
-  await test('guide: leaving while the PDF loads is clean', {}, async (p) => { await go(p, '/guides/zz-embeds/'); await p.locator('a.brand').first().click(); await p.waitForSelector('a.starter'); await wait(2500); });
+    await p.locator('#a-model').scrollIntoViewIfNeeded(); await wait(4000); await p.screenshot({ path: `${OUT}/model.png` }); await p.locator('li.task-list-item input').first().click(); await p.screenshot({ path: `${OUT}/${name}-embeds.png`, fullPage: true }); await p.reload(); await wait(500); ok(await p.locator('li.task-list-item input').first().isChecked(), 'tick forgotten'); return `${await p.locator('[data-model] canvas, .model canvas').count()} model canvas`; });
+  await test('guide: leaving while the PDF loads is clean', {}, async (p) => { await go(p, '/guides/zz-embeds/'); await p.locator('a.brand:visible').first().click(); await p.waitForSelector('a.starter'); await wait(2500); });
   await test('program page: header, list and its own search', {}, async (p) => { await go(p, '/ysws/tty/'); const a = await p.locator('a.card').count(); await p.locator('.library .search input').fill('bubble'); await p.waitForFunction((n) => document.querySelectorAll('a.card').length < n, a); return `${a} then ${await p.locator('a.card').count()}`; });
   await test('docs: menu moves between pages and back to the guides', {}, async (p) => { await go(p, '/docs/'); await p.locator('#starlight__sidebar a[href="/docs/website/run-it-locally/"]').first().click().catch(async () => { await p.locator('#starlight__sidebar summary', { hasText: /website/i }).first().click(); await p.locator('#starlight__sidebar a[href="/docs/website/run-it-locally/"]').first().click(); }); await p.waitForURL('**/run-it-locally/'); await p.locator('.docs-back').click(); await p.waitForSelector('a.starter'); });
-  await test('404 suggests a guide', { allow: true }, async (p) => { const r = await go(p, '/guides/blnk/'); eq(r.status(), 404); await p.waitForSelector('.maybe-link, .lost-link'); await wait(500); await p.screenshot({ path: `${OUT}/${name}-404.png` }); return p.locator('.maybe-link, .lost-link').first().innerText(); });
+  await test('404 suggests a guide', { allow: true }, async (p) => { const r = await go(p, '/guides/blinkk/'); eq(r.status(), 404); await p.waitForSelector('.maybe-link, .lost-link'); await wait(500); await p.screenshot({ path: `${OUT}/${name}-404.png` }); return p.locator('.maybe-link, .lost-link').first().innerText(); });
   await test('old address leads to the guide', {}, async (p) => { await go(p, '/blink/'); await p.waitForURL('**/guides/blink/'); eq(await p.locator('h1').count() > 0, true); });
   await test('finished project opens', { allow: true }, async (p) => { await go(p, '/demos/tier-list/'); await wait(500); ok((await p.locator('body').innerText()).trim().length > 5, 'empty page'); });
   const phone = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 };
   await test('phone: menu opens, a link closes it', phone, async (p) => { await go(p, '/'); await p.locator('.sl-menu-button').click(); await p.waitForSelector('#starlight__sidebar:popover-open'); await p.screenshot({ path: `${OUT}/${name}-phone-menu.png` }); await p.locator('#starlight__sidebar a[href="/docs/"]').click(); await p.waitForURL('**/docs/'); await wait(500); eq(await p.locator('#starlight__sidebar:popover-open').count(), 0, 'menus open:'); eq(await p.locator('[inert]').count(), 0, 'blocked parts:'); });
   await test('phone: filter sheet', phone, async (p) => { await go(p, '/'); await p.locator('.filters-toggle').click(); await p.waitForSelector('.toolbar.open'); await wait(500); await p.locator('.dd-btn[aria-label^="Level"]').click(); await p.locator('.dd-opts li', { hasText: 'Beginner' }).first().click(); await wait(400); await p.screenshot({ path: `${OUT}/${name}-phone-filters.png` }); await p.locator('.sheet-go').click(); await wait(700); return heading(p); });
-  await test('phone: card flies into the guide', phone, async (p) => { await spy(p); await go(p, '/'); const c = p.locator('a.starter').first(); await c.scrollIntoViewIfNeeded(); await wait(500); await c.click(); await p.waitForURL('**/guides/**'); await wait(1000); ok((await p.evaluate(() => window.vt)).flat().some((x) => /cover/.test(x)), 'no flight'); });
+  await test('phone: card flies into the guide', phone, async (p) => { await spy(p); await go(p, '/'); const c = p.locator('a.starter').first(); await c.scrollIntoViewIfNeeded(); await wait(500); await c.click(); await p.waitForURL('**/guides/**'); await wait(1000); ok((await p.evaluate(() => window.vt)).flat().some((x) => /cover/.test(x)), 'no flight: ' + JSON.stringify(await p.evaluate(() => window.vt))); });
+  await Promise.all(all);
 }
-await suite('server', 'http://localhost:3000');
-await suite('files', 'http://localhost:4000');
+if (PART === 'server') await suite('server', 'http://localhost:3000');
+if (PART === 'files') await suite('files', 'http://localhost:4000');
 
+if (PART === 'pages') {
 // Every page, on a phone's width: script errors, our own missing files, broken pictures, sideways scrolling.
 const pages = []; const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { if (['demos', '_next', 'pagefind', 'api', 'samples'].includes(e.name) && d === 'dist') continue; const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html' && !readFileSync(f, 'utf8').includes('http-equiv="refresh"')) pages.push(path.dirname(f).slice(4) + '/'); } }; walk('dist');
 const bad = []; const broken = {}; let at = 0;
 await Promise.all(Array.from({ length: 6 }, async () => {
-  const p = await open({ viewport: { width: 390, height: 844 } }); await p.context().route((u) => !/localhost|cdn\.hackclub|hackclub-assets|githubusercontent/.test(u.host), (r) => r.abort());
+  const p = await open({ viewport: { width: 390, height: 844 } }); await p.context().route((u) => !/localhost|cdn\.hackclub|hackclub-assets|githubusercontent|github\.com|giphy|blueprint\.hackclub|shredder\.hackclub/.test(u.host), (r) => r.abort());
   while (at < pages.length) {
     const u = pages[at++]; p.problems = [];
     try { await p.goto('http://localhost:4000' + u, { waitUntil: 'domcontentloaded', timeout: 20000 }); await wait(350);
@@ -123,5 +127,18 @@ for (const [size, w, h] of [['wide', 1400, 900], ['phone', 390, 844]]) for (cons
     await sharp({ create: { width: w * 2 + 20, height: h, channels: 3, background: '#f0f' } }).composite([{ input: shots[0], left: 0, top: 0 }, { input: shots[1], left: w + 20, top: 0 }]).jpeg({ quality: 70 }).toFile(`${OUT}/compare-${n}-${size}-${theme}.jpg`);
   } catch (e) { report.compare.push({ page: u, size, theme, error: String(e.message).slice(0, 200) }); }
 }
+
+// Every word on the page: where it stands and how it looks, on the live site and here.
+const words = () => { const out = []; const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;
+  while ((n = w.nextNode())) { const t = n.data.trim().replace(/\s+/g, ' '); const e = n.parentElement; if (!t || e.closest('script,style,noscript,template')) continue; const r = document.createRange(); r.selectNodeContents(n); const b = r.getBoundingClientRect(); if (!b.width || !e.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue; const c = getComputedStyle(e); out.push([t.slice(0, 60), Math.round(b.x), Math.round(b.y + scrollY), Math.round(b.width), c.color, c.fontSize, c.fontWeight, c.textDecorationLine]); }
+  for (const e of document.querySelectorAll('svg, img, button, summary, hr, pre, figure, table, blockquote, aside')) { if (!e.checkVisibility()) continue; const b = e.getBoundingClientRect(); if (b.width) out.push([`<${e.localName} ${(e.getAttribute('class') ?? '').replace(/\b(astro|svelte)\S*/g, '').trim().slice(0, 30)}>`, Math.round(b.x), Math.round(b.y + scrollY), Math.round(b.width), getComputedStyle(e).backgroundColor, Math.round(b.height), e.localName === 'svg' ? (e.childElementCount > 0 || getComputedStyle(e).maskImage !== 'none') : '', '']); }
+  return out; };
+report.words = [];
+const guides = pages.filter((x) => x.startsWith('/guides/')); const picked = ['/', '/guides/blink/', '/guides/3d-website/', '/guides/typescript-with-hono/', '/ysws/tty/', '/ysws/pixl/', '/docs/', '/docs/write/', '/docs/website/embeds/', '/heidi/', ...guides.filter((x, i) => i % 45 === 7)].filter((x) => pages.includes(x));
+const jobs = picked.flatMap((u) => [[1400, 900], [390, 844]].map((z) => [u, z])); let j = 0;
+await Promise.all(Array.from({ length: 5 }, async () => { while (j < jobs.length) { const [u, [w, h]] = jobs[j++]; try { const got = []; for (const base of ['https://guides.dino.icu', 'http://localhost:4000']) { const p = await open({ viewport: { width: w, height: h }, reducedMotion: 'reduce' }); await p.goto(base + u, { waitUntil: 'load', timeout: 30000 }); await wait(1200); got.push(await p.evaluate(words)); await p.context().close(); }
+  const [a, b] = got.map((l) => l.map((x) => JSON.stringify(x))); const A = new Map(), B = new Map(); for (const x of a) A.set(x, (A.get(x) ?? 0) + 1); for (const x of b) B.set(x, (B.get(x) ?? 0) + 1);
+  const only = (X, Y) => [...X].filter(([k, n]) => n > (Y.get(k) ?? 0)).map(([k]) => k); const gone = only(A, B), extra = only(B, A); report.words.push({ u, w, total: a.length, gone: gone.length, extra: extra.length, live: gone.slice(0, 6), here: extra.slice(0, 6) }); } catch (e) { report.words.push({ u, w, error: String(e.message).slice(0, 200) }); } } }));
+}
 writeFileSync(`${OUT}/report.json`, JSON.stringify(report, null, 1));
-await browser.close(); next.kill(); process.exit(0);
+await browser.close(); next && next.kill(); process.exit(0);
