@@ -1,0 +1,35 @@
+# Temporary: clicks through the site in a real Chrome. Lives only on the browser-test branch.
+name: Browser test
+on:
+  push:
+    branches: [browser-test]
+permissions:
+  contents: write
+concurrency:
+  group: browser-test
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm i --no-save playwright-core@1
+      - run: npm run build:static
+      - run: npm run build
+      - run: node browser-test/run.mjs
+        continue-on-error: true
+        timeout-minutes: 14
+      - name: Save the results on their own branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan browser-test-results
+          git rm -rfq --cached .
+          git add -f browser-test/out
+          git commit -qm "Browser test results for $GITHUB_SHA"
+          git push -f origin browser-test-results
