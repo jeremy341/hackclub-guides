@@ -17,15 +17,17 @@
 //      github.com/<owner>/<repo>/assets/... and user-images.githubusercontent.com links) are always moved,
 //      with or without --remote: the script downloads each one from GitHub and uploads it like a local file.
 //      So a contributor can paste the link GitHub gives them, and after merge it ends up on the CDN.
-//   3b. With --remote, external images (and old cdn.hackclub.com/rescue?url=... links) are copied with
-//      POST /api/v4/upload_from_url.
+//   3b. With --remote, external images (and old cdn.hackclub.com/rescue?url=... links) are downloaded here, many
+//      at once, and uploaded in batches. When a site won't answer us, the CDN is asked to fetch the picture
+//      itself (POST /api/v4/upload_from_url).
 //   4. Each reference is rewritten to the returned https://cdn.hackclub.com/<id>/<filename> URL.
 //   5. .cdn-manifest.json maps a file's sha256 (or a source URL) to its CDN URL, so nothing is uploaded twice.
 //      A "gone:<url>" entry marks a source that answered 404 or 410, with no other copy found, so it isn't
 //      asked again. A "refused:<url>" entry holds the day a site wouldn't hand the picture over (403, a web
 //      page instead of a picture, no such site, too big). That can change, so it is asked again after 30 days.
-//   6. External images go through a queue that is gentle with each source site (see below).
-//      Tune it with CDN_CONCURRENCY, CDN_HOST_GAP_MS, CDN_MAX_TRIES and CDN_TIME_BUDGET_MIN.
+//   6. External images go through a queue that slows down for a source site that asks for it (see below).
+//      Tune it with CDN_CONCURRENCY, CDN_PER_HOST, CDN_HOST_GAP_MS, CDN_RETRY_MS, CDN_MAX_TRIES and
+//      CDN_TIME_BUDGET_MIN.
 
 import { readFile, writeFile, readdir, stat, unlink } from "node:fs/promises";
 import { createHash } from "node:crypto";
@@ -36,7 +38,8 @@ const ROOT = process.cwd();
 const CONTENT_DIR = path.join(ROOT, process.env.CONTENT_DIR ?? "src/content");
 const MANIFEST = path.join(ROOT, ".cdn-manifest.json");
 const IMAGE_EXT = /\.(png|jpe?g|gif|webp|avif|svg)$/i;
-const BATCH = 40;
+const BATCH = 40;                 // the CDN takes 40 files in one request
+const BATCH_BYTES = 60 * 2 ** 20;
 
 const args = new Set(process.argv.slice(2));
 const DRY = args.has("--dry-run");
@@ -130,7 +133,7 @@ async function api(method, route, body, headers = {}, tries = 5) {
   for (let i = 0; ; i++) {
     let res;
     try {
-      res = await fetch(API + route, { method, headers: { ...auth, ...headers }, body, signal: AbortSignal.timeout(120_000) });
+      res = await fetch(API + route, { method, headers: { ...auth, ...headers }, body, signal: AbortSignal.timeout(300_000) });
     } catch (e) {
       if (i < tries) { await sleep(2 ** (i + 1) * 1000); continue; }
       return { status: 0, data: { code: "network", message: `request failed: ${e.message} (timed out?)` } };
@@ -259,14 +262,6 @@ for (const [abs, info] of local) {
   else if (manifest[info.hash]) { urlFor.set(abs, manifest[info.hash]); if (info.src) manifest[info.src] = manifest[info.hash]; }
   else todo.push([abs, info]);
 }
-// The CDN answers with file names, so two files with the same name never share a batch:
-// that way each answer matches exactly one file.
-const batches = [];
-for (const item of todo) {
-  let b = batches.find((x) => x.length < BATCH && !x.some(([, i]) => i.name === item[1].name));
-  if (!b) batches.push((b = []));
-  b.push(item);
-}
 // If the CDN refuses (quota full) or the network drops, stop calling it but keep going below,
 // so links and the manifest are still saved for everything that did upload.
 let stopped = null;
@@ -274,57 +269,123 @@ const call = async (...a) => {
   try { return await api(...a); }
   catch (e) { stopped = e.message; failures.push(`stopped early: ${e.message}`); return null; }
 };
-for (const [n, chunk] of batches.entries()) {
-  if (stopped) break;
-  if (outOfTime()) { deferred.push(...chunk.map(([abs, i]) => i.src ?? path.relative(ROOT, abs))); continue; }
-  const form = new FormData();
-  for (const [abs, info] of chunk) form.append("files[]", new Blob([info.buf ?? await readFile(abs)]), info.name);
-  const res = await call("POST", "/uploads", form);
-  if (!res) break;
-  const { status, data } = res;
+
+// Sends up to 40 files in one request. Each item is { name, data, done(url), fail(reason) }.
+// The CDN answers with file names, so a second "image.png" in the same batch goes up as "image-2.png":
+// that way each answer matches exactly one file.
+async function sendBatch(items) {
   const byName = new Map();
-  for (const up of data.uploads ?? []) {
-    if (!byName.has(up.filename)) byName.set(up.filename, []);
-    byName.get(up.filename).push(up);
+  for (const item of items) {
+    const { name, ext } = path.parse(item.name);
+    let as = item.name;
+    for (let n = 2; byName.has(as); n++) as = `${name}-${n}${ext}`;
+    byName.set(as, item);
   }
-  for (const [name, ups] of byName) if (ups.length > 1) failures.push(`${name}: the CDN answered twice for one file, skipped`);
-  for (const name of [...byName.keys()]) if (byName.get(name).length > 1) byName.delete(name);
-  for (const [abs, info] of chunk) {
-    const up = byName.get(info.name)?.[0];
-    if (up) {
-      urlFor.set(abs, up.url); manifest[info.hash] = up.url;
-      if (info.src) manifest[info.src] = up.url;
-      console.log(`  uploaded ${info.name} -> ${up.url}`);
-    } else if ((data.uploads ?? []).length && !(data.failed ?? []).some((f) => f.filename === info.name)) {
-      failures.push(`${info.name}: the CDN's answer didn't mention this file`);
-    }
+  const form = new FormData();
+  for (const [name, item] of byName) form.append("files[]", new Blob([await item.data()]), name);
+  const res = await call("POST", "/uploads", form);
+  if (!res) return; // stopped, and call() has said why
+  for (const up of res.data.uploads ?? []) {
+    const item = byName.get(up.filename);
+    if (!item) continue;
+    byName.delete(up.filename);
+    console.log(`  uploaded ${item.name} -> ${up.url}`);
+    item.done(up.url);
   }
-  for (const f of data.failed ?? []) failures.push(`${f.filename}: ${f.reason}`);
-  if (status !== 201 && !(data.uploads ?? []).length) failures.push(`batch ${n + 1}: status ${status} ${data.message ?? ""}`);
+  const reasons = new Map((res.data.failed ?? []).map((f) => [f.filename, f.reason]));
+  const why = res.status === 201 || res.data.failed?.length ? "the CDN's answer didn't mention this file" : `status ${res.status} ${res.data.message ?? ""}`;
+  for (const [name, item] of byName) item.fail(reasons.get(name) ?? why.trim());
+  const full = [...reasons.values()].find((reason) => /storage quota/i.test(reason));
+  if (full) stopped = full; // the account is full, so the rest won't fit either
+}
+
+for (let at = 0; at < todo.length && !stopped; ) {
+  if (outOfTime()) { deferred.push(...todo.slice(at).map(([abs, i]) => i.src ?? path.relative(ROOT, abs))); break; }
+  const chunk = [];
+  for (let bytes = 0; at < todo.length && chunk.length < BATCH; at++) {
+    if (chunk.length && (bytes += todo[at][1].size) > BATCH_BYTES) break;
+    chunk.push(todo[at]);
+  }
+  await sendBatch(chunk.map(([abs, info]) => ({
+    name: info.name,
+    data: () => info.buf ?? readFile(abs),
+    done: (url) => {
+      urlFor.set(abs, url); manifest[info.hash] = url;
+      if (info.src) manifest[info.src] = url;
+    },
+    fail: (reason) => failures.push(`${info.name}: ${reason}`),
+  })));
 }
 
 // Copy external images through a queue.
-// The CDN fetches each image from its source site, and some sites (old Vercel deployments, for one)
-// answer "429 Too Many Requests" when asked too fast. So the queue keeps at most one request per
-// source site in flight, waits a gap between requests to the same site, widens that gap when a site
-// says 429, and puts the image back in the queue with a growing, jittered delay. Images whose source
-// answers 404 or 410 are tried again from the old rescue address and the Internet Archive; only when
-// neither has a copy is the image noted as gone in the manifest and reported, and not asked for again.
-// A site that refuses the CDN is not an error of this job: the image is noted, reported and left as it is.
-const CONCURRENCY = Number(process.env.CDN_CONCURRENCY ?? 4);      // requests in flight, all sites together
-const BASE_GAP = Number(process.env.CDN_HOST_GAP_MS ?? 1500);       // wait between requests to one site
+// We download them here, many at once, and send them to the CDN 20 at a time. The CDN saves the files of one
+// account one after another, so asking it for each picture on its own is slow and ties it up for everyone else.
+// From one site we take at most six at a time, which is what a browser opening the guide does. A site that
+// answers "429 Too Many Requests" gets one request at a time with a growing gap, and its image goes back in the
+// queue with a growing, jittered delay. When the site won't answer us at all, the CDN tries it once from its own
+// address. Images whose source answers 404 or 410 are tried again from the old rescue address and the Internet
+// Archive; only when neither has a copy is the image noted as gone in the manifest and reported, and not asked
+// for again. A site that refuses is not an error of this job: the image is noted, reported and left as it is.
+const CONCURRENCY = Number(process.env.CDN_CONCURRENCY ?? 24);      // downloads in flight, all sites together
+const PER_HOST = Number(process.env.CDN_PER_HOST ?? 6);             // downloads in flight from one site
+const BASE_GAP = Number(process.env.CDN_HOST_GAP_MS ?? 1500);       // wait between requests to a site that asked us to slow down
+const RETRY = Number(process.env.CDN_RETRY_MS ?? 5000);             // doubles with every try of the same image
 const MAX_GAP = 60_000;
 const MAX_TRIES = Number(process.env.CDN_MAX_TRIES ?? 6);
+const SEND = 20;                                                    // files in one upload
+const SENDING = 2;                                                  // uploads in flight
+const MAX_FILE = 100 * 2 ** 20;
+const MAX_WAITING = 200 * 2 ** 20;                                  // downloaded and not uploaded yet, so memory stays small
+const GENTLE = /(^|\.)archive\.org$/;                               // asks scripts to go one at a time
 
 const hostOf = (u) => { try { return new URL(u).host; } catch { return "?"; } };
-const hosts = new Map(); // host -> { gap, nextAt, busy }
-const hostState = (h) => hosts.get(h) ?? hosts.set(h, { gap: BASE_GAP, nextAt: 0, busy: false }).get(h);
+const hosts = new Map(); // host -> { max, slots, gap, nextAt, busy }
+const hostState = (h) => {
+  if (!hosts.has(h)) {
+    const max = GENTLE.test(h) ? 1 : PER_HOST;
+    hosts.set(h, { max, slots: max, gap: max === 1 ? BASE_GAP : 0, nextAt: 0, busy: 0 });
+  }
+  return hosts.get(h);
+};
+function slowDown(hs, seconds) {
+  hs.slots = 1;
+  hs.gap = Math.min(MAX_GAP, Math.max(BASE_GAP, hs.gap * 2));
+  if (seconds > 0) hs.nextAt = Math.max(hs.nextAt, Date.now() + Math.min(seconds * 1000, 5 * 60_000));
+}
+// Every picture that comes through eases a slowed-down site back toward its normal pace.
+function speedUp(hs) {
+  if (hs.max === 1) hs.gap = Math.max(BASE_GAP, hs.gap * 0.8);
+  else if (hs.gap > BASE_GAP / 2) hs.gap *= 0.8;
+  else { hs.gap = 0; hs.slots = Math.min(hs.max, hs.slots + 1); }
+}
 const jitter = (ms) => Math.round(ms * (0.75 + Math.random() * 0.5));
-const transient = (msg) => /Failed to download: (429|5\d\d)|timed? ?out|ECONNRESET|socket hang up/i.test(msg);
+const transient = (msg) => /Failed to download: (429|5\d\d)|timed? ?out|execution expired|end of file|ECONNRESET|socket hang up/i.test(msg);
 const missing = (msg) => /Failed to download: (404|410)/.test(msg);
 // The source's own "no". Anything else the CDN says (a bad key, a full account, its storage down) is a real failure.
 const REFUSAL = /Failed to download: [34]\d\d|Could not resolve hostname|no public ip address|certificate verify failed|\d+ redirects|File too large/i;
 const refusal = (msg, host) => msg.match(REFUSAL)?.[0] ?? (msg.includes(`Failed to open TCP connection to ${host}`) ? "no connection" : null);
+// What a downloaded file is, going by its first bytes. Some sites send a web page with a picture's name, and
+// GitHub calls an SVG plain text, so the name and the content type don't settle it.
+function pictureKind(buf) {
+  const at = (n, text) => buf.subarray(n, n + text.length).toString("latin1") === text;
+  if (at(0, "\x89PNG")) return "png";
+  if (at(0, "\xff\xd8\xff")) return "jpg";
+  if (at(0, "GIF8")) return "gif";
+  if (at(0, "RIFF") && at(8, "WEBP")) return "webp";
+  if (at(4, "ftyp")) return at(8, "avif") || at(8, "avis") ? "avif" : at(8, "hei") ? "heic" : "mp4";
+  if (at(0, "\x1a\x45\xdf\xa3")) return "webm";
+  if (at(0, "\x00\x00\x01\x00")) return "ico";
+  if (at(0, "BM")) return "bmp";
+  const head = buf.subarray(0, 4096).toString("utf8");
+  return /<svg[\s>]/i.test(head) && !/<html[\s>]|<!doctype html/i.test(head) ? "svg" : null;
+}
+function fileName(src, kind) {
+  let name = new URL(src).pathname.split("/").pop();
+  try { name = decodeURIComponent(name); } catch { /* keep it as it is */ }
+  const { name: stem, ext } = path.parse(cleanName(name) || "picture");
+  return stem.slice(0, 100) + (/^\.[a-z0-9]{2,5}$/i.test(ext) ? ext : `${ext}.${kind}`);
+}
+
 // Older CDN answers had no content_type; those count as pictures.
 const isPicture = (up) => !up.content_type || /^(image|video)\//i.test(up.content_type);
 
@@ -347,10 +408,10 @@ for (const u of remote.keys()) {
   if (manifest[u]) { urlFor.set(u, manifest[u]); continue; }
   if (manifest[`gone:${u}`]) { gone.push(u); continue; }
   if (refusedLately(u)) { refused.push(u); continue; }
-  queue.push({ u, tries: 0, readyAt: 0 });
+  queue.push({ u, tries: 0, readyAt: 0, askCdn: false });
 }
-let saved = 0;
-const saveSoon = async () => { if (++saved % 20 === 0) await writeFile(MANIFEST, JSON.stringify(manifest, null, 2) + "\n"); };
+let copied = 0;
+let asking = 0; // pictures the CDN is fetching for us right now
 
 // The site won't hand this picture over. Note the day, so it isn't asked again before 30 days have passed.
 function refuse(job, why) {
@@ -359,77 +420,162 @@ function refuse(job, why) {
   console.warn(`  refused by the source (${why}), asked again in ${REFUSED_DAYS} days: ${job.u}`);
 }
 
-async function copyOne(job) {
-  job.src ??= sourceUrl(job.u);
-  const h = hostOf(job.src), hs = hostState(h);
-  hs.busy = true;
+function finish(job, url) {
+  urlFor.set(job.u, url); manifest[job.u] = url;
+  delete manifest[`refused:${job.u}`];
+  copied++;
+  console.log(`  copied ${job.u} -> ${url}${job.src !== sourceUrl(job.u) ? ` (from ${job.src})` : ""}`);
+}
+function noteGone(job) {
+  manifest[`gone:${job.u}`] = today();
+  delete manifest[`refused:${job.u}`];
+  gone.push(job.u);
+  console.warn(`  gone at the source: ${job.u}`);
+}
+const again = (job, changes = {}) => queue.push(Object.assign(job, { tries: 0, readyAt: 0, askCdn: false }, changes));
+async function tryAnotherCopy(job) {
+  const next = (job.fallbacks ??= await fallbacksFor(job.u)).shift();
+  if (next) { console.warn(`  trying another copy: ${next}`); again(job, { src: next }); }
+  return !!next;
+}
+// Busy or not reachable just now: back in the queue, later each time.
+function later(job, h, why) {
+  if (++job.tries >= MAX_TRIES) {
+    deferred.push(job.u);
+    return console.warn(`  still busy after ${MAX_TRIES} tries, left for the next run: ${job.u}`);
+  }
+  const wait = jitter(Math.min(5 * 60_000, RETRY * 2 ** job.tries));
+  console.warn(`  ${h} busy (${why}), try ${job.tries + 1} of ${MAX_TRIES} in ${Math.round(wait / 1000)}s`);
+  job.readyAt = Date.now() + wait;
+  queue.push(job);
+}
+
+// Downloaded and waiting for the next upload. The same picture under two addresses goes up once.
+const outbox = []; // { hash, buf, jobs, name }
+const underway = new Map(); // hash -> the item, until the CDN has answered
+let waiting = 0; // bytes
+function putInOutbox(job, buf, kind) {
+  const hash = createHash("sha256").update(buf).digest("hex");
+  if (manifest[hash]) return finish(job, manifest[hash]);
+  if (underway.has(hash)) return underway.get(hash).jobs.push(job);
+  const item = { hash, buf, jobs: [job], name: fileName(job.src, kind) };
+  underway.set(hash, item);
+  outbox.push(item);
+  waiting += buf.length;
+}
+async function upload(items) {
+  const settle = (item) => { underway.delete(item.hash); waiting -= item.buf.length; };
+  await sendBatch(items.map((item) => ({
+    name: item.name,
+    data: () => item.buf,
+    done: (url) => { settle(item); manifest[item.hash] = url; for (const job of item.jobs) finish(job, url); },
+    fail: (reason) => {
+      settle(item);
+      for (const job of item.jobs) {
+        if (/^File size/.test(reason)) refuse(job, reason);
+        else failures.push(`${job.u}: ${reason}`);
+      }
+    },
+  })));
+  await writeFile(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");
+}
+
+async function download(job, h, hs) {
+  let res, buf;
   try {
-    const res = await call("POST", "/upload_from_url", JSON.stringify({ url: job.src }), { "Content-Type": "application/json" });
-    if (!res) return;
-    const { status, data } = res;
-    const msg = `${data.code ?? ""} ${data.message ?? ""}`;
-    if (data.url && !isPicture(data)) {
-      // The site answered with a web page instead of the picture (a login page, a "checking your browser"
-      // page, a "not found" page that says 200). Take the copy off the CDN again and leave the guide's link alone.
-      await call("DELETE", `/upload/${data.id}`);
-      const next = (job.fallbacks ??= await fallbacksFor(job.u)).shift();
-      if (next) { Object.assign(job, { src: next, tries: 0, readyAt: 0 }); queue.push(job); }
-      else refuse(job, `it sent ${data.content_type}, not a picture`);
-    } else if (data.url) {
-      urlFor.set(job.u, data.url); manifest[job.u] = data.url;
-      delete manifest[`refused:${job.u}`];
-      hs.gap = Math.max(BASE_GAP, Math.round(hs.gap * 0.8)); // ease back toward the normal pace
-      console.log(`  copied ${job.u} -> ${data.url}${job.src !== sourceUrl(job.u) ? ` (from ${job.src})` : ""}`);
-      await saveSoon();
-    } else if (missing(msg) && (job.fallbacks ??= await fallbacksFor(job.u)).length) {
-      job.src = job.fallbacks.shift();
-      job.tries = 0;
-      job.readyAt = 0;
-      console.warn(`  gone at ${h}, trying another copy: ${job.src}`);
-      queue.push(job);
-    } else if (missing(msg)) {
-      manifest[`gone:${job.u}`] = today();
-      delete manifest[`refused:${job.u}`];
-      gone.push(job.u);
-      console.warn(`  gone at the source: ${job.u}`);
-    } else if (transient(msg) && ++job.tries < MAX_TRIES) {
-      if (/429/.test(msg)) hs.gap = Math.min(MAX_GAP, hs.gap * 2); // slow down for this site
-      const wait = jitter(Math.min(5 * 60_000, 5000 * 2 ** job.tries));
-      job.readyAt = Date.now() + wait;
-      console.warn(`  ${h} busy (${msg.trim()}), try ${job.tries + 1} of ${MAX_TRIES} in ${Math.round(wait / 1000)}s`);
-      queue.push(job);
-    } else if (transient(msg)) {
-      deferred.push(job.u);
-      console.warn(`  still busy after ${MAX_TRIES} tries, left for the next run: ${job.u}`);
-    } else if (refusal(msg, h)) {
-      refuse(job, refusal(msg, h));
-    } else {
-      failures.push(`${job.u}: ${status} ${msg.trim()}`);
-    }
-  } finally {
-    hs.busy = false;
-    hs.nextAt = Date.now() + jitter(hs.gap);
+    res = await fetch(job.src, { redirect: "follow", signal: AbortSignal.timeout(60_000) });
+    if (res.ok && Number(res.headers.get("content-length")) <= MAX_FILE) buf = Buffer.from(await res.arrayBuffer());
+    else await res.body?.cancel();
+  } catch (e) {
+    // No such site, a bad certificate, a line that dropped: once more, then let the CDN try from its side.
+    if (job.tries) return again(job, { askCdn: true });
+    return later(job, h, e.cause?.code ?? e.message);
+  }
+  if (res.status === 404 || res.status === 410) { if (!(await tryAnotherCopy(job))) noteGone(job); return; }
+  if (res.status === 429 || res.status >= 500) {
+    if (res.status === 429) slowDown(hs, Number(res.headers.get("retry-after")));
+    return job.tries >= 2 ? again(job, { askCdn: true }) : later(job, h, res.status);
+  }
+  if (res.ok && !buf) return refuse(job, "File too large");
+  const kind = res.ok ? pictureKind(buf) : null;
+  if (!kind) return again(job, { askCdn: true }); // it says no to us, or sends a web page
+  speedUp(hs);
+  putInOutbox(job, buf, kind);
+}
+
+async function letCdnFetch(job, h, hs) {
+  const res = await call("POST", "/upload_from_url", JSON.stringify({ url: job.src }), { "Content-Type": "application/json" });
+  if (!res) return;
+  const { status, data } = res;
+  const msg = `${data.code ?? ""} ${data.message ?? ""}`;
+  if (data.url && !isPicture(data)) {
+    // The site answered with a web page instead of the picture (a login page, a "checking your browser"
+    // page, a "not found" page that says 200). Take the copy off the CDN again and leave the guide's link alone.
+    await call("DELETE", `/upload/${data.id}`);
+    if (!(await tryAnotherCopy(job))) refuse(job, `it sent ${data.content_type}, not a picture`);
+  } else if (data.url) {
+    speedUp(hs);
+    finish(job, data.url);
+  } else if (missing(msg)) {
+    if (!(await tryAnotherCopy(job))) noteGone(job);
+  } else if (transient(msg)) {
+    if (/429/.test(msg)) slowDown(hs);
+    later(job, h, msg.trim());
+  } else if (refusal(msg, h)) {
+    refuse(job, refusal(msg, h));
+  } else if (!job.retried) {
+    job.retried = true; // something this script doesn't know: once more, then it counts as failed
+    later(job, h, msg.trim() || status);
+  } else {
+    failures.push(`${job.u}: ${status} ${msg.trim()}`);
   }
 }
 
-const running = new Set();
-while (queue.length || running.size) {
+async function copyOne(job) {
+  const h = hostOf(job.src), hs = hostState(h);
+  hs.busy++;
+  const viaCdn = job.askCdn;
+  if (viaCdn) asking++;
+  try {
+    await (viaCdn ? letCdnFetch : download)(job, h, hs);
+  } finally {
+    hs.busy--;
+    if (viaCdn) asking--;
+    if (hs.gap) hs.nextAt = Math.max(hs.nextAt, Date.now() + jitter(hs.gap));
+  }
+}
+
+const running = new Set(), sending = new Set();
+const track = (set, promise) => { const p = promise.finally(() => set.delete(p)); set.add(p); };
+while (queue.length || running.size || outbox.length || sending.size) {
   if (stopped) break;
-  const now = Date.now();
-  if (outOfTime()) { console.warn("  time budget used up, the rest is left for the next run"); break; }
-  // Start whatever is ready: its own delay is over, its site isn't busy, and the site's gap has passed.
+  const now = Date.now(), late = outOfTime();
+  // Start whatever is ready: its own delay is over, its site has a free slot, and the site's gap has passed.
   let startedOne = false;
-  for (let i = 0; i < queue.length && running.size < CONCURRENCY; i++) {
-    const job = queue[i], hs = hostState(hostOf(job.src ?? sourceUrl(job.u)));
-    if (job.readyAt > now || hs.busy || hs.nextAt > now) continue;
+  for (let i = 0; !late && i < queue.length && running.size < CONCURRENCY && waiting < MAX_WAITING; i++) {
+    const job = queue[i];
+    const hs = hostState(hostOf((job.src ??= sourceUrl(job.u))));
+    if (job.readyAt > now || hs.busy >= hs.slots || hs.nextAt > now || (job.askCdn && asking >= SENDING)) continue;
     queue.splice(i--, 1);
-    const p = copyOne(job).finally(() => running.delete(p));
-    running.add(p);
+    track(running, copyOne(job));
     startedOne = true;
   }
-  if (!startedOne) await (running.size ? Promise.race([...running, sleep(250)]) : sleep(250));
+  // Upload a full batch, or what there is when nothing else is on its way.
+  const quiet = !running.size && (late || !queue.some((j) => j.readyAt <= now));
+  while (sending.size < SENDING && outbox.length && (outbox.length >= SEND || waiting > MAX_WAITING / 2 || quiet)) {
+    const items = [];
+    for (let bytes = 0; outbox.length && items.length < SEND; ) {
+      bytes += outbox[0].buf.length;
+      if (items.length && bytes > BATCH_BYTES) break;
+      items.push(outbox.shift());
+    }
+    track(sending, upload(items));
+    startedOne = true;
+  }
+  if (late && !running.size && !outbox.length && !sending.size) { console.warn("  time budget used up, the rest is left for the next run"); break; }
+  if (!startedOne) await Promise.race([...running, ...sending, sleep(100)]);
 }
-await Promise.all(running);
+await Promise.all([...running, ...sending]);
 deferred.push(...queue.map((j) => j.u)); // counted here, after the last requests have put back what they couldn't finish
 
 // Rewrite references, file by file. Each link is changed at its own place in the text, so the same address
@@ -460,7 +606,7 @@ if (!KEEP_LOCAL)
 // A short report for the GitHub Actions run page (and the log).
 const report = [
   "### Guide images",
-  `- Moved to the CDN this run: ${todo.filter(([abs]) => urlFor.has(abs)).length + saved}`,
+  `- Moved to the CDN this run: ${todo.filter(([abs]) => urlFor.has(abs)).length + copied}`,
   `- Left for the next run (source still rate-limited or out of time): ${deferred.length}`,
   `- Gone everywhere (404 or 410, no other copy found): ${gone.length}`,
   `- Refused by the source, so the guide keeps its link: ${refused.length}`,
