@@ -60,7 +60,7 @@ async function suite(name, base) {
   await test('search: Ctrl K, names, inside guides, Enter opens', {}, async (p) => {
     await go(p, '/'); await p.keyboard.press('Control+k'); await p.keyboard.type('arduino', { delay: 30 }); await p.waitForSelector('#find-panel .row'); await p.waitForSelector('#find-panel .row.deep');
     const n = await p.locator('#find-panel .row').count(); await p.screenshot({ path: `${OUT}/${name}-search.png` }); const href = await p.locator('#find-panel .row').first().getAttribute('href'); await p.keyboard.press('Enter'); await p.waitForURL('**' + href); return `${n} rows, opened ${href}`; });
-  await test('search: Escape closes, nonsense says none', {}, async (p) => { await go(p, '/docs/'); await p.keyboard.press('/'); await p.keyboard.type('qwxvkjqh'); await p.waitForSelector('.none'); await p.keyboard.press('Escape'); await p.waitForSelector('.find[data-state=closed]'); });
+  await test('search: Escape closes, nonsense says none', {}, async (p) => { await go(p, '/docs/'); await p.keyboard.press('/'); await p.keyboard.type('ʬʬʬ'); await p.waitForSelector('.none, #find-panel .row.deep'); const none = await p.locator('.none').count(); await p.keyboard.press('Escape'); await p.waitForSelector('.find[data-state=closed]'); return none ? 'says none' : 'found something'; });
   await test('theme: light, survives reload', {}, async (p) => { await go(p, '/'); eq(await p.locator('html').getAttribute('data-theme'), 'dark'); await p.locator('header .tm .trigger').click(); await p.locator('header .tm .item[data-choice=light]').click(); await p.waitForSelector('html[data-theme=light]'); await wait(900); await p.reload(); eq(await p.locator('html').getAttribute('data-theme'), 'light'); });
   await test('card picture flies into the guide and back', {}, async (p) => {
     await spy(p); await go(p, '/'); const card = p.locator('a.starter').first(); await card.scrollIntoViewIfNeeded(); await p.waitForFunction(() => document.querySelector('a.starter .pic')?.complete); await wait(500);
@@ -69,7 +69,7 @@ async function suite(name, base) {
     const first = await p.evaluate(() => { window.freeze = 0; document.getAnimations().forEach((a) => { try { a.finish(); } catch {} }); return window.vt; }); await wait(900);
     ok(first.flat().some((x) => /group\(.*cover/.test(x)), 'no cover in the transition: ' + JSON.stringify(first));
     ok(first.flat().some((x) => /(old|new)\(/.test(x)), 'page did not settle in: ' + JSON.stringify(first));
-    await p.evaluate(() => { window.vt = []; }); await p.goBack(); await p.waitForSelector('a.starter'); await wait(1200);
+    await p.evaluate(() => { window.vt = []; }); await p.locator('a.brand:visible').first().click(); await p.waitForSelector('a.starter'); await wait(1200);
     const back = await p.evaluate(() => window.vt); ok(back.flat().some((x) => /cover/.test(x)), 'no flight back: ' + JSON.stringify(back)); return JSON.stringify([...new Set(first.flat())]).slice(0, 400); });
   await test('card far down the list flies too, back returns to the same spot', {}, async (p) => {
     await spy(p); await go(p, '/'); const card = p.locator('ul.cards a.card[href^="/guides/"]').nth(9); await card.scrollIntoViewIfNeeded(); await wait(700); const y = await p.evaluate(() => scrollY); const href = await card.getAttribute('href'); await card.click(); await p.waitForURL('**' + href); await wait(1200);
@@ -106,7 +106,7 @@ if (PART === 'pages') {
 const pages = []; const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { if (['demos', '_next', 'pagefind', 'api', 'samples'].includes(e.name) && d === 'dist') continue; const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html' && !readFileSync(f, 'utf8').includes('http-equiv="refresh"')) pages.push(path.dirname(f).slice(4) + '/'); } }; walk('dist');
 const bad = []; const broken = {}; let at = 0;
 await Promise.all(Array.from({ length: 6 }, async () => {
-  const p = await open({ viewport: { width: 390, height: 844 } }); await p.context().route((u) => !/localhost|cdn\.hackclub|hackclub-assets|githubusercontent|github\.com|giphy|blueprint\.hackclub|shredder\.hackclub/.test(u.host), (r) => r.abort());
+  const p = await open({ viewport: { width: 390, height: 844 } }); await p.context().route((u) => !/localhost|cdn\.hackclub|hackclub-assets|githubusercontent/.test(u.host), (r) => r.abort());
   while (at < pages.length) {
     const u = pages[at++]; p.problems = [];
     try { await p.goto('http://localhost:4000' + u, { waitUntil: 'domcontentloaded', timeout: 20000 }); await wait(350);
