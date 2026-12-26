@@ -33,7 +33,6 @@ export default async function Program(props: Props) {
   const guides = /^<Library\b/m.test(entry.body) ? (await getGuides()).filter((g) => g.ysws === slug) : undefined;
   return (
     <PageFrame entry={entry} indexed={entry.data.pagefind !== false} toc={entry.data.tableOfContents !== false && <Toc items={toToc(headings)} />} title={<ProgramHead entry={entry} />}>
-      <JsonLd entry={entry} />
       <div className="page-body">
         <div className="sl-markdown-content">
           <div style={{ display: 'contents' }} dangerouslySetInnerHTML={{ __html: html }} />
@@ -41,6 +40,7 @@ export default async function Program(props: Props) {
         </div>
         <ArticleScripts id={entry.id} />
       </div>
+      <JsonLd entry={entry} />
     </PageFrame>
   );
 }

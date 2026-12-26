@@ -180,8 +180,9 @@ export function Search() {
   useEffect(() => {
     const box = list.current!;
     const place = () => {
+      if (!glow.current) return; // the page changed and took the bar with it
       const row = box.querySelector<HTMLElement>('a.row[data-active]');
-      const style = glow.current!.style;
+      const { style } = glow.current;
       style.opacity = row ? '1' : '0';
       if (!row) return;
       style.translate = `0 ${box.offsetTop + row.offsetTop}px`;

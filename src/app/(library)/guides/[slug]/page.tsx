@@ -31,10 +31,10 @@ export default async function Guide(props: Props) {
   const real = entry.data.type !== 'link'; // a link to a guide on another site has no credits or next steps here
   return (
     <PageFrame entry={entry} indexed={entry.data.pagefind !== false} toc={entry.data.tableOfContents !== false && <Toc items={toToc(headings)} />} title={<GuideHead entry={entry} />}>
-      <JsonLd entry={entry} />
       {real && <GuideMedia entry={entry} />}
       <Article id={entry.id} html={html} />
       {real && <GuideEnd entry={entry} />}
+      <JsonLd entry={entry} />
     </PageFrame>
   );
 }

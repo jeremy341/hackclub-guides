@@ -29,6 +29,8 @@
   flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; background: none; outline: none;
   font: inherit; font-size: 0.925rem; color: var(--g-ink);
 }
+/* The whole bar grows and turns red when you type in it, so the box inside needs no ring of its own. */
+:where(.find) input:focus-visible { outline: none; }
 :where(.find) input::placeholder { color: var(--g-muted); }
 :where(.find) input::-webkit-search-cancel-button { display: none; }
 :where(.find) .keys { display: flex; gap: 0.2rem; transition: opacity var(--m-base) var(--m-fluid); }

@@ -33,12 +33,12 @@ export default async function Home() {
   });
   return (
     <PageFrame entry={entry} title={<HomeHead />}>
-      <JsonLd entry={entry} />
       <div className="page-body">
         <div className="sl-markdown-content">
           <GuideLibrary starters={starters.map(toCard)} rows={rows} total={guides.length} programs={(await getPrograms()).map(toCardProgram)} sections={await getSections()} />
         </div>
       </div>
+      <JsonLd entry={entry} />
     </PageFrame>
   );
 }

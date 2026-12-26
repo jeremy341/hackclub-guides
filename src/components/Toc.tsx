@@ -94,7 +94,7 @@ export function Toc({ items }: { items: TocItem[] }) {
             <nav aria-labelledby="on-this-page--mobile">
               <details ref={details}>
                 <summary id="on-this-page--mobile" className="sl-flex">
-                  <span className="toggle sl-flex">On this page<svg className="sl-icon caret" style={{ '--sl-icon-size': '1rem' } as React.CSSProperties} viewBox="0 0 24 24" aria-hidden="true" /></span>
+                  <span className="toggle sl-flex">On this page<svg className="sl-icon caret" style={{ '--sl-icon-size': '1rem' } as React.CSSProperties} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1 1 0 0 0 0-1.42Z" /></svg></span>
                   <span className="display-current">{text}</span>
                 </summary>
                 <div className="dropdown" onClick={() => { details.current!.open = false; }}><List items={items} current={current} mobile /></div>
