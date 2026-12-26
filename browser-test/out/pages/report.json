@@ -1,0 +1,1511 @@
+{
+ "version": "159.0.8154.58",
+ "tests": [],
+ "notes": {
+  "brokenOutside": {
+   "github.com": [
+    18,
+    "https://github.com/wollygfx.png?size=64 on /guides/3d-models-with-zdog/"
+   ],
+   "media.giphy.com": [
+    28,
+    "https://media.giphy.com/media/5p2wQFyu8GsFO/giphy.gif on /guides/3d-mountain/"
+   ],
+   "web.archive.org": [
+    9,
+    "https://web.archive.org/web/20250921043638im_/https://cloud-el7ts8s43.vercel.app/0unknown.png on /guides/ar-with-echoar/"
+   ],
+   "shredder.hackclub.com": [
+    6,
+    "https://shredder.hackclub.com/guide-images/music/white-keys.png on /guides/basic-music-theory-for-game-makers/"
+   ],
+   "media2.giphy.com": [
+    7,
+    "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjJ6bXJ0emVheXoxdGw5b2Y5Mm8xNWFka3kxemc3Zjk3NHo4MHpuaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7aCPLAT9ZbS4VBHa/giphy.gif on /guides/beautiful-readmes/"
+   ],
+   "media.tenor.com": [
+    5,
+    "https://media.tenor.com/images/b9fa70678047d351c42397a375b222e9/tenor.gif on /guides/battleship/"
+   ],
+   "media4.giphy.com": [
+    6,
+    "https://media4.giphy.com/media/oF5oUYTOhvFnO/200.gif on /guides/battleship/"
+   ],
+   "media1.giphy.com": [
+    6,
+    "https://media1.giphy.com/media/jUwpNzg9IcyrK/giphy.gif on /guides/battleship/"
+   ],
+   "media0.giphy.com": [
+    6,
+    "https://media0.giphy.com/media/fX8mSey5xMn3Q5x4E9/giphy.gif on /guides/battleship/"
+   ],
+   "hips.hearstapps.com": [
+    1,
+    "https://hips.hearstapps.com/digitalspyuk.cdnds.net/16/45/1478516949-testify.gif on /guides/battleship/"
+   ],
+   "blueprint.hackclub.com": [
+    76,
+    "https://blueprint.hackclub.com/old-cdn/766c5aee15a8c57b1bd57467f3382fc68c0a627c_unnamed.gif on /guides/blinky-board-easyeda/"
+   ],
+   "files.catbox.moe": [
+    7,
+    "https://files.catbox.moe/t02j8o.png on /guides/blinky-board-kicad/"
+   ],
+   "cloud-ajv6et0c3-hack-club-bot.vercel.app": [
+    2,
+    "https://cloud-ajv6et0c3-hack-club-bot.vercel.app/0the_ppg256_article_image.webp on /guides/blot-10print/"
+   ],
+   "cloud-gal4nsl32-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-gal4nsl32-hack-club-bot.vercel.app/0image.png on /guides/blot-10print/"
+   ],
+   "cloud-eeo1n3h1p-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-eeo1n3h1p-hack-club-bot.vercel.app/0image.png on /guides/blot-10print/"
+   ],
+   "cloud-3xbhxnc09-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-3xbhxnc09-hack-club-bot.vercel.app/0image.png on /guides/blot-10print/"
+   ],
+   "cloud-e0wpk8chk-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-e0wpk8chk-hack-club-bot.vercel.app/0image.png on /guides/blot-10print/"
+   ],
+   "cloud-r9jbhouts-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-r9jbhouts-hack-club-bot.vercel.app/0im.webp on /guides/blot-cubic-disarray/"
+   ],
+   "cloud-ot8pxbd0h-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-ot8pxbd0h-hack-club-bot.vercel.app/0image.png on /guides/blot-cubic-disarray/"
+   ],
+   "cloud-i7potzeq3-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-i7potzeq3-hack-club-bot.vercel.app/00image-2-2.webp on /guides/blot-cellular-automata/"
+   ],
+   "cloud-4du3fnctv-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-4du3fnctv-hack-club-bot.vercel.app/00image-3.webp on /guides/blot-cellular-automata/"
+   ],
+   "upload.wikimedia.org": [
+    4,
+    "https://upload.wikimedia.org/wikipedia/commons/e/e2/One-d-cellular-automate-rule-30.gif on /guides/blot-cellular-automata/"
+   ],
+   "cloud-r14rh28dk-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-r14rh28dk-hack-club-bot.vercel.app/0image.png on /guides/blot-cellular-automata/"
+   ],
+   "cloud-alkz1n9h6-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-alkz1n9h6-hack-club-bot.vercel.app/0image.png on /guides/blot-cellular-automata/"
+   ],
+   "cloud-1w9qj075i-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-1w9qj075i-hack-club-bot.vercel.app/0image.png on /guides/blot-cellular-automata/"
+   ],
+   "cloud-ioqpd12zd-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-ioqpd12zd-hack-club-bot.vercel.app/0image.png on /guides/blot-cellular-automata/"
+   ],
+   "cloud-7rdff2vjy-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-7rdff2vjy-hack-club-bot.vercel.app/0250635645-9ce96217-bc5e-49cc-87b2-178681188eb3.webp on /guides/blot-draw-a-leaf/"
+   ],
+   "external-content.duckduckgo.com": [
+    1,
+    "https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2F4.bp.blogspot.com%2F-PkgzZc0jsVE%2FUMqYzFOzNLI%2FAAAAAAAAA3A%2FbCOqig095Lk%2Fs1600%2Fjoy_division-unknown_pleasures.jpg&f=1&nofb=1&ipt=966d8be0c759bd539613c5eaa7b35acc898bd99a43d050df6c9df643367314dc&ipo=images on /guides/blot-joy-division/"
+   ],
+   "cloud-osfrnfrf2-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-osfrnfrf2-hack-club-bot.vercel.app/0image.png on /guides/blot-joy-division/"
+   ],
+   "cloud-qogbw3upi-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-qogbw3upi-hack-club-bot.vercel.app/0260524306-bcaf04e7-a00e-4f98-aaed-01eeebf2c79c.webp on /guides/blot-square-disarray/"
+   ],
+   "cloud-bxuqstv0l-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-bxuqstv0l-hack-club-bot.vercel.app/00image-2.webp on /guides/blot-landscape/"
+   ],
+   "cloud-g5b83d93q-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-g5b83d93q-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-fgexi20ng-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-fgexi20ng-hack-club-bot.vercel.app/0test.png on /guides/blot-landscape/"
+   ],
+   "cloud-i3ygpagk6-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-i3ygpagk6-hack-club-bot.vercel.app/0test1.png on /guides/blot-landscape/"
+   ],
+   "cloud-oidzg4hcv-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-oidzg4hcv-hack-club-bot.vercel.app/0untitled_drawing__5_.png on /guides/blot-landscape/"
+   ],
+   "cloud-2d1gm9q2d-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-2d1gm9q2d-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-nngt3uf5z-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-nngt3uf5z-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-lp7dkev90-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-lp7dkev90-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-gfjjr08b1-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-gfjjr08b1-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-54f820d0z-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-54f820d0z-hack-club-bot.vercel.app/00roots.webp on /guides/blot-roots/"
+   ],
+   "cloud-79ah2o72z-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-79ah2o72z-hack-club-bot.vercel.app/00image.webp on /guides/blot-raymarching/"
+   ],
+   "cloud-mgfukhxlr-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-mgfukhxlr-hack-club-bot.vercel.app/00image__1_.webp on /guides/blot-triangle-mesh/"
+   ],
+   "cloud-i6dtyyfxm-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-i6dtyyfxm-hack-club-bot.vercel.app/01375.gif on /guides/capacitive-touch-sensor/"
+   ],
+   "cloud-q3gbbbgp4-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-q3gbbbgp4-hack-club-bot.vercel.app/0screenshot_2024-03-04_at_17.09.03.png on /guides/capacitive-touch-sensor/"
+   ],
+   "i.ytimg.com": [
+    19,
+    "https://i.ytimg.com/vi/ZBadb9-KWro/hqdefault.jpg on /guides/club-first-meeting-prep/"
+   ],
+   "camo.githubusercontent.com": [
+    1,
+    "https://camo.githubusercontent.com/2550f89160b7c53a6f846c1206c6ba20763f93f2546e981c250c191a48c6935d/68747470733a2f2f636c6f75642d707670766b706575632d6861636b2d636c75622d626f742e76657263656c2e6170702f3168736c2d636f6c6f722d776865656c2e706e67 on /guides/colorful-grammar/"
+   ],
+   "www.pinnacle.com": [
+    1,
+    "https://www.pinnacle.com/Cms_Data/Contents/Guest/Media/betting-articles/casino/Craps/in-article-how-to-play-craps-2.jpg on /guides/craps-simulator/"
+   ],
+   "i.pinimg.com": [
+    4,
+    "https://i.pinimg.com/originals/3a/34/6b/3a346b536b6a6f5de274bbbff7908ec0.gif on /guides/craps-simulator/"
+   ],
+   "pathfinder.hackclub.com": [
+    3,
+    "https://pathfinder.hackclub.com/public/render.png on /guides/create-your-own-efidget/"
+   ],
+   "media3.giphy.com": [
+    11,
+    "https://media3.giphy.com/media/3og0Iwmv38WmJBrYvS/200.gif on /guides/dialogue-tree/"
+   ],
+   "i.makeagif.com": [
+    1,
+    "https://i.makeagif.com/media/5-07-2014/7hQjSl.gif on /guides/dialogue-tree/"
+   ],
+   "24.media.tumblr.com": [
+    1,
+    "https://24.media.tumblr.com/tumblr_m72q5gpfZ91rps25mo1_500.gif on /guides/dialogue-tree/"
+   ],
+   "images.squarespace-cdn.com": [
+    1,
+    "https://images.squarespace-cdn.com/content/v1/562516c0e4b095e786b37604/1569883250050-HNCMTRS3DEIHY4CPB87S/ke17ZwdGBToddI8pDm48kOM0wi0zWgY49OChaGdbQod7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1UfAtPlxizjcWvBNqgWc_KYFyyq31ajrfWMcmXEH6sz4g7zs2yPjc1ECvpa5Zm_kMqw/yay.gif on /guides/dice-rolling/"
+   ],
+   "media1.tenor.com": [
+    6,
+    "https://media1.tenor.com/images/d17514e2c03ec6b0e67ba7f18439a011/tenor.gif on /guides/discord-message-bot/"
+   ],
+   "solder.hackclub.com": [
+    7,
+    "https://solder.hackclub.com/tutorial/easyeda-make-project.png on /guides/easyeda-tutorial/"
+   ],
+   "fabricate.hackclub.com": [
+    2,
+    "https://fabricate.hackclub.com/content/Images/midi-keypad/01-finished-pcb.webp on /guides/fabricate-midi-keypad/"
+   ],
+   "raw.githubusercontent.com": [
+    6,
+    "https://raw.githubusercontent.com/hackclub/go-ship/main/public/favicon.ico on /guides/go-first-program/"
+   ],
+   "hackpad.hackclub.com": [
+    78,
+    "https://hackpad.hackclub.com/favicon.ico on /guides/hackpad-adding-components/"
+   ],
+   "hwdocs.hackclub.dev": [
+    4,
+    "https://hwdocs.hackclub.dev/user-contrib-guides-media/drc-errors/drc-button.png on /guides/hardware-codex-drc-errors/"
+   ],
+   "teachyourmachine.hackclub.com": [
+    2,
+    "https://teachyourmachine.hackclub.com/assets/1.png on /guides/image-classifier-website/"
+   ],
+   "cloud-78tz90mvz-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-78tz90mvz-hack-club-bot.vercel.app/0screenshot_2024-03-02_at_09.55.48.png on /guides/led-resistor-circuit/"
+   ],
+   "overdrive.campfire.hackclub.com": [
+    17,
+    "https://overdrive.campfire.hackclub.com/top-down/assets/make-project.png on /guides/make-a-game-in-gamemaker/"
+   ],
+   "waveform.hackclub.com": [
+    5,
+    "https://waveform.hackclub.com/public/1vissonance.png on /guides/make-your-own-music-visualizer/"
+   ],
+   "docs.github.com": [
+    1,
+    "https://docs.github.com/assets/cb-143755/mw-1440/images/help/desktop/lets-get-started.webp on /guides/one-key-gambling-game/"
+   ],
+   "keyframe.hackclub.com": [
+    6,
+    "https://keyframe.hackclub.com/public/img/docs/p5js/final.gif on /guides/p5js-snowman/"
+   ],
+   "ghostship.hackclub.com": [
+    4,
+    "https://ghostship.hackclub.com/media/accountmake.png on /guides/p5js-ghost-game/"
+   ],
+   "files.slack.com": [
+    1,
+    "https://files.slack.com/files-pri/T0266FRGM-F01C8MC9L14/image_from_ios.jpg?pub_secret=b727cbb188 on /guides/parallax-effect/"
+   ],
+   "infill.hackclub.com": [
+    2,
+    "https://infill.hackclub.com/favicon.svg on /guides/plan-a-3d-printer/"
+   ],
+   "playground.hackclub.com": [
+    5,
+    "https://playground.hackclub.com/icon.png on /guides/playground-particles/"
+   ],
+   "images.unsplash.com": [
+    1,
+    "https://images.unsplash.com/photo-1605979257913-1704eb7b6246?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8cG9rZW1vbnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60 on /guides/python-pokedex/"
+   ],
+   "riceathon.hackclub.com": [
+    4,
+    "https://riceathon.hackclub.com/favicon.ico on /guides/riceathon-part-1-en-us/"
+   ],
+   "img.youtube.com": [
+    1,
+    "https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg on /guides/rick-roll/"
+   ],
+   "waypoint.hackclub.com": [
+    16,
+    "https://waypoint.hackclub.com/images/waypoint/waypoint-star.png on /guides/ros2-fundamentals/"
+   ],
+   "cdn.mahadk.com": [
+    1,
+    "https://cdn.mahadk.com/s/v3/a1ddf3058341e134_image.png on /guides/rust-egui-desktop-app/"
+   ],
+   "bashed.hackclub.com": [
+    1,
+    "https://bashed.hackclub.com/_ipx/_/guide-assets/windows/winver.png on /guides/set-up-bash-on-windows-with-wsl/"
+   ],
+   "shipfinity.hackclub.dev": [
+    3,
+    "https://shipfinity.hackclub.dev/bin3.png on /guides/shipfinity-onshape/"
+   ],
+   "cloud-il0b7j4pr-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-il0b7j4pr-hack-club-bot.vercel.app/0screen_shot_2021-04-14_at_11.51.08_am.png on /guides/slash-z-guide-2-scheduled-meetings/"
+   ],
+   "cloud-gjnywcsjd-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-gjnywcsjd-hack-club-bot.vercel.app/0screen_shot_2021-04-14_at_11.59.03_am.png on /guides/slash-z-guide-2-scheduled-meetings/"
+   ],
+   "cloud-roeyr4i1n-hack-club-bot.vercel.app": [
+    4,
+    "https://cloud-roeyr4i1n-hack-club-bot.vercel.app/0screen_shot_2021-04-14_at_11.59.54_am.png on /guides/slash-z-guide-2-scheduled-meetings/"
+   ],
+   "cloud-9zgxl6zn4-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-9zgxl6zn4-hack-club-bot.vercel.app/2screen_shot_2021-02-23_at_11.05.02_am.png on /guides/slash-z-guide-2-scheduled-meetings/"
+   ],
+   "snowglobe.hackclub.com": [
+    2,
+    "https://snowglobe.hackclub.com/imgs/screenshot.jpg on /guides/snowglobe-renpy-visual-novel/"
+   ],
+   "images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com": [
+    1,
+    "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eab6cc47-e9ea-4310-88ed-ba829f8f32f1/d9ocrek-b38472b3-ed5c-48fd-b4b8-43e0fe790afd.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvZWFiNmNjNDctZTllYS00MzEwLTg4ZWQtYmE4MjlmOGYzMmYxXC9kOW9jcmVrLWIzODQ3MmIzLWVkNWMtNDhmZC1iNGI4LTQzZTBmZTc5MGFmZC5naWYifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.0EL41U6STfj0sg5f6JPVu8fK_P0vw9_uOPPA7oPtErk on /guides/space-game/"
+   ],
+   "cdn.pixilart.com": [
+    1,
+    "https://cdn.pixilart.com/photos/orginal/3147e5b7f0ee4c7.gif on /guides/space-game/"
+   ],
+   "sprig.hackclub.com": [
+    1,
+    "https://sprig.hackclub.com/stories-tiny/sprig-front.jpeg on /guides/sprig/"
+   ],
+   "paper-attachments.dropbox.com": [
+    2,
+    "https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1662571780776_Screen+Shot+2022-09-07+at+1.12.57+PM.png on /guides/sprig-how-to-grow-a-sprig/"
+   ],
+   "storyboard.hackclub.com": [
+    8,
+    "https://storyboard.hackclub.com/docs-images/quickstart/image1.png on /guides/storyboard-quickstart-guide/"
+   ],
+   "encrypted-tbn0.gstatic.com": [
+    1,
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvQkf7XxeWyyU21eaVod6QFHm_ybFq9NbH8yWzcttTUw&s=10 on /guides/storytelling-101/"
+   ],
+   "newbietonovelist.com": [
+    1,
+    "https://newbietonovelist.com/wp-content/uploads/2020/09/pubcvdktacnbprdb0ooq_save_the_cat_beat_sheet_example.png?w=1024 on /guides/storytelling-101/"
+   ],
+   "viterbigradadmission.usc.edu": [
+    1,
+    "https://viterbigradadmission.usc.edu/wp-content/uploads/2017/07/Avinish-10.png on /guides/storytelling-101/"
+   ],
+   "reprap.org": [
+    1,
+    "https://reprap.org/forum/thumbcache/8ae/885/da4/f6b/336/1c4/d2c/8c7/34d/c71/d5_800x400.png on /guides/the-anicept-vex-my-adventures-with-a-corexy-3d-printer/"
+   ],
+   "hc-cdn.hel1.your-objectstorage.com": [
+    3,
+    "https://hc-cdn.hel1.your-objectstorage.com/s/v3/f82e0bb9a6d1804c3ed4815643d2e2b251dcc1fe_screen_shot_2025-06-06_at_11.13.51_am.png on /guides/the-anicept-vex-my-adventures-with-a-corexy-3d-printer/"
+   ],
+   "cloud-bc8fblv1k-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-bc8fblv1k-hack-club-bot.vercel.app/0image.png on /guides/timer-555-circuit/"
+   ],
+   "i.ibb.co": [
+    3,
+    "https://i.ibb.co/p0LHv5g/Slide-16-9-1.png on /guides/tier-list/"
+   ],
+   "fallout.hackclub.com": [
+    1,
+    "https://fallout.hackclub.com/docs-assets/requirements/good-journaling/bad-journal-image.webp on /guides/trek-journaling/"
+   ],
+   "dongle.hackclub.com": [
+    14,
+    "https://dongle.hackclub.com/docs/images/Pasted%20image%2020260825211226.png on /guides/usb-led-dongle/"
+   ],
+   "squeak.hackclub.com": [
+    1,
+    "https://squeak.hackclub.com/dore.png on /ysws/squeak/"
+   ]
+  }
+ },
+ "crawl": {
+  "pages": 689,
+  "bad": []
+ },
+ "compare": [
+  {
+   "page": "/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.24
+  },
+  {
+   "page": "/guides/blink/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.09
+  },
+  {
+   "page": "/guides/3d-website/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.08
+  },
+  {
+   "page": "/ysws/tty/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.06
+  },
+  {
+   "page": "/docs/write/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.03
+  },
+  {
+   "page": "/orpheus/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.02
+  },
+  {
+   "page": "/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.26
+  },
+  {
+   "page": "/guides/blink/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.1
+  },
+  {
+   "page": "/guides/3d-website/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.29
+  },
+  {
+   "page": "/ysws/tty/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.06
+  },
+  {
+   "page": "/docs/write/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.03
+  },
+  {
+   "page": "/orpheus/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.02
+  },
+  {
+   "page": "/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.25
+  },
+  {
+   "page": "/guides/blink/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.13
+  },
+  {
+   "page": "/guides/3d-website/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.51
+  },
+  {
+   "page": "/ysws/tty/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.1
+  },
+  {
+   "page": "/docs/write/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.04
+  },
+  {
+   "page": "/orpheus/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.04
+  },
+  {
+   "page": "/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.26
+  },
+  {
+   "page": "/guides/blink/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.13
+  },
+  {
+   "page": "/guides/3d-website/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.12
+  },
+  {
+   "page": "/ysws/tty/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.1
+  },
+  {
+   "page": "/docs/write/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.04
+  },
+  {
+   "page": "/orpheus/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.04
+  }
+ ],
+ "words": [
+  {
+   "u": "/guides/blink/",
+   "w": 390,
+   "total": 140,
+   "gone": 8,
+   "extra": 13,
+   "live": [
+    "[\"by\",56,268,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked Dec 2026\",16,653,132,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,3920,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,4223,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in Hardware\",35,4489,144,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Hardware\",35,4583,117,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ],
+   "here": [
+    "[\"by\",56,268,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked\",16,653,78,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\"Dec 2026\",94,653,54,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,3920,352,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",16,3944,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,4223,300,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/blink/",
+   "w": 1400,
+   "total": 243,
+   "gone": 29,
+   "extra": 34,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked Dec 2026\",308,629,132,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\"Previous in Hardware\",327,4595,144,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Hardware\",908,4595,117,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked\",308,629,78,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\"Dec 2026\",386,629,54,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",714,4245,296,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",404,4441,254,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,4595,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/",
+   "w": 1400,
+   "total": 605,
+   "gone": 110,
+   "extra": 125,
+   "live": [
+    "[\"Build real things, one step at a time. 576 guides on web, ga\",360,185,620,\"rgba(255, 246, 235, 0.78)\",\"19.2px\",\"400\",\"none\"]",
+    "[\"576\",433,806,20,\"rgba(255, 246, 235, 0.6)\",\"12.8px\",\"600\",\"none\"]",
+    "[\"PCB\",1106,805,27,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"35\",1140,806,14,\"rgba(255, 246, 235, 0.6)\",\"12.8px\",\"600\",\"none\"]",
+    "[\"Bots\",1205,805,30,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"34\",1369,806,14,\"rgba(255, 246, 235, 0.6)\",\"12.8px\",\"600\",\"none\"]"
+   ],
+   "here": [
+    "[\"Build real things, one step at a time.\",360,185,292,\"rgba(255, 246, 235, 0.78)\",\"19.2px\",\"400\",\"none\"]",
+    "[\"577\",652,185,29,\"rgba(255, 246, 235, 0.78)\",\"19.2px\",\"400\",\"none\"]",
+    "[\"guides\",681,185,57,\"rgba(255, 246, 235, 0.78)\",\"19.2px\",\"400\",\"none\"]",
+    "[\"on web, games, hardware and more\",360,185,620,\"rgba(255, 246, 235, 0.78)\",\"19.2px\",\"400\",\"none\"]",
+    "[\", written by Hack Clubbers for Hack Clubbers. Made something\",360,214,595,\"rgba(255, 246, 235, 0.78)\",\"19.2px\",\"400\",\"none\"]",
+    "[\"577\",433,806,20,\"rgba(255, 246, 235, 0.6)\",\"12.8px\",\"600\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/",
+   "w": 390,
+   "total": 562,
+   "gone": 99,
+   "extra": 125,
+   "live": [
+    "[\"Build real things, one step at a time. 576 guides on web, ga\",16,165,347,\"rgba(255, 246, 235, 0.78)\",\"17.6px\",\"400\",\"none\"]",
+    "[\"576\",50,764,20,\"rgba(255, 246, 235, 0.6)\",\"12.8px\",\"600\",\"none\"]",
+    "[\"Web\",118,763,29,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"Games\",221,763,46,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"83\",274,764,14,\"rgba(255, 246, 235, 0.6)\",\"12.8px\",\"600\",\"none\"]",
+    "[\"CAD\",606,763,29,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"600\",\"none\"]"
+   ],
+   "here": [
+    "[\"Build real things, one step at a time.\",16,165,268,\"rgba(255, 246, 235, 0.78)\",\"17.6px\",\"400\",\"none\"]",
+    "[\"577\",284,165,27,\"rgba(255, 246, 235, 0.78)\",\"17.6px\",\"400\",\"none\"]",
+    "[\"guides\",310,165,52,\"rgba(255, 246, 235, 0.78)\",\"17.6px\",\"400\",\"none\"]",
+    "[\"on web, games, hardware and more\",16,192,261,\"rgba(255, 246, 235, 0.78)\",\"17.6px\",\"400\",\"none\"]",
+    "[\", written by Hack Clubbers for Hack Clubbers. Made something\",16,192,342,\"rgba(255, 246, 235, 0.78)\",\"17.6px\",\"400\",\"none\"]",
+    "[\"577\",50,764,20,\"rgba(255, 246, 235, 0.6)\",\"12.8px\",\"600\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/3d-website/",
+   "w": 1400,
+   "total": 379,
+   "gone": 31,
+   "extra": 35,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"This guide was first run as a live workshop.\",358,1278,268,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"on figma.com\",724,1277,90,\"rgb(255, 246, 235)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"Previous in Web\",327,9810,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",950,9810,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"This guide was first run as a live workshop.\",358,1278,265,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"on\",724,1277,19,\"rgb(255, 246, 235)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"figma.com\",743,1277,71,\"rgb(255, 246, 235)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"People there love seeing new projects.\",404,9655,254,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,9810,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/typescript-with-hono/",
+   "w": 1400,
+   "total": 859,
+   "gone": 31,
+   "extra": 37,
+   "live": [
+    "[\"by\",369,297,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked Dec 2026\",308,704,132,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\", for the program it was first written for (ended)\",597,7343,314,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in RaspAPI\",327,7858,126,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in RaspAPI\",927,7858,98,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",369,297,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked\",308,704,78,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\"Dec 2026\",386,704,54,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\", for\",597,7343,29,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"the program it was first written for (ended)\",626,7343,284,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"; the original is on\",838,7468,120,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/3d-website/",
+   "w": 390,
+   "total": 260,
+   "gone": 8,
+   "extra": 12,
+   "live": [
+    "[\"by\",56,268,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"This guide was first run as a live workshop.\",66,965,254,\"rgba(255, 246, 235, 0.6)\",\"14.4px\",\"400\",\"none\"]",
+    "[\"on figma.com\",123,989,85,\"rgb(255, 246, 235)\",\"14.4px\",\"600\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,8585,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",35,8850,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",35,8944,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ],
+   "here": [
+    "[\"by\",56,268,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"This guide was first run as a live workshop.\",66,965,251,\"rgba(255, 246, 235, 0.6)\",\"14.4px\",\"400\",\"none\"]",
+    "[\"on\",123,989,18,\"rgb(255, 246, 235)\",\"14.4px\",\"600\",\"none\"]",
+    "[\"figma.com\",141,989,67,\"rgb(255, 246, 235)\",\"14.4px\",\"600\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,8585,300,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",36,8613,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/typescript-with-hono/",
+   "w": 390,
+   "total": 751,
+   "gone": 8,
+   "extra": 14,
+   "live": [
+    "[\"by\",77,334,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked Dec 2026\",16,718,132,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\", for the program it was first written for (ended)\",16,9086,318,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,9664,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in RaspAPI\",35,9929,126,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in RaspAPI\",35,10023,98,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ],
+   "here": [
+    "[\"by\",77,334,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked\",16,718,78,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\"Dec 2026\",94,718,54,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\", for\",73,9086,29,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"the program it was first written for (ended)\",16,9086,318,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"; the original is on\",16,9316,310,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/ysws/tty/",
+   "w": 1400,
+   "total": 164,
+   "gone": 30,
+   "extra": 31,
+   "live": [
+    "[\"4 guides\",439,518,54,\"rgba(255, 246, 235, 0.78)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"Last updated:\",884,1649,85,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"Dec 19, 2026\",970,1649,74,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"4\",439,518,9,\"rgba(255, 246, 235, 0.78)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"guides\",451,518,43,\"rgba(255, 246, 235, 0.78)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"Last updated:\",883,1649,85,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"Dec 26, 2026\",968,1649,76,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/ysws/tty/",
+   "w": 390,
+   "total": 59,
+   "gone": 10,
+   "extra": 11,
+   "live": [
+    "[\"4 guides\",147,497,54,\"rgb(255, 92, 114)\",\"15.2px\",\"600\",\"underline\"]",
+    "[\"Last updated:\",214,1671,85,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"Dec 19, 2026\",300,1671,74,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<img pic  drawn>\",16,1109,108,\"rgba(255, 246, 235, 0.06)\",81,\"\",\"\"]"
+   ],
+   "here": [
+    "[\"4\",147,497,9,\"rgb(255, 92, 114)\",\"15.2px\",\"600\",\"underline\"]",
+    "[\"guides\",159,497,43,\"rgb(255, 92, 114)\",\"15.2px\",\"600\",\"underline\"]",
+    "[\"Last updated:\",213,1671,85,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"Dec 26, 2026\",298,1671,76,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg sl-icon caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/ysws/pixl/",
+   "w": 390,
+   "total": 79,
+   "gone": 14,
+   "extra": 15,
+   "live": [
+    "[\"8 guides\",147,497,54,\"rgb(255, 92, 114)\",\"15.2px\",\"600\",\"underline\"]",
+    "[\"Last updated:\",214,2049,85,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"Dec 19, 2026\",300,2049,74,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<img pic  drawn>\",16,1028,108,\"rgba(255, 246, 235, 0.06)\",81,\"\",\"\"]"
+   ],
+   "here": [
+    "[\"8\",147,497,9,\"rgb(255, 92, 114)\",\"15.2px\",\"600\",\"underline\"]",
+    "[\"guides\",159,497,43,\"rgb(255, 92, 114)\",\"15.2px\",\"600\",\"underline\"]",
+    "[\"Last updated:\",213,2049,85,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"Dec 26, 2026\",298,2049,76,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg sl-icon caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/docs/",
+   "w": 1400,
+   "total": 85,
+   "gone": 9,
+   "extra": 9,
+   "live": [
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,188,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,240,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,292,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,188,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,240,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,292,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/docs/",
+   "w": 390,
+   "total": 49,
+   "gone": 3,
+   "extra": 3,
+   "live": [
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",16,1591,17,\"rgb(164, 157, 150)\",17,true,\"\"]"
+   ],
+   "here": [
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg sl-icon caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",16,1591,17,\"rgb(164, 157, 150)\",17,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/ysws/pixl/",
+   "w": 1400,
+   "total": 184,
+   "gone": 34,
+   "extra": 35,
+   "live": [
+    "[\"8 guides\",439,518,54,\"rgba(255, 246, 235, 0.78)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"Last updated:\",884,1884,85,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"Dec 19, 2026\",970,1884,74,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"8\",439,518,9,\"rgba(255, 246, 235, 0.78)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"guides\",451,518,43,\"rgba(255, 246, 235, 0.78)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"Last updated:\",883,1884,85,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"Dec 26, 2026\",968,1884,76,\"rgb(164, 157, 150)\",\"14px\",\"400\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/docs/write/",
+   "w": 1400,
+   "total": 184,
+   "gone": 9,
+   "extra": 9,
+   "live": [
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,154,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,546,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,598,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,154,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,546,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,598,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/docs/write/",
+   "w": 390,
+   "total": 138,
+   "gone": 3,
+   "extra": 3,
+   "live": [
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",16,3839,17,\"rgb(164, 157, 150)\",17,true,\"\"]"
+   ],
+   "here": [
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg sl-icon caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",16,3839,17,\"rgb(164, 157, 150)\",17,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/heidi/",
+   "w": 1400,
+   "total": 29,
+   "gone": 2,
+   "extra": 2,
+   "live": [
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/heidi/",
+   "w": 390,
+   "total": 12,
+   "gone": 0,
+   "extra": 0,
+   "live": [],
+   "here": []
+  },
+  {
+   "u": "/guides/ai-docs-getting-started/",
+   "w": 390,
+   "total": 182,
+   "gone": 5,
+   "extra": 7,
+   "live": [
+    "[\"by\",56,334,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in AI\",35,4420,89,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in AI\",35,4514,62,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,334,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,4420,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"AI\",111,4420,12,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",35,4514,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"AI\",84,4514,12,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/ai-docs-getting-started/",
+   "w": 1400,
+   "total": 270,
+   "gone": 22,
+   "extra": 24,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in AI\",327,3591,89,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in AI\",964,3591,62,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,3591,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"AI\",403,3591,12,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",964,3591,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"AI\",1013,3591,12,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/braize-browser-extension/",
+   "w": 1400,
+   "total": 312,
+   "gone": 28,
+   "extra": 29,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Next in Braize\",558,5349,91,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,136,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Next in\",558,5349,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Braize\",608,5349,42,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/braize-browser-extension/",
+   "w": 390,
+   "total": 205,
+   "gone": 4,
+   "extra": 5,
+   "live": [
+    "[\"by\",56,334,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Next in Braize\",35,5679,91,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,334,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Next in\",35,5679,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Braize\",84,5679,42,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg sl-icon caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/cpu-land-becoming-an-elf-lord/",
+   "w": 1400,
+   "total": 413,
+   "gone": 257,
+   "extra": 261,
+   "live": [
+    "[\"by\",369,297,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"ELF Header\",323,3090,99,\"rgb(255, 246, 235)\",\"20.8px\",\"700\",\"none\"]",
+    "[\"Every ELF file has an\",308,3138,146,\"rgba(255, 246, 235, 0.78)\",\"17px\",\"400\",\"none\"]",
+    "[\"ELF header\",454,3138,79,\"rgb(255, 92, 114)\",\"17px\",\"400\",\"underline\"]",
+    "[\". It has the very important job of conveying basic informati\",308,3138,730,\"rgba(255, 246, 235, 0.78)\",\"17px\",\"400\",\"none\"]",
+    "[\"What processor it’s designed to run on. ELF files can contai\",330,3211,694,\"rgba(255, 246, 235, 0.78)\",\"17px\",\"400\",\"none\"]"
+   ],
+   "here": [
+    "[\"by\",369,297,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"ELF Header\",323,3641,99,\"rgb(255, 246, 235)\",\"20.8px\",\"700\",\"none\"]",
+    "[\"Every ELF file has an\",308,3689,146,\"rgba(255, 246, 235, 0.78)\",\"17px\",\"400\",\"none\"]",
+    "[\"ELF header\",454,3689,79,\"rgb(255, 92, 114)\",\"17px\",\"400\",\"underline\"]",
+    "[\". It has the very important job of conveying basic informati\",308,3689,730,\"rgba(255, 246, 235, 0.78)\",\"17px\",\"400\",\"none\"]",
+    "[\"What processor it’s designed to run on. ELF files can contai\",330,3762,694,\"rgba(255, 246, 235, 0.78)\",\"17px\",\"400\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/cpu-land-becoming-an-elf-lord/",
+   "w": 390,
+   "total": 308,
+   "gone": 6,
+   "extra": 10,
+   "live": [
+    "[\"by\",77,334,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"MIT, moved here from the original with small changes for thi\",16,12393,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in Software\",35,12579,142,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Software\",35,12694,114,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",77,334,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"MIT\",16,12393,24,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,12393,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",16,12417,338,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,12579,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Software\",111,12579,65,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/express-backend/",
+   "w": 1400,
+   "total": 530,
+   "gone": 29,
+   "extra": 31,
+   "live": [
+    "[\"by\",348,271,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",327,11373,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",950,11373,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,271,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,11373,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",403,11373,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",950,11373,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",999,11373,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/express-backend/",
+   "w": 390,
+   "total": 402,
+   "gone": 5,
+   "extra": 7,
+   "live": [
+    "[\"by\",56,334,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",35,13137,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",35,13231,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,334,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,13137,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",111,13137,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",35,13231,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",84,13231,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/intro-to-raspi/",
+   "w": 1400,
+   "total": 336,
+   "gone": 28,
+   "extra": 32,
+   "live": [
+    "[\"by\",348,325,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Hardware\",327,9075,144,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Hardware\",908,9075,117,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,325,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",714,8724,296,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",404,8920,254,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,9075,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Hardware\",403,9075,68,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",908,9075,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/godot-platformer/",
+   "w": 1400,
+   "total": 374,
+   "gone": 32,
+   "extra": 36,
+   "live": [
+    "[\"by\",348,297,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Prefer watching? The video walks through the same steps.\",358,1259,371,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"on figma.com\",827,1258,90,\"rgb(255, 246, 235)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"Previous in Games\",327,14149,119,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Games\",934,14149,92,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,297,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Prefer watching? The video walks through the same steps.\",358,1259,368,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"on\",827,1258,19,\"rgb(255, 246, 235)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"figma.com\",846,1258,71,\"rgb(255, 246, 235)\",\"15.2px\",\"600\",\"none\"]",
+    "[\"People there love seeing new projects.\",404,13994,254,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,14149,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/intro-to-raspi/",
+   "w": 390,
+   "total": 233,
+   "gone": 7,
+   "extra": 11,
+   "live": [
+    "[\"by\",56,363,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,9702,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,10005,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in Hardware\",35,10271,144,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Hardware\",35,10365,117,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,363,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,9702,352,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",16,9726,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,10005,300,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",36,10033,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,10271,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/godot-platformer/",
+   "w": 390,
+   "total": 248,
+   "gone": 7,
+   "extra": 11,
+   "live": [
+    "[\"by\",56,334,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"on figma.com\",234,1001,85,\"rgb(255, 246, 235)\",\"14.4px\",\"600\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,13947,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in Games\",35,14212,119,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Games\",35,14306,92,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,334,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"on\",234,1001,18,\"rgb(255, 246, 235)\",\"14.4px\",\"600\",\"none\"]",
+    "[\"figma.com\",252,1001,67,\"rgb(255, 246, 235)\",\"14.4px\",\"600\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,13947,300,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",36,13975,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,14212,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/linux-basics/",
+   "w": 1400,
+   "total": 280,
+   "gone": 24,
+   "extra": 26,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Terminal\",327,3948,138,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Terminal\",915,3948,111,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,3948,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Terminal\",403,3948,61,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",915,3948,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Terminal\",964,3948,61,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/linux-basics/",
+   "w": 390,
+   "total": 195,
+   "gone": 5,
+   "extra": 7,
+   "live": [
+    "[\"by\",56,297,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Terminal\",35,5803,138,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Terminal\",35,5897,111,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,297,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,5803,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Terminal\",111,5803,61,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",35,5897,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Terminal\",84,5897,61,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/nextjs-starter/",
+   "w": 1400,
+   "total": 1199,
+   "gone": 21,
+   "extra": 26,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked Dec 2026\",308,649,132,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",327,11069,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",950,11069,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked\",308,649,78,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\"Dec 2026\",386,649,54,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",714,10718,296,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",404,10914,254,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,11069,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/prepare-your-hardware-project-repository/",
+   "w": 1400,
+   "total": 242,
+   "gone": 26,
+   "extra": 27,
+   "live": [
+    "[\"by\",348,325,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,134,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,168,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,325,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",404,3633,254,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon>\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg sl-icon caret>\",231,134,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/nextjs-starter/",
+   "w": 390,
+   "total": 1113,
+   "gone": 8,
+   "extra": 13,
+   "live": [
+    "[\"by\",56,297,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked Dec 2026\",16,682,132,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,14150,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,14454,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",35,14719,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",35,14814,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ],
+   "here": [
+    "[\"by\",56,297,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Last checked\",16,682,78,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\"Dec 2026\",94,682,54,\"rgba(255, 246, 235, 0.6)\",\"13.6px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,14150,352,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",16,14174,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,14454,300,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/prepare-your-hardware-project-repository/",
+   "w": 390,
+   "total": 138,
+   "gone": 4,
+   "extra": 5,
+   "live": [
+    "[\"by\",56,363,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,4612,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,363,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,4612,300,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",36,4640,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg sl-icon caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/scrapbook-css/",
+   "w": 1400,
+   "total": 554,
+   "gone": 28,
+   "extra": 31,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Next in Web\",574,10899,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,136,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",714,10548,296,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",404,10744,254,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Next in\",574,10899,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",623,10899,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/scrapbook-css/",
+   "w": 390,
+   "total": 445,
+   "gone": 6,
+   "extra": 9,
+   "live": [
+    "[\"by\",56,297,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,12738,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,13041,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Next in Web\",35,13307,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,297,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,12738,352,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",16,12762,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,13041,300,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",36,13069,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Next in\",35,13307,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/sound-galaxy/",
+   "w": 390,
+   "total": 884,
+   "gone": 7,
+   "extra": 11,
+   "live": [
+    "[\"by\",56,297,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,11363,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,11667,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",35,11932,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",35,12026,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,297,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\", moved here from the original with small changes for this s\",16,11363,352,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",16,11387,356,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"Share what you made in the #ship channel on the Hack Club Sl\",36,11667,300,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",36,11695,302,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,11932,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/sound-galaxy/",
+   "w": 1400,
+   "total": 953,
+   "gone": 20,
+   "extra": 24,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",327,10015,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",950,10015,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\". This page is shared under the same licence.\",714,9665,296,\"rgb(255, 246, 235)\",\"16px\",\"400\",\"none\"]",
+    "[\"People there love seeing new projects.\",404,9860,254,\"rgba(255, 246, 235, 0.6)\",\"16px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,10015,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",403,10015,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",950,10015,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]"
+   ]
+  },
+  {
+   "u": "/guides/tagless-react-canvas-counter/",
+   "w": 1400,
+   "total": 1341,
+   "gone": 20,
+   "extra": 22,
+   "live": [
+    "[\"by\",348,325,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Tagless\",327,11240,128,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Tagless\",924,11240,101,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,325,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,11240,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Tagless\",403,11240,52,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",924,11240,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Tagless\",974,11240,52,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/tagless-react-canvas-counter/",
+   "w": 390,
+   "total": 1268,
+   "gone": 5,
+   "extra": 7,
+   "live": [
+    "[\"by\",56,363,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Tagless\",35,13859,128,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Tagless\",35,13953,101,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,363,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,13859,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Tagless\",111,13859,52,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",35,13953,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Tagless\",84,13953,52,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/waffles-javascript/",
+   "w": 1400,
+   "total": 1278,
+   "gone": 29,
+   "extra": 31,
+   "live": [
+    "[\"by\",348,242,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",327,9804,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",950,9804,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg >\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg >\",1303,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]",
+    "[\"<svg caret>\",231,102,16,\"rgba(255, 246, 235, 0.6)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",348,242,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",327,9804,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",403,9804,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",950,9804,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",999,9804,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon>\",1271,22,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ]
+  },
+  {
+   "u": "/guides/waffles-javascript/",
+   "w": 390,
+   "total": 1165,
+   "gone": 5,
+   "extra": 7,
+   "live": [
+    "[\"by\",56,334,18,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in Web\",35,11425,103,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in Web\",35,11519,76,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]",
+    "[\"<svg caret>\",115,76,16,\"rgba(0, 0, 0, 0)\",16,true,\"\"]"
+   ],
+   "here": [
+    "[\"by\",56,334,15,\"rgba(255, 246, 235, 0.6)\",\"15.2px\",\"400\",\"none\"]",
+    "[\"Previous in\",35,11425,77,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",111,11425,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Next in\",35,11519,49,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"Web\",84,11519,26,\"rgba(255, 246, 235, 0.6)\",\"12.48px\",\"700\",\"none\"]",
+    "[\"<svg sl-icon open-menu>\",342,20,20,\"rgb(23, 23, 29)\",20,true,\"\"]"
+   ]
+  }
+ ]
+}
