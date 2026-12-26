@@ -1,0 +1,839 @@
+{
+ "version": "159.0.8154.58",
+ "tests": [
+  {
+   "site": "server",
+   "what": "home page opens",
+   "ok": true,
+   "note": "66 cards"
+  },
+  {
+   "site": "server",
+   "what": "topic tab filters, address follows, reload keeps it, clear works",
+   "ok": true,
+   "note": "144 guides found"
+  },
+  {
+   "site": "server",
+   "what": "level dropdown filters",
+   "ok": true,
+   "note": "393 guides found"
+  },
+  {
+   "site": "server",
+   "what": "filtered link opens filtered, show more adds cards",
+   "ok": true,
+   "note": "24 then 48, 87 guides found"
+  },
+  {
+   "site": "server",
+   "what": "search: Ctrl K, names, inside guides, Enter opens",
+   "ok": true,
+   "note": "10 rows, opened /guides/uno/"
+  },
+  {
+   "site": "server",
+   "what": "search: Escape closes, nonsense says none",
+   "ok": false,
+   "error": "page.waitForSelector: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('.none') to be visible\n"
+  },
+  {
+   "site": "server",
+   "what": "theme: light, survives reload",
+   "ok": true
+  },
+  {
+   "site": "server",
+   "what": "card picture flies into the guide and back",
+   "ok": false,
+   "error": "no cover in the transition: [[\"::view-transition-group(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-group(site-sidebar)\",\"::view-transition-group(site-header)\",\"::view-transition-old(root)\",\"::view-transition-old(_t_0_)\",\"::view-transition-new(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-new(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-old(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-old(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-new(site-sidebar)\",\"::view-transition-new(site-sidebar)\",\"::view-transition-old(site-sidebar)\",\"::view-transition-old(site-sidebar)\",\"::view-transition-new(site-header)\",\"::view-transition-new(site-header)\",\"::view-transition-old(site-header)\",\"::view-transition-old(site-header)\",\"::view-transition-new(_t_1_)\",\"::view-transition-group(root)\",\"::view-transition\"]]"
+  },
+  {
+   "site": "server",
+   "what": "card far down the list flies too, back returns to the same spot",
+   "ok": false,
+   "error": "no flight: [[\"::view-transition-group(site-sidebar)\",\"::view-transition-group(site-header)\",\"::view-transition-group(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-old(root)\",\"::view-transition-old(_t_0_)\",\"::view-transition-new(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-new(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-old(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-old(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-new(site-sidebar)\",\"::view-transition-new(site-sidebar)\",\"::view-transition-old(site-sidebar)\",\"::view-transition-old(site-sidebar)\",\"::view-transition-new(site-header)\",\"::view-transition-new(site-header)\",\"::view-transition-old(site-header)\",\"::view-transition-old(site"
+  },
+  {
+   "site": "server",
+   "what": "less motion: nothing moves",
+   "ok": false,
+   "error": "moving parts: got 2, wanted 0"
+  },
+  {
+   "site": "server",
+   "what": "sidebar: opens a topic, stays open on the next page, marks it, hides",
+   "ok": false,
+   "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#starlight__sidebar').locator('details[open] details[open] a[href^=\"/guides/\"], details[open] a[href^=\"/guides/\"]').first() to be visible\n    20 × locator resolved to hidden <a href=\"/guides/preface/\">…</a>\n"
+  },
+  {
+   "site": "server",
+   "what": "guide: table of contents follows, links jump",
+   "ok": true
+  },
+  {
+   "site": "server",
+   "what": "guide: copy button copies code",
+   "ok": true,
+   "note": "import { Hono } from \"hono\";\n\nconst app = new Hono();\n\napp.g"
+  },
+  {
+   "site": "server",
+   "what": "guide: copy button works after moving there from another page",
+   "ok": true
+  },
+  {
+   "site": "server",
+   "what": "guide: video plays only on a press",
+   "ok": true
+  },
+  {
+   "site": "server",
+   "what": "guide: picture viewer opens and closes",
+   "ok": true
+  },
+  {
+   "site": "server",
+   "what": "guide: PDF, 3D model and checklist",
+   "ok": true,
+   "note": "1 model canvas"
+  },
+  {
+   "site": "server",
+   "what": "guide: leaving while the PDF loads is clean",
+   "ok": false,
+   "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('a.brand').first()\n    - locator resolved to <a href=\"/\" class=\"site-title brand\">…</a>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    14 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n"
+  },
+  {
+   "site": "server",
+   "what": "program page: header, list and its own search",
+   "ok": true,
+   "note": "4 then 1"
+  },
+  {
+   "site": "server",
+   "what": "docs: menu moves between pages and back to the guides",
+   "ok": true
+  },
+  {
+   "site": "server",
+   "what": "404 suggests a guide",
+   "ok": true,
+   "note": "Build a game (with explosions!)"
+  },
+  {
+   "site": "server",
+   "what": "old address leads to the guide",
+   "ok": true
+  },
+  {
+   "site": "server",
+   "what": "finished project opens",
+   "ok": true
+  },
+  {
+   "site": "server",
+   "what": "phone: menu opens, a link closes it",
+   "ok": false,
+   "error": "page problems: error: TypeError: Cannot read properties of null (reading 'style')\n    at ResizeObserver.t (http://localhost:3000/_next/static/chunks/1m75x3utvap7d.js:1:13871)"
+  },
+  {
+   "site": "server",
+   "what": "phone: filter sheet",
+   "ok": true,
+   "note": "393 guides found"
+  },
+  {
+   "site": "server",
+   "what": "phone: card flies into the guide",
+   "ok": false,
+   "error": "no flight"
+  },
+  {
+   "site": "files",
+   "what": "home page opens",
+   "ok": true,
+   "note": "66 cards"
+  },
+  {
+   "site": "files",
+   "what": "topic tab filters, address follows, reload keeps it, clear works",
+   "ok": true,
+   "note": "144 guides found"
+  },
+  {
+   "site": "files",
+   "what": "level dropdown filters",
+   "ok": true,
+   "note": "393 guides found"
+  },
+  {
+   "site": "files",
+   "what": "filtered link opens filtered, show more adds cards",
+   "ok": true,
+   "note": "24 then 48, 87 guides found"
+  },
+  {
+   "site": "files",
+   "what": "search: Ctrl K, names, inside guides, Enter opens",
+   "ok": true,
+   "note": "10 rows, opened /guides/uno/"
+  },
+  {
+   "site": "files",
+   "what": "search: Escape closes, nonsense says none",
+   "ok": false,
+   "error": "page.waitForSelector: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('.none') to be visible\n"
+  },
+  {
+   "site": "files",
+   "what": "theme: light, survives reload",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "card picture flies into the guide and back",
+   "ok": false,
+   "error": "no cover in the transition: [[\"::view-transition-group(site-sidebar)\",\"::view-transition-group(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-group(site-header)\",\"::view-transition-old(root)\",\"::view-transition-old(_t_0_)\",\"::view-transition-new(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-new(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-old(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-old(r-Y292ZXItZ3VpZGVzL3lvdXItZmlyc3Qtc2hpcA)\",\"::view-transition-new(site-sidebar)\",\"::view-transition-new(site-sidebar)\",\"::view-transition-old(site-sidebar)\",\"::view-transition-old(site-sidebar)\",\"::view-transition-new(site-header)\",\"::view-transition-new(site-header)\",\"::view-transition-old(site-header)\",\"::view-transition-old(site-header)\",\"::view-transition-new(_t_1_)\",\"::view-transition-group(root)\",\"::view-transition\"]]"
+  },
+  {
+   "site": "files",
+   "what": "card far down the list flies too, back returns to the same spot",
+   "ok": false,
+   "error": "no flight: [[\"::view-transition-group(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-group(site-sidebar)\",\"::view-transition-group(site-header)\",\"::view-transition-old(root)\",\"::view-transition-old(_t_0_)\",\"::view-transition-new(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-new(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-old(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-old(r-Y292ZXItZ3VpZGVzL2Jhc2ljLW11c2ljLXRoZW9yeS1mb3ItZ2FtZS1tYWtlcnM)\",\"::view-transition-new(site-sidebar)\",\"::view-transition-new(site-sidebar)\",\"::view-transition-old(site-sidebar)\",\"::view-transition-old(site-sidebar)\",\"::view-transition-new(site-header)\",\"::view-transition-new(site-header)\",\"::view-transition-old(site-header)\",\"::view-transition-old(site"
+  },
+  {
+   "site": "files",
+   "what": "less motion: nothing moves",
+   "ok": false,
+   "error": "moving parts: got 2, wanted 0"
+  },
+  {
+   "site": "files",
+   "what": "sidebar: opens a topic, stays open on the next page, marks it, hides",
+   "ok": false,
+   "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#starlight__sidebar').locator('details[open] details[open] a[href^=\"/guides/\"], details[open] a[href^=\"/guides/\"]').first() to be visible\n    20 × locator resolved to hidden <a href=\"/guides/preface/\">…</a>\n"
+  },
+  {
+   "site": "files",
+   "what": "guide: table of contents follows, links jump",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: copy button copies code",
+   "ok": true,
+   "note": "import { Hono } from \"hono\";\n\nconst app = new Hono();\n\napp.g"
+  },
+  {
+   "site": "files",
+   "what": "guide: copy button works after moving there from another page",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: video plays only on a press",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: picture viewer opens and closes",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "guide: PDF, 3D model and checklist",
+   "ok": true,
+   "note": "1 model canvas"
+  },
+  {
+   "site": "files",
+   "what": "guide: leaving while the PDF loads is clean",
+   "ok": false,
+   "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('a.brand').first()\n    - locator resolved to <a href=\"/\" class=\"site-title brand\">…</a>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    14 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n"
+  },
+  {
+   "site": "files",
+   "what": "program page: header, list and its own search",
+   "ok": true,
+   "note": "4 then 1"
+  },
+  {
+   "site": "files",
+   "what": "docs: menu moves between pages and back to the guides",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "404 suggests a guide",
+   "ok": true,
+   "note": "Prepare a hardware project repository"
+  },
+  {
+   "site": "files",
+   "what": "old address leads to the guide",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "finished project opens",
+   "ok": true
+  },
+  {
+   "site": "files",
+   "what": "phone: menu opens, a link closes it",
+   "ok": false,
+   "error": "page problems: error: TypeError: Cannot read properties of null (reading 'style')\n    at ResizeObserver.t (http://localhost:4000/_next/static/chunks/1m75x3utvap7d.js:1:13871)"
+  },
+  {
+   "site": "files",
+   "what": "phone: filter sheet",
+   "ok": true,
+   "note": "393 guides found"
+  },
+  {
+   "site": "files",
+   "what": "phone: card flies into the guide",
+   "ok": false,
+   "error": "no flight"
+  }
+ ],
+ "notes": {
+  "brokenOutside": {
+   "github.com": [
+    387,
+    "https://github.com/linkai101.png?size=64 on /guides/3d-club-village/"
+   ],
+   "media.giphy.com": [
+    28,
+    "https://media.giphy.com/media/5p2wQFyu8GsFO/giphy.gif on /guides/3d-mountain/"
+   ],
+   "web.archive.org": [
+    9,
+    "https://web.archive.org/web/20250921043638im_/https://cloud-el7ts8s43.vercel.app/0unknown.png on /guides/ar-with-echoar/"
+   ],
+   "shredder.hackclub.com": [
+    6,
+    "https://shredder.hackclub.com/guide-images/music/white-keys.png on /guides/basic-music-theory-for-game-makers/"
+   ],
+   "media2.giphy.com": [
+    7,
+    "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjJ6bXJ0emVheXoxdGw5b2Y5Mm8xNWFka3kxemc3Zjk3NHo4MHpuaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7aCPLAT9ZbS4VBHa/giphy.gif on /guides/beautiful-readmes/"
+   ],
+   "media.tenor.com": [
+    5,
+    "https://media.tenor.com/images/b9fa70678047d351c42397a375b222e9/tenor.gif on /guides/battleship/"
+   ],
+   "media4.giphy.com": [
+    6,
+    "https://media4.giphy.com/media/oF5oUYTOhvFnO/200.gif on /guides/battleship/"
+   ],
+   "media1.giphy.com": [
+    6,
+    "https://media1.giphy.com/media/jUwpNzg9IcyrK/giphy.gif on /guides/battleship/"
+   ],
+   "media0.giphy.com": [
+    6,
+    "https://media0.giphy.com/media/fX8mSey5xMn3Q5x4E9/giphy.gif on /guides/battleship/"
+   ],
+   "hips.hearstapps.com": [
+    1,
+    "https://hips.hearstapps.com/digitalspyuk.cdnds.net/16/45/1478516949-testify.gif on /guides/battleship/"
+   ],
+   "blueprint.hackclub.com": [
+    76,
+    "https://blueprint.hackclub.com/old-cdn/766c5aee15a8c57b1bd57467f3382fc68c0a627c_unnamed.gif on /guides/blinky-board-easyeda/"
+   ],
+   "files.catbox.moe": [
+    7,
+    "https://files.catbox.moe/t02j8o.png on /guides/blinky-board-kicad/"
+   ],
+   "cloud-i7potzeq3-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-i7potzeq3-hack-club-bot.vercel.app/00image-2-2.webp on /guides/blot-cellular-automata/"
+   ],
+   "cloud-4du3fnctv-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-4du3fnctv-hack-club-bot.vercel.app/00image-3.webp on /guides/blot-cellular-automata/"
+   ],
+   "upload.wikimedia.org": [
+    4,
+    "https://upload.wikimedia.org/wikipedia/commons/e/e2/One-d-cellular-automate-rule-30.gif on /guides/blot-cellular-automata/"
+   ],
+   "cloud-r14rh28dk-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-r14rh28dk-hack-club-bot.vercel.app/0image.png on /guides/blot-cellular-automata/"
+   ],
+   "cloud-alkz1n9h6-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-alkz1n9h6-hack-club-bot.vercel.app/0image.png on /guides/blot-cellular-automata/"
+   ],
+   "cloud-1w9qj075i-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-1w9qj075i-hack-club-bot.vercel.app/0image.png on /guides/blot-cellular-automata/"
+   ],
+   "cloud-ioqpd12zd-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-ioqpd12zd-hack-club-bot.vercel.app/0image.png on /guides/blot-cellular-automata/"
+   ],
+   "cloud-ajv6et0c3-hack-club-bot.vercel.app": [
+    2,
+    "https://cloud-ajv6et0c3-hack-club-bot.vercel.app/0the_ppg256_article_image.webp on /guides/blot-10print/"
+   ],
+   "cloud-gal4nsl32-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-gal4nsl32-hack-club-bot.vercel.app/0image.png on /guides/blot-10print/"
+   ],
+   "cloud-eeo1n3h1p-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-eeo1n3h1p-hack-club-bot.vercel.app/0image.png on /guides/blot-10print/"
+   ],
+   "cloud-3xbhxnc09-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-3xbhxnc09-hack-club-bot.vercel.app/0image.png on /guides/blot-10print/"
+   ],
+   "cloud-e0wpk8chk-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-e0wpk8chk-hack-club-bot.vercel.app/0image.png on /guides/blot-10print/"
+   ],
+   "cloud-r9jbhouts-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-r9jbhouts-hack-club-bot.vercel.app/0im.webp on /guides/blot-cubic-disarray/"
+   ],
+   "cloud-ot8pxbd0h-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-ot8pxbd0h-hack-club-bot.vercel.app/0image.png on /guides/blot-cubic-disarray/"
+   ],
+   "cloud-7rdff2vjy-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-7rdff2vjy-hack-club-bot.vercel.app/0250635645-9ce96217-bc5e-49cc-87b2-178681188eb3.webp on /guides/blot-draw-a-leaf/"
+   ],
+   "external-content.duckduckgo.com": [
+    1,
+    "https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2F4.bp.blogspot.com%2F-PkgzZc0jsVE%2FUMqYzFOzNLI%2FAAAAAAAAA3A%2FbCOqig095Lk%2Fs1600%2Fjoy_division-unknown_pleasures.jpg&f=1&nofb=1&ipt=966d8be0c759bd539613c5eaa7b35acc898bd99a43d050df6c9df643367314dc&ipo=images on /guides/blot-joy-division/"
+   ],
+   "cloud-osfrnfrf2-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-osfrnfrf2-hack-club-bot.vercel.app/0image.png on /guides/blot-joy-division/"
+   ],
+   "cloud-bxuqstv0l-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-bxuqstv0l-hack-club-bot.vercel.app/00image-2.webp on /guides/blot-landscape/"
+   ],
+   "cloud-g5b83d93q-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-g5b83d93q-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-fgexi20ng-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-fgexi20ng-hack-club-bot.vercel.app/0test.png on /guides/blot-landscape/"
+   ],
+   "cloud-i3ygpagk6-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-i3ygpagk6-hack-club-bot.vercel.app/0test1.png on /guides/blot-landscape/"
+   ],
+   "cloud-oidzg4hcv-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-oidzg4hcv-hack-club-bot.vercel.app/0untitled_drawing__5_.png on /guides/blot-landscape/"
+   ],
+   "cloud-2d1gm9q2d-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-2d1gm9q2d-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-nngt3uf5z-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-nngt3uf5z-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-lp7dkev90-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-lp7dkev90-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-gfjjr08b1-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-gfjjr08b1-hack-club-bot.vercel.app/0image.png on /guides/blot-landscape/"
+   ],
+   "cloud-qogbw3upi-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-qogbw3upi-hack-club-bot.vercel.app/0260524306-bcaf04e7-a00e-4f98-aaed-01eeebf2c79c.webp on /guides/blot-square-disarray/"
+   ],
+   "cloud-54f820d0z-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-54f820d0z-hack-club-bot.vercel.app/00roots.webp on /guides/blot-roots/"
+   ],
+   "cloud-mgfukhxlr-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-mgfukhxlr-hack-club-bot.vercel.app/00image__1_.webp on /guides/blot-triangle-mesh/"
+   ],
+   "cloud-79ah2o72z-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-79ah2o72z-hack-club-bot.vercel.app/00image.webp on /guides/blot-raymarching/"
+   ],
+   "cloud-i6dtyyfxm-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-i6dtyyfxm-hack-club-bot.vercel.app/01375.gif on /guides/capacitive-touch-sensor/"
+   ],
+   "cloud-q3gbbbgp4-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-q3gbbbgp4-hack-club-bot.vercel.app/0screenshot_2024-03-04_at_17.09.03.png on /guides/capacitive-touch-sensor/"
+   ],
+   "i.ytimg.com": [
+    19,
+    "https://i.ytimg.com/vi/ZBadb9-KWro/hqdefault.jpg on /guides/club-first-meeting-prep/"
+   ],
+   "camo.githubusercontent.com": [
+    1,
+    "https://camo.githubusercontent.com/2550f89160b7c53a6f846c1206c6ba20763f93f2546e981c250c191a48c6935d/68747470733a2f2f636c6f75642d707670766b706575632d6861636b2d636c75622d626f742e76657263656c2e6170702f3168736c2d636f6c6f722d776865656c2e706e67 on /guides/colorful-grammar/"
+   ],
+   "pathfinder.hackclub.com": [
+    3,
+    "https://pathfinder.hackclub.com/public/render.png on /guides/create-your-own-efidget/"
+   ],
+   "www.pinnacle.com": [
+    1,
+    "https://www.pinnacle.com/Cms_Data/Contents/Guest/Media/betting-articles/casino/Craps/in-article-how-to-play-craps-2.jpg on /guides/craps-simulator/"
+   ],
+   "i.pinimg.com": [
+    4,
+    "https://i.pinimg.com/originals/3a/34/6b/3a346b536b6a6f5de274bbbff7908ec0.gif on /guides/craps-simulator/"
+   ],
+   "media3.giphy.com": [
+    11,
+    "https://media3.giphy.com/media/3og0Iwmv38WmJBrYvS/200.gif on /guides/dialogue-tree/"
+   ],
+   "i.makeagif.com": [
+    1,
+    "https://i.makeagif.com/media/5-07-2014/7hQjSl.gif on /guides/dialogue-tree/"
+   ],
+   "24.media.tumblr.com": [
+    1,
+    "https://24.media.tumblr.com/tumblr_m72q5gpfZ91rps25mo1_500.gif on /guides/dialogue-tree/"
+   ],
+   "images.squarespace-cdn.com": [
+    1,
+    "https://images.squarespace-cdn.com/content/v1/562516c0e4b095e786b37604/1569883250050-HNCMTRS3DEIHY4CPB87S/ke17ZwdGBToddI8pDm48kOM0wi0zWgY49OChaGdbQod7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1UfAtPlxizjcWvBNqgWc_KYFyyq31ajrfWMcmXEH6sz4g7zs2yPjc1ECvpa5Zm_kMqw/yay.gif on /guides/dice-rolling/"
+   ],
+   "media1.tenor.com": [
+    6,
+    "https://media1.tenor.com/images/d17514e2c03ec6b0e67ba7f18439a011/tenor.gif on /guides/discord-message-bot/"
+   ],
+   "solder.hackclub.com": [
+    7,
+    "https://solder.hackclub.com/tutorial/easyeda-make-project.png on /guides/easyeda-tutorial/"
+   ],
+   "fabricate.hackclub.com": [
+    2,
+    "https://fabricate.hackclub.com/content/Images/midi-keypad/01-finished-pcb.webp on /guides/fabricate-midi-keypad/"
+   ],
+   "raw.githubusercontent.com": [
+    6,
+    "https://raw.githubusercontent.com/hackclub/go-ship/main/public/favicon.ico on /guides/go-first-program/"
+   ],
+   "hackpad.hackclub.com": [
+    78,
+    "https://hackpad.hackclub.com/docs/v2/schematicbutton.png on /guides/hackpad/"
+   ],
+   "hwdocs.hackclub.dev": [
+    4,
+    "https://hwdocs.hackclub.dev/user-contrib-guides-media/drc-errors/drc-button.png on /guides/hardware-codex-drc-errors/"
+   ],
+   "teachyourmachine.hackclub.com": [
+    2,
+    "https://teachyourmachine.hackclub.com/assets/1.png on /guides/image-classifier-website/"
+   ],
+   "cloud-78tz90mvz-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-78tz90mvz-hack-club-bot.vercel.app/0screenshot_2024-03-02_at_09.55.48.png on /guides/led-resistor-circuit/"
+   ],
+   "overdrive.campfire.hackclub.com": [
+    17,
+    "https://overdrive.campfire.hackclub.com/top-down/assets/make-project.png on /guides/make-a-game-in-gamemaker/"
+   ],
+   "waveform.hackclub.com": [
+    5,
+    "https://waveform.hackclub.com/public/1vissonance.png on /guides/make-your-own-music-visualizer/"
+   ],
+   "docs.github.com": [
+    1,
+    "https://docs.github.com/assets/cb-143755/mw-1440/images/help/desktop/lets-get-started.webp on /guides/one-key-gambling-game/"
+   ],
+   "ghostship.hackclub.com": [
+    4,
+    "https://ghostship.hackclub.com/media/accountmake.png on /guides/p5js-ghost-game/"
+   ],
+   "keyframe.hackclub.com": [
+    6,
+    "https://keyframe.hackclub.com/public/img/docs/p5js/final.gif on /guides/p5js-snowman/"
+   ],
+   "files.slack.com": [
+    1,
+    "https://files.slack.com/files-pri/T0266FRGM-F01C8MC9L14/image_from_ios.jpg?pub_secret=b727cbb188 on /guides/parallax-effect/"
+   ],
+   "infill.hackclub.com": [
+    2,
+    "https://infill.hackclub.com/favicon.svg on /guides/plan-a-3d-printer/"
+   ],
+   "playground.hackclub.com": [
+    5,
+    "https://playground.hackclub.com/icon.png on /guides/playground-second-window/"
+   ],
+   "images.unsplash.com": [
+    1,
+    "https://images.unsplash.com/photo-1605979257913-1704eb7b6246?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8cG9rZW1vbnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60 on /guides/python-pokedex/"
+   ],
+   "riceathon.hackclub.com": [
+    4,
+    "https://riceathon.hackclub.com/favicon.ico on /guides/riceathon-part-1-en-us/"
+   ],
+   "img.youtube.com": [
+    1,
+    "https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg on /guides/rick-roll/"
+   ],
+   "waypoint.hackclub.com": [
+    16,
+    "https://waypoint.hackclub.com/images/waypoint/waypoint-star.png on /guides/ros2-fundamentals/"
+   ],
+   "cdn.mahadk.com": [
+    1,
+    "https://cdn.mahadk.com/s/v3/a1ddf3058341e134_image.png on /guides/rust-egui-desktop-app/"
+   ],
+   "bashed.hackclub.com": [
+    1,
+    "https://bashed.hackclub.com/_ipx/_/guide-assets/windows/winver.png on /guides/set-up-bash-on-windows-with-wsl/"
+   ],
+   "shipfinity.hackclub.dev": [
+    3,
+    "https://shipfinity.hackclub.dev/bin3.png on /guides/shipfinity-onshape/"
+   ],
+   "cloud-il0b7j4pr-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-il0b7j4pr-hack-club-bot.vercel.app/0screen_shot_2021-04-14_at_11.51.08_am.png on /guides/slash-z-guide-2-scheduled-meetings/"
+   ],
+   "cloud-gjnywcsjd-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-gjnywcsjd-hack-club-bot.vercel.app/0screen_shot_2021-04-14_at_11.59.03_am.png on /guides/slash-z-guide-2-scheduled-meetings/"
+   ],
+   "cloud-roeyr4i1n-hack-club-bot.vercel.app": [
+    4,
+    "https://cloud-roeyr4i1n-hack-club-bot.vercel.app/0screen_shot_2021-04-14_at_11.59.54_am.png on /guides/slash-z-guide-2-scheduled-meetings/"
+   ],
+   "cloud-9zgxl6zn4-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-9zgxl6zn4-hack-club-bot.vercel.app/2screen_shot_2021-02-23_at_11.05.02_am.png on /guides/slash-z-guide-2-scheduled-meetings/"
+   ],
+   "snowglobe.hackclub.com": [
+    2,
+    "https://snowglobe.hackclub.com/imgs/screenshot.jpg on /guides/snowglobe-renpy-visual-novel/"
+   ],
+   "images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com": [
+    1,
+    "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eab6cc47-e9ea-4310-88ed-ba829f8f32f1/d9ocrek-b38472b3-ed5c-48fd-b4b8-43e0fe790afd.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvZWFiNmNjNDctZTllYS00MzEwLTg4ZWQtYmE4MjlmOGYzMmYxXC9kOW9jcmVrLWIzODQ3MmIzLWVkNWMtNDhmZC1iNGI4LTQzZTBmZTc5MGFmZC5naWYifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.0EL41U6STfj0sg5f6JPVu8fK_P0vw9_uOPPA7oPtErk on /guides/space-game/"
+   ],
+   "cdn.pixilart.com": [
+    1,
+    "https://cdn.pixilart.com/photos/orginal/3147e5b7f0ee4c7.gif on /guides/space-game/"
+   ],
+   "sprig.hackclub.com": [
+    1,
+    "https://sprig.hackclub.com/stories-tiny/sprig-front.jpeg on /guides/sprig/"
+   ],
+   "paper-attachments.dropbox.com": [
+    2,
+    "https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1662571780776_Screen+Shot+2022-09-07+at+1.12.57+PM.png on /guides/sprig-how-to-grow-a-sprig/"
+   ],
+   "storyboard.hackclub.com": [
+    8,
+    "https://storyboard.hackclub.com/docs-images/quickstart/image1.png on /guides/storyboard-quickstart-guide/"
+   ],
+   "encrypted-tbn0.gstatic.com": [
+    1,
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvQkf7XxeWyyU21eaVod6QFHm_ybFq9NbH8yWzcttTUw&s=10 on /guides/storytelling-101/"
+   ],
+   "newbietonovelist.com": [
+    1,
+    "https://newbietonovelist.com/wp-content/uploads/2020/09/pubcvdktacnbprdb0ooq_save_the_cat_beat_sheet_example.png?w=1024 on /guides/storytelling-101/"
+   ],
+   "viterbigradadmission.usc.edu": [
+    1,
+    "https://viterbigradadmission.usc.edu/wp-content/uploads/2017/07/Avinish-10.png on /guides/storytelling-101/"
+   ],
+   "reprap.org": [
+    1,
+    "https://reprap.org/forum/thumbcache/8ae/885/da4/f6b/336/1c4/d2c/8c7/34d/c71/d5_800x400.png on /guides/the-anicept-vex-my-adventures-with-a-corexy-3d-printer/"
+   ],
+   "hc-cdn.hel1.your-objectstorage.com": [
+    3,
+    "https://hc-cdn.hel1.your-objectstorage.com/s/v3/f82e0bb9a6d1804c3ed4815643d2e2b251dcc1fe_screen_shot_2025-06-06_at_11.13.51_am.png on /guides/the-anicept-vex-my-adventures-with-a-corexy-3d-printer/"
+   ],
+   "cloud-bc8fblv1k-hack-club-bot.vercel.app": [
+    1,
+    "https://cloud-bc8fblv1k-hack-club-bot.vercel.app/0image.png on /guides/timer-555-circuit/"
+   ],
+   "i.ibb.co": [
+    3,
+    "https://i.ibb.co/p0LHv5g/Slide-16-9-1.png on /guides/tier-list/"
+   ],
+   "fallout.hackclub.com": [
+    1,
+    "https://fallout.hackclub.com/docs-assets/requirements/good-journaling/bad-journal-image.webp on /guides/trek-journaling/"
+   ],
+   "dongle.hackclub.com": [
+    14,
+    "https://dongle.hackclub.com/docs/images/Pasted%20image%2020260825211226.png on /guides/usb-led-dongle/"
+   ],
+   "squeak.hackclub.com": [
+    1,
+    "https://squeak.hackclub.com/dore.png on /ysws/squeak/"
+   ]
+  }
+ },
+ "crawl": {
+  "pages": 689,
+  "bad": []
+ },
+ "compare": [
+  {
+   "page": "/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.24
+  },
+  {
+   "page": "/guides/blink/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.94
+  },
+  {
+   "page": "/guides/3d-website/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.08
+  },
+  {
+   "page": "/ysws/tty/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 1.66
+  },
+  {
+   "page": "/docs/write/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.03
+  },
+  {
+   "page": "/orpheus/",
+   "size": "wide",
+   "theme": "dark",
+   "pct": 0.02
+  },
+  {
+   "page": "/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.26
+  },
+  {
+   "page": "/guides/blink/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 1.03
+  },
+  {
+   "page": "/guides/3d-website/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.26
+  },
+  {
+   "page": "/ysws/tty/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 1.66
+  },
+  {
+   "page": "/docs/write/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.03
+  },
+  {
+   "page": "/orpheus/",
+   "size": "wide",
+   "theme": "light",
+   "pct": 0.02
+  },
+  {
+   "page": "/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.25
+  },
+  {
+   "page": "/guides/blink/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 1.39
+  },
+  {
+   "page": "/guides/3d-website/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.11
+  },
+  {
+   "page": "/ysws/tty/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 4.53
+  },
+  {
+   "page": "/docs/write/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.04
+  },
+  {
+   "page": "/orpheus/",
+   "size": "phone",
+   "theme": "dark",
+   "pct": 0.04
+  },
+  {
+   "page": "/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.35
+  },
+  {
+   "page": "/guides/blink/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 1.38
+  },
+  {
+   "page": "/guides/3d-website/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.13
+  },
+  {
+   "page": "/ysws/tty/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 4.54
+  },
+  {
+   "page": "/docs/write/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.04
+  },
+  {
+   "page": "/orpheus/",
+   "size": "phone",
+   "theme": "light",
+   "pct": 0.04
+  }
+ ]
+}
