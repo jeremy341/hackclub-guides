@@ -1,0 +1,40 @@
+│ ├ ● /guides/3d-armory
+│ ├ ● /guides/3d-club-village
+│ ├ ● /guides/3d-models-with-zdog
+│ └ ● [+570 more paths]
+├   /guides/[slug]/[locale]
+│ ├ ● /guides/3d-models-with-zdog/es-xl
+│ ├ ● /guides/3d-models-with-zdog/pt-br
+│ ├ ● /guides/3d-mountain/es-xl
+│ └ ● [+36 more paths]
+├ ○ /hackclub
+├ ○ /heidi
+├ ○ /library.json
+├ ○ /llms-full.txt
+├ ○ /llms.txt
+├   /md/[...path]
+│ ├ ● /md/docs/api/build-a-search-box.md
+│ ├ ● /md/docs/api/build-a-topic-page.md
+│ ├ ● /md/docs/api/endpoints.md
+│ └ ● [+721 more paths]
+├   /og/[...path]
+│ ├ ● /og/docs/api/build-a-search-box.jpg
+│ ├ ● /og/docs/api/build-a-topic-page.jpg
+│ ├ ● /og/docs/api/endpoints.jpg
+│ └ ● [+721 more paths]
+├ ○ /orpheus
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+├ ○ /workshops.json
+└   /ysws/[slug]
+  ├ ● /ysws/advent
+  ├ ● /ysws/alchemize
+  ├ ● /ysws/arcade
+  └ ● [+65 more paths]
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+Search index: 817 pages.
+Static site in dist/, with 429 pages for addresses that moved.

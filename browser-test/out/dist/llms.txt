@@ -1,0 +1,695 @@
+# Hack Club Workshops
+
+> 573 free, beginner-friendly guides and workshops from the Hack Club community (hackclub.com), for building projects with code, hardware and CAD. Guides are grouped by topic and by YSWS ("You Ship, We Ship") program. Everything is free to read, and there is a free JSON API with no key. It was called Hack Club Guides before.
+
+Every page has a plain Markdown version at its address with `.md` added (for example `/guides/blink.md` next to `/guides/blink/`).
+
+## Start here
+
+- [All guides on one page](https://guides.dino.icu/guides/), sorted by topic
+- [All guides, as JSON](https://guides.dino.icu/api/v1/guides.json): every guide with its topics, languages, difficulty and time
+- [Search index, as JSON](https://guides.dino.icu/api/v1/search-index.json): a smaller list built for search
+- [API overview](https://guides.dino.icu/api/v1/index.json) and [OpenAPI document](https://guides.dino.icu/api/v1/openapi.json)
+- [How to use the API](https://guides.dino.icu/docs/api/)
+- [How to write a guide](https://guides.dino.icu/docs/write/)
+- [Full docs text in one file](https://guides.dino.icu/llms-full.txt)
+
+## Questions
+
+**What is Hack Club Workshops?** Hack Club Workshops is a free library of 573 step-by-step guides for building real things: websites, games, bots, PCBs, CAD models and more. Hack Clubbers write them, for a club meeting or for building on your own.
+
+**Where did Hack Club Guides go?** You're in the right place. Hack Club Guides is now called Hack Club Workshops. It has the guides from workshops.hackclub.com, jams.hackclub.com and guides.hackclub.com, plus the ones YSWS programs wrote.
+
+**Are the guides free?** Yes. Every guide is free to read, and you don't need an account. A hardware project can still need parts.
+
+**Which Hack Club guide should a beginner start with?** Pick one marked Beginner that takes an hour or less, about something you'd like to have made. [See the beginner guides](https://guides.dino.icu/?level=beginner#guides).
+
+**What is a YSWS guide?** YSWS means "You Ship, We Ship": you build and share a project, and Hack Club sends you something for it. A YSWS guide helps you make a project for one of those programs. This site lists 68 programs, each with its own page.
+
+**Can I write a guide?** Yes. A guide is one Markdown file that you send as a pull request on GitHub. [How to write a guide](https://guides.dino.icu/docs/write/).
+
+## Topics
+
+- [Web](https://guides.dino.icu/api/v1/guides/by-topic/web.json): Make things happen in the browser, from your first page to web apps, APIs and your own servers. (172 guides)
+- [Games](https://guides.dino.icu/api/v1/guides/by-topic/games.json): Build games you can play and share with friends. (83 guides)
+- [Hardware](https://guides.dino.icu/api/v1/guides/by-topic/hardware.json): Bring projects off the screen: microcontrollers, Raspberry Pi, keyboards and robots. (141 guides)
+- [Software](https://guides.dino.icu/api/v1/guides/by-topic/software.json): Programs that run on your computer: learn to code, draw with code, chart data and crack ciphers. (70 guides)
+- [CAD](https://guides.dino.icu/api/v1/guides/by-topic/cad.json): Design parts and cases, then print or cut them. (20 guides)
+- [PCB](https://guides.dino.icu/api/v1/guides/by-topic/pcb.json): Learn to design circuit boards, then make your own boards to order. (35 guides)
+- [Bots](https://guides.dino.icu/api/v1/guides/by-topic/bots.json): Bots for Slack, Discord and anywhere else people chat. (15 guides)
+- [Terminal](https://guides.dino.icu/api/v1/guides/by-topic/terminal.json): Linux, your shell and the apps you build for the terminal. (34 guides)
+- [AI](https://guides.dino.icu/api/v1/guides/by-topic/ai.json): Projects that learn, talk or see. (18 guides)
+- [Clubs](https://guides.dino.icu/api/v1/guides/by-topic/clubs.json): Run your club: first meetings, leaders and workshops for your members. (31 guides)
+- [Tools](https://guides.dino.icu/api/v1/guides/by-topic/tools.json): Setup guides, checklists and references for software and hardware. (51 guides)
+
+## YSWS programs
+
+- [Advent](https://guides.dino.icu/ysws/advent.md) (running, 0 guides): A new mission and guide every day from 15 to 25 December.
+- [Alchemize](https://guides.dino.icu/ysws/alchemize.md) (running, 3 guides): Ship software or hardware projects, earn Aqua Regia and spend it in the shop.
+- [BakeBuild](https://guides.dino.icu/ysws/bakebuild.md) (running, 1 guide): Create a CAD model of a cookie cutter and get a 3D printed version plus cookies.
+- [Bashed](https://guides.dino.icu/ysws/bashed.md) (running, 3 guides): Write shell scripts, beat challenges and earn loot.
+- [Battletown](https://guides.dino.icu/ysws/battletown.md) (running, 1 guide): Make projects, fight bosses and get loot.
+- [Castoff](https://guides.dino.icu/ysws/castoff.md) (running, 0 guides): Build a beginner rhythm game and publish it on itch.io.
+- [Coral](https://guides.dino.icu/ysws/coral.md) (running, 4 guides): Make projects, earn shells and camp out on a beach in Australia.
+- [Cupid](https://guides.dino.icu/ysws/cupid.md) (running, 1 guide): Build LÖVE games in a web editor and earn prizes.
+- [Embassy](https://guides.dino.icu/ysws/embassy.md) (running, 1 guide): Earn a custom Hack Club passport and ID to bring to events.
+- [Explorables Challenge](https://guides.dino.icu/ysws/explorables.md) (running, 1 guide): Make an explorable explanation and win prizes, with a hackathon in San Francisco for the top 50.
+- [Fabricate](https://guides.dino.icu/ysws/fabricate.md) (running, 5 guides): Design a hardware project and we will pay for it.
+- [Folktale](https://guides.dino.icu/ysws/folktale.md) (running, 3 guides): Learn Python, make a game and get free stickers.
+- [Forge](https://guides.dino.icu/ysws/forge.md) (running, 8 guides): Design and build hardware projects, get funding and a ticket to Hackaday Supercon.
+- [Hackcraft](https://guides.dino.icu/ysws/hackcraft.md) (running, 2 guides): Create a Minecraft mod and earn a free copy of the game and server hosting.
+- [Haggle](https://guides.dino.icu/ysws/haggle.md) (running, 2 guides): Haggle runs from 18 November 2026 to 15 January 2027. Its guide shows how to catch fraud with machine learning.
+- [Half Life](https://guides.dino.icu/ysws/half-life.md) (running, 7 guides): Ten weeks of designing and building hardware, with parts funding and a 3D printer at the end.
+- [Hideout](https://guides.dino.icu/ysws/hideout.md) (running, 0 guides): Ship a software project, then spend a week finding bugs in other people's.
+- [Mipmap](https://guides.dino.icu/ysws/mipmap.md) (running, 0 guides): Make a game without an engine and earn prizes down your tech tree.
+- [Molten](https://guides.dino.icu/ysws/molten.md) (running, 0 guides): The coziest hackathon around, in Reykjavík in late March 2027.
+- [Phantom](https://guides.dino.icu/ysws/phantom.md) (running, 2 guides): An escape room hackathon for teens in Philadelphia, from 12 to 14 February 2027. Build for 50 hours to earn an invite.
+- [Pixl](https://guides.dino.icu/ysws/pixl.md) (running, 8 guides): Build software and hardware projects in Pixl's open world and earn pixels and prizes.
+- [Shipfinity](https://guides.dino.icu/ysws/shipfinity.md) (running, 2 guides): Design a useful Gridfinity bin and have it printed.
+- [Shredder](https://guides.dino.icu/ysws/shredder.md) (running, 4 guides): Make rhythm games and play other people's.
+- [Sprig](https://guides.dino.icu/ysws/sprig.md) (running, 8 guides): Build a JavaScript game and play it on your own Sprig console.
+- [Storyboard](https://guides.dino.icu/ysws/storyboard.md) (running, 3 guides): Work on a visual novel and earn prizes.
+- [Syscall](https://guides.dino.icu/ysws/syscall.md) (running, 0 guides): Your first step into systems programming.
+- [Torque](https://guides.dino.icu/ysws/torque.md) (running, 1 guide): Build a project with motors, get it funded and earn tools in the shop.
+- [TTY](https://guides.dino.icu/ysws/tty.md) (running, 4 guides): Ship terminal apps and earn prizes in Hack Club's terminal app program.
+- [Twisted](https://guides.dino.icu/ysws/twisted.md) (running, 4 guides): Build projects, beat challenges and work through a roadmap to earn a PC.
+- [Voyage](https://guides.dino.icu/ysws/voyage.md) (running, 1 guide): Explore Treasure Island with friends, join campaigns and win prizes.
+- [Arcade](https://guides.dino.icu/ysws/arcade.md) (ended, 0 guides): Log the hours you spend on projects and trade the tickets for prizes. It ended in 2024.
+- [Blot](https://guides.dino.icu/ysws/blot.md) (ended, 11 guides): Write JavaScript that makes art and draw it with a pen plotter. It has ended.
+- [Blueprint](https://guides.dino.icu/ysws/blueprint.md) (ended, 1 guide): Design a hardware project, like a macropad, and get it sent to you by Hack Club. It ended on 31 March 2026.
+- [Braize](https://guides.dino.icu/ysws/braize.md) (ended, 5 guides): Build something for the browser, like an extension or a browser engine. It ended in 2026.
+- [CloudFALL](https://guides.dino.icu/ysws/cloudfall.md) (ended, 14 guides): Build your own cloud instead of paying for one. It ended on 5 November 2026.
+- [Crescent](https://guides.dino.icu/ysws/crescent.md) (ended, 0 guides): Four different challenges each week. Pick a card, then ship something!
+- [Cubed](https://guides.dino.icu/ysws/cubed.md) (ended, 0 guides): Ship a science project and get science gear. It ended on 20 November 2026.
+- [Fallen](https://guides.dino.icu/ysws/fallen.md) (ended, 12 guides): Build a hardware project for free and present it in Shenzhen. It ended on 14 December 2026.
+- [Fallout](https://guides.dino.icu/ysws/fallout.md) (ended, 1 guide): Build 60 hours of hardware projects to qualify for a hackathon in Shenzhen. It ended in 2026.
+- [Gadget Market](https://guides.dino.icu/ysws/gadget-market.md) (ended, 0 guides): Design a hardware gadget, build it with a grant and trade copies with other teenagers.
+- [Go Ship!](https://guides.dino.icu/ysws/go-ship.md) (ended, 5 guides): Build a project in Go and earn prizes, including a Gopher plushie.
+- [Hackpad](https://guides.dino.icu/ysws/hackpad.md) (ended, 3 guides): Design and build a custom macropad, including its PCB, case and firmware.
+- [Hackxpansion](https://guides.dino.icu/ysws/hackxpansion.md) (ended, 3 guides): Design expansion cards for a handheld console and earn the console. It ended in 2026.
+- [High Seas](https://guides.dino.icu/ysws/high-seas.md) (ended, 0 guides): Build personal projects, earn doubloons for your hours and spend them on prizes. It ended in January 2025.
+- [Highway](https://guides.dino.icu/ysws/highway.md) (ended, 7 guides): Hardware projects of every size, from blinking LEDs to robots. It ended in 2025.
+- [Horizons](https://guides.dino.icu/ysws/horizons.md) (ended, 0 guides): Hack Club's flagship hackathons for high schoolers around the world. It has closed.
+- [Infill](https://guides.dino.icu/ysws/infill.md) (ended, 1 guide): Plan a custom 3D printer; Infill has ended, but its design notes remain useful.
+- [Jus'STUDY](https://guides.dino.icu/ysws/jus-study.md) (upcoming, 1 guide): Build projects that help you and others study.
+- [Macondo](https://guides.dino.icu/ysws/macondo.md) (ended, 8 guides): Macondo has ended. Its guides are kept for reference.
+- [Mini MIDI Magic](https://guides.dino.icu/ysws/mini-midi-magic.md) (ended, 1 guide): Design a MIDI instrument with a custom circuit, case, and firmware. The program has ended.
+- [OnBoard](https://guides.dino.icu/ysws/onboard.md) (ended, 5 guides): Design a circuit board and get a grant of up to $100 to have it made. It has ended.
+- [Playground](https://guides.dino.icu/ysws/playground.md) (ended, 5 guides): Build a virtual desktop pet in Godot.
+- [RaspAPI](https://guides.dino.icu/ysws/raspapi.md) (ended, 8 guides): Build an API and earn a Raspberry Pi Zero 2 W. It ended on 10 March 2025.
+- [Resolution](https://guides.dino.icu/ysws/resolution.md) (ended, 5 guides): An eight week challenge to ship something every week. It has wrapped up.
+- [Riceathon](https://guides.dino.icu/ysws/riceathon.md) (ended, 3 guides): Customize a Linux desktop and learn to share your dotfiles.
+- [Save Point](https://guides.dino.icu/ysws/savepoint.md) (ended, 1 guide): Finish a game you left unfinished and earn prizes. Save Point has ended.
+- [Shrink](https://guides.dino.icu/ysws/shrink.md) (ended, 2 guides): Build a compact web app. Shrink has ended.
+- [Snowglobe](https://guides.dino.icu/ysws/snowglobe.md) (ended, 3 guides): Code for 50 hours and go to the largest all-girls hackathon in San Francisco. It ended on 22 November 2026.
+- [Solder](https://guides.dino.icu/ysws/solder.md) (ended, 3 guides): Design your first circuit board and build it with a free kit. It ended on 19 October 2026.
+- [Squeak](https://guides.dino.icu/ysws/squeak.md) (ended, 0 guides): Design a mouse case around Bambu's mouse kit.
+- [Stardance](https://guides.dino.icu/ysws/stardance.md) (ended, 9 guides): Hack Club's big summer STEM event, made with NASA, AMD and GitHub. It ended on 31 October 2026.
+- [Stasis](https://guides.dino.icu/ysws/stasis.md) (ended, 4 guides): Hardware projects funded by Hack Club, and a hardware hackathon in Austin, Texas. It ended on 30 June 2026.
+- [Summer of Making](https://guides.dino.icu/ysws/summer-of-making.md) (ended, 0 guides): Ship open source coding projects, earn shells and spend them on prizes. It ended in 2025.
+- [Tagless](https://guides.dino.icu/ysws/tagless.md) (ended, 3 guides): Ship a website without writing HTML tags and get a luggage tag. It ended in 2026.
+- [The Carnival](https://guides.dino.icu/ysws/the-carnival.md) (ended, 1 guide): Build an extension, plugin, or widget for your workflow. The event has ended.
+- [Toolsmith](https://guides.dino.icu/ysws/toolsmith.md) (ended, 2 guides): Build an MCP tool with JavaScript or Python.
+- [Trek](https://guides.dino.icu/ysws/trek.md) (upcoming, 1 guide): Design and build a hardware project for land, water or air.
+- [Waypoint](https://guides.dino.icu/ysws/waypoint.md) (upcoming, 14 guides): Learn ROS 2 and design a custom robot.
+
+## Guides
+
+- [10PRINT](https://guides.dino.icu/guides/blot-10print.md): Recreate the classic 10PRINT maze pattern with random diagonal lines.
+- [2. Scheduled Meetings](https://guides.dino.icu/guides/slash-z-guide-2-scheduled-meetings.md): Install the Slash-Z Google Calendar add-on and schedule Zoom meetings for your club.
+- [3D models in augmented reality](https://guides.dino.icu/guides/ar-with-echoar.md): Show 3D models on your page, and put them in your room with a phone.
+- [3D Mountain](https://guides.dino.icu/guides/3d-mountain.md): Create a 3D mountain with Python data viz tools.
+- [A guide to git commits](https://guides.dino.icu/guides/a-guide-to-git-commits.md): How to write commits that make your reviewers' lives easier.
+- [Add a capacitive touch button to your PCB](https://guides.dino.icu/guides/capacitive-touch-sensor.md): Use a copper pad and a touch chip to sense a finger.
+- [Add Teleop and Autonomy](https://guides.dino.icu/guides/waypoint-add-teleop-and-autonomy.md): Use standard ROS teleoperation and build a safe, timer-driven autonomous routine.
+- [Adding in other components](https://guides.dino.icu/guides/hackpad-adding-components.md): Wire a switch matrix, rotary encoder, addressable LEDs, and an OLED display into a macropad.
+- [Amazing Scrapbook CSS](https://guides.dino.icu/guides/scrapbook-css.md): Customize your Scrapbook through simple CSS.
+- [An Introduction to 6502 Assembly](https://guides.dino.icu/guides/some-assembly-required-6502.md): Registers, memory and common instructions of the 6502 processor, with working examples.
+- [Animated 3D Models](https://guides.dino.icu/guides/3d-models-with-zdog.md): Make animated 3D models using a simple JavaScript library.
+- [API Canvas](https://guides.dino.icu/guides/api-canvas.md): Make a web API that wreaks havoc on your website.
+- [Archive YouTube videos with Tube Archivist](https://guides.dino.icu/guides/tube-archivist.md): Run your own searchable archive of YouTube videos and channels with Tube Archivist and Docker.
+- [Arduino Uno Rev3 Reference](https://guides.dino.icu/guides/uno.md): Reference specs for the Arduino Uno Rev3, with links to the separate Uno R4 boards.
+- [ASCII Hangman](https://guides.dino.icu/guides/hangman.md): Make a simple hangman game using Java.
+- [Assemble Your Macropad](https://guides.dino.icu/guides/hackpad-assembly.md): Solder, test and assemble a finished macropad.
+- [Assemble your Sprig](https://guides.dino.icu/guides/sprig-v1-1.md): Put a Sprig handheld console together from its PCB, screen, buttons and clear backings, for board revision 1.1 or 1.0.
+- [Asset Libraries (Sprites, Backgrounds, etc.)](https://guides.dino.icu/guides/asset-libraries-sprites-backgrounds-etc.md): Find sprites and backgrounds for your visual novel with these asset libraries.
+- [Atari Breakout](https://guides.dino.icu/guides/atari-breakout.md): Build the classic Atari Breakout game using p5.js.
+- [Automate Cookie Clicker with Python and Selenium](https://guides.dino.icu/guides/selenium-cookie-clicker.md): Write a script that drives a real browser to click cookies and buy buildings.
+- [Automate Go tasks with Task](https://guides.dino.icu/guides/go-taskfile.md): Use Taskfile to repeat common commands in a Go project.
+- [Automating your Slack Profile Picture](https://guides.dino.icu/guides/slack-pfp.md): Make a program that changes your Slack profile picture based on the time of day.
+- [BakeBuild](https://guides.dino.icu/guides/bakebuild.md): Model a cookie, get it printed for you, and receive a cookie grant.
+- [Bash conditionals](https://guides.dino.icu/guides/bash-conditionals.md): If, else, elif and case statements in Bash, with an exercise to try them out.
+- [Basic music theory for game makers](https://guides.dino.icu/guides/basic-music-theory-for-game-makers.md): The basic music theory you need before you make the music for a rhythm game.
+- [Battleship](https://guides.dino.icu/guides/battleship.md): Create a Battleship guessing game with C#!
+- [BeepBox guide](https://guides.dino.icu/guides/shredder-beepbox-guide.md): Use BeepBox to set up a song, edit patterns and notes, choose instruments, and listen.
+- [BitEx](https://guides.dino.icu/guides/bitex.md): Build a simple chrome extension which tracks Bitcoin prices.
+- [Blink](https://guides.dino.icu/guides/blink.md): Blink an LED with an Arduino, the first step in hardware.
+- [Blinky Board: design it in EasyEDA](https://guides.dino.icu/guides/blinky-board-easyeda.md): Design a 555 timer and CD4017 LED chaser board in EasyEDA; this circuit has no microcontroller.
+- [Blinky Board: design it in KiCad](https://guides.dino.icu/guides/blinky-board-kicad.md): Design a 555 timer and CD4017 LED chaser board in KiCad; this circuit has no microcontroller.
+- [Blinky Board: solder it together](https://guides.dino.icu/guides/twisted-docs-blinky-assembly.md): Learn how to correctly assemble a Blinky Board, step by step.
+- [Block ads on your network with Pi-hole](https://guides.dino.icu/guides/pi-hole.md): Block ads and trackers for every device on your home network.
+- [Bluetooth Messenger Display](https://guides.dino.icu/guides/bluetooth-messenger-display.md): Build a small display that shows messages sent from your phone over Bluetooth.
+- [Browser engine part 1: DOM and CSS](https://guides.dino.icu/guides/braize-browser-engine-dom-css.md): Parse HTML into a tree and attach CSS styles to it.
+- [Browser engine part 2: layout and paint](https://guides.dino.icu/guides/braize-browser-engine-layout-paint.md): Turn a styled DOM tree into layout boxes and draw them as pixels.
+- [Build a backend with Express](https://guides.dino.icu/guides/express-backend.md): Learn how a server answers requests, run your first Node.js server and put it online.
+- [Build a browser companion app](https://guides.dino.icu/guides/braize-browser-buddy.md): Plan and build a small tool that saves, tags, searches and exports web pages.
+- [Build a Chrome extension!](https://guides.dino.icu/guides/popup-chrome-extension.md): Hack your way to productivity by building your own bookmarking Chrome extension.
+- [Build a click counter with React and canvas](https://guides.dino.icu/guides/tagless-react-canvas-counter.md): Learn how React mounts and updates by drawing a counter on a canvas, without JSX or a build step.
+- [Build a Collaborative App with Automerge](https://guides.dino.icu/guides/local-first-collaborative-app.md): Make a shared list that syncs between browsers, works offline and shows who is online.
+- [Build a Desktop Pet in Godot](https://guides.dino.icu/guides/playground-godot-pet.md): Make a little pet that lives on your desktop: a Godot game with no window frame and no background that walks around your screen and can be dragged.
+- [Build a Drum and Bass Generator with Web Audio](https://guides.dino.icu/guides/yubikey-drum-and-bass.md): Build a React app that turns any string into a repeatable drum and bass beat.
+- [Build a full stack app with Flask](https://guides.dino.icu/guides/flask-gift-list-app.md): Make a gift list with a web page, a Flask API, a SQLite database and rate limiting, then deploy it.
+- [Build a game (with explosions!)](https://guides.dino.icu/guides/kaboom-game.md): Design a fun platformer with explosions, and share it with your friends.
+- [Build a high-altitude balloon payload](https://guides.dino.icu/guides/balloon-payload-build.md): Box up your electronics so they stay mounted, powered and protected on a balloon flight.
+- [Build a message board with Gin](https://guides.dino.icu/guides/go-gin.md): Make a small Go web app with Gin, HTML templates, static files and SQLite.
+- [Build a project you can finish](https://guides.dino.icu/guides/pixl-building.md): Keep the scope small, choose something you care about, and make steady progress.
+- [Build a Raycast extension (macOS)](https://guides.dino.icu/guides/raycast-extension-macos.md): Build a weather extension for Raycast on macOS and learn how extensions work.
+- [Build a Raycast extension (Windows)](https://guides.dino.icu/guides/raycast-extension-windows.md): Build a weather extension for Raycast on Windows and learn how extensions work.
+- [Build a Ren'Py visual novel](https://guides.dino.icu/guides/snowglobe-renpy-visual-novel.md): Write a branching text adventure in Ren'Py, back it up on GitHub and publish it on itch.io.
+- [Build a rhythm game in Godot](https://guides.dino.icu/guides/build-a-rhythm-game-in-godot.md): Make a conductor that keeps notes in time with the music, then build a rhythm game around it in Godot.
+- [Build a runner game in LÖVE with Lua](https://guides.dino.icu/guides/love2d-runner-game.md): Make an endless runner with jumping, obstacles, collisions and a score.
+- [Build a Slack bot in Go](https://guides.dino.icu/guides/go-slack-bot.md): Use Socket Mode, events, slash commands and Block Kit with slack-go/slack.
+- [Build a small browser extension](https://guides.dino.icu/guides/braize-browser-extension.md): Make a Manifest V3 extension with a popup, a content script and storage.
+- [Build a space shooter in PICO-8](https://guides.dino.icu/guides/pico-8-space-shooter.md): Make a small arcade shooter in PICO-8 with movement, bullets, enemies, collisions and a score.
+- [Build a terminal app with Textual](https://guides.dino.icu/guides/textual-terminal-app.md): Make an advent calendar that runs in your terminal, style it and publish it to TestPyPI.
+- [Build a tiny browser engine](https://guides.dino.icu/guides/braize-browser-engine.md): The pieces of a browser engine and the smallest version worth building first.
+- [Build a USB hub (jam)](https://guides.dino.icu/guides/usb-hub.md): Design your own USB hub from scratch and learn how one works.
+- [Build a web app with Flask](https://guides.dino.icu/guides/make-a-web-app-with-flask.md): Build a Python web app with Flask: routes, templates, static files, forms, a SQLite database, a small JSON API and a production deployment.
+- [Build a Website around a Teachable Machine Model](https://guides.dino.icu/guides/image-classifier-website.md): Write the HTML, CSS and JavaScript that runs your own image recognition model.
+- [Build a website with Tailwind CSS](https://guides.dino.icu/guides/tailwind-css.md): Style a page with Tailwind classes instead of writing CSS, including colours, spacing, grids and responsive layouts.
+- [Build an API in C with Mongoose](https://guides.dino.icu/guides/making-an-api-in-c-with-mongoose.md): Build a simple API in C using the Mongoose library.
+- [Build an API in Go](https://guides.dino.icu/guides/go-standard-library.md): Build an API with no dependencies or frameworks in Go!
+- [Build an API in Python with FastAPI](https://guides.dino.icu/guides/python-with-fastapi-and-uv.md): Build a simple API using FastAPI and uv in Python.
+- [Build an API in TypeScript with Hono](https://guides.dino.icu/guides/typescript-with-hono.md): Build an API with Hono, a lightweight framework (easily deployed to Workers).
+- [Build an I2C sensor board (Hermes)](https://guides.dino.icu/guides/stasis-hermes-i2c-sensor-board.md): Choose a sensor, wire it to a XIAO RP2040 in KiCad, lay out the PCB and write the firmware.
+- [Build an LED circuit with a button](https://guides.dino.icu/guides/led-circuit-with-a-button.md): Learn breadboards, voltage, current and resistors by building a button-controlled LED in Tinkercad.
+- [Build an MCP Tool in JavaScript](https://guides.dino.icu/guides/toolsmith-javascript-mcp.md): Follow Toolsmith's JavaScript tutorial for creating a Model Context Protocol tool.
+- [Build an MCP Tool in Python](https://guides.dino.icu/guides/toolsmith-python-mcp.md): Follow Toolsmith's Python tutorial for creating a Model Context Protocol tool.
+- [Build and Host a Discord Bot](https://guides.dino.icu/guides/ship-docs-chat-bots-discord.md): Create a Discord application, write a bot in JavaScript or Python and keep it online.
+- [Build and Host a Slack Bot with Bolt](https://guides.dino.icu/guides/ship-docs-chat-bots-slack.md): Create a Slack app, write a bot with Bolt in JavaScript or Python and keep it online.
+- [Build and Host a Telegram Bot](https://guides.dino.icu/guides/ship-docs-chat-bots-telegram.md): Register a bot with BotFather, write it in Python or JavaScript and keep it online.
+- [Build and publish your first website with HTML and CSS](https://guides.dino.icu/guides/boba-drops.md): The Boba Drops guide: write a page in Codespaces, style it and put it online with GitHub Pages.
+- [Build Movement Nodes](https://guides.dino.icu/guides/waypoint-build-movement-nodes.md): Implement ROS 2 motor control and command-based odometry for a differential-drive robot.
+- [Build Snake on a canvas](https://guides.dino.icu/guides/tagless-canvas-snake.md): Write Snake in plain JavaScript and draw everything on one canvas element.
+- [Build your first explorable!](https://guides.dino.icu/guides/explorables-build-your-first-explorable.md): A beginner tutorial: build a small explorable about pizza with HTML, CSS and JavaScript, then make one about anything you like.
+- [Build your first personal website](https://guides.dino.icu/guides/macondo-personal-website.md): Write a personal page with HTML, style it with Tailwind and describe it in a README.
+- [Build your first Sprig game!](https://guides.dino.icu/guides/sprig-first-game.md): Get started with Sprig and build a game!
+- [Build your own 3D club village](https://guides.dino.icu/guides/3d-club-village.md): Create a virtual sky village with Spline, a web-based 3D modeling tool.
+- [Build your own API with Hono, SQLite and Drizzle](https://guides.dino.icu/guides/hono-drizzle-api.md): Write a small web API in TypeScript that stores its data in a SQLite database.
+- [Build your own BLARE alarm clock](https://guides.dino.icu/guides/stardance-blare-alarm-clock.md): Design and build a BLARE alarm clock: plan the parts, draw the PCB in KiCad, model the case in Onshape and write the ESP32-C3 firmware.
+- [Build Your Own Blog](https://guides.dino.icu/guides/stardance-build-your-own-blog.md): Build, customize, and publish your own fullstack blog site with Next.js, MongoDB and Better Auth.
+- [Building Your Own Social Media w/ 🔥 Firebase 🏰](https://guides.dino.icu/guides/building-social-media-apps.md): At the end of this workshop, you'll create your very own social media app that handles users and posts.
+- [Change Minecraft with Mixins](https://guides.dino.icu/guides/change-minecraft-with-mixins.md): Use Mixins to change how Minecraft itself works, without editing the game.
+- [Charts with Chart.js](https://guides.dino.icu/guides/chart-js.md): Use a JavaScript library to make cool charts!
+- [Chrome Extension](https://guides.dino.icu/guides/chrome-extension.md): Make a Chrome extension with a notepad you can edit.
+- [CLI App](https://guides.dino.icu/guides/cli-app-with-nodejs.md): Craft your own CLI App using Node.js.
+- [Clicker Game](https://guides.dino.icu/guides/clicker-game.md): Build your own clicker game using React!
+- [Code a pet game with CircuitPython displayio](https://guides.dino.icu/guides/circuitpython-pet-game.md): Draw sprites, move a cat and dodge fireballs in a small Python game that runs on your computer.
+- [Code your API in GitHub Codespaces](https://guides.dino.icu/guides/codespaces.md): Set up your dev environment in the web!
+- [Coding in Python Basics](https://guides.dino.icu/guides/folktale-coding-in-python-basics.md): Learn Python basics with small examples of functions, variables, conditions, and loops.
+- [Color Scheme Generator](https://guides.dino.icu/guides/color-scheme-generator.md): Create color schemes using React Hooks.
+- [Color the Screen with Your Words](https://guides.dino.icu/guides/colorful-grammar.md): Let your words color the screen as you type!
+- [Control an LED!](https://guides.dino.icu/guides/control-an-led.md): Control an LED on your Raspberry Pi over the internet.
+- [Crafting a Build Your Own Adventure Game!](https://guides.dino.icu/guides/story-game.md): Make a Choose Your Own Adventure game in Python, with music and choices.
+- [Craps Simulator](https://guides.dino.icu/guides/craps-simulator.md): Enter a parallel universe where gambling is legal and make a gambling simulator in C#.
+- [Create a 2D game in Unreal Engine](https://guides.dino.icu/guides/unreal-engine-2d-game.md): Set up sprites, a playable character and animation for a 2D game in Unreal Engine.
+- [Create a Christmas clicker game with React](https://guides.dino.icu/guides/react-christmas-clicker.md): Build a small clicker game with Next.js, TypeScript and React hooks.
+- [Create a ROS 2 Python workspace](https://guides.dino.icu/guides/ros2-workspace-setup.md): Create, build, and run a small ROS 2 Python package.
+- [Create INFINITE ART with MATH (and code)](https://guides.dino.icu/guides/glsl-shaders.md): Draw the Mandelbrot set and other fractals in real time with ShaderToy.
+- [Create your GitHub repository](https://guides.dino.icu/guides/stardance-github-repository.md): Make a GitHub account, install Git, create a public repository and push your first commit.
+- [Create your own Club Crypto Currency](https://guides.dino.icu/guides/erc-20-token.md): Create your own cryptocurrency, make it personal and share it with others.
+- [Create Your Own Comic Book with AI](https://guides.dino.icu/guides/web-ai-comic.md): Write and draw a comic with the help of AI, then put it online as a website.
+- [Create Your Own eFidget](https://guides.dino.icu/guides/create-your-own-efidget.md): Learn how to make a custom controller pad/eFidget (and your first PCB)
+- [Create Your Own Programming Language](https://guides.dino.icu/guides/create-your-own-programming-language.md): Build an interpreter for Easel, a small programming language, in JavaScript: a lexer, a parser and an evaluator that run real programs.
+- [Create Your Own Smart AI Voice Companion](https://guides.dino.icu/guides/artificial-intelligence.md): Let's build our own AI companion! My companion is going to be Orpheus (you might have heard of her ;) but by the end of this jam, you'll have your own AI best friend.
+- [Create Your Own Tier List In React](https://guides.dino.icu/guides/tier-list.md): Create a tier list with React!
+- [Create Your Personal Web-based Operating System](https://guides.dino.icu/guides/webos.md): Build a personal website that looks and works like an operating system.
+- [Creating Your Own 3D Club Lofi Animation](https://guides.dino.icu/guides/voxel-animation.md): Make a lofi animation of your club out of voxels.
+- [CSS Basics](https://guides.dino.icu/guides/guide-to-web-dev-02-css-basics.md): Style a web page with CSS rules, selectors, the box model and flexbox.
+- [CTF and Cyber Security Meetings](https://guides.dino.icu/guides/club-ctf-meetings.md): Run a club meeting around capture the flag security challenges.
+- [Cubic Disarray](https://guides.dino.icu/guides/blot-cubic-disarray.md): Recreate Georg Nees' grid of squares that falls into disorder.
+- [Custom Keycaps](https://guides.dino.icu/guides/custom-keycaps.md): Try making your own custom keycaps!
+- [Custom Link Shortener](https://guides.dino.icu/guides/custom-link-shortener.md): Build your own custom link shortener to save time remembering links.
+- [Custom Search Engine](https://guides.dino.icu/guides/custom-search.md): Build a search engine of your own, with Wikipedia's free search API.
+- [Dashboard](https://guides.dino.icu/guides/dashboard.md): Build a personal dashboard with news and weather.
+- [Dashboard with Next.js](https://guides.dino.icu/guides/nextjs-dashboard.md): Build a personal dashboard with news and weather, using React and Next.js.
+- [Decorative CAD](https://guides.dino.icu/guides/decorative-cad.md): Fusion techniques for the decorative parts of a case: patterns, text, fillets and more.
+- [Deploying a Site](https://guides.dino.icu/guides/guide-to-web-dev-05-deploying-a-site.md): Publish a static site for free with GitHub Pages, Vercel or Netlify.
+- [Deploying a Web App with Vercel](https://guides.dino.icu/guides/ship-docs-web-vercel.md): Put a web app on the internet with Vercel, including environment variables.
+- [Design a 1x3 Gridfinity Bin in Onshape](https://guides.dino.icu/guides/shipfinity-onshape.md): Design a 1x3 Gridfinity bin in Onshape, from the three-cell base sketch to the lip and compartments.
+- [Design a case](https://guides.dino.icu/guides/design-a-case.md): Design a 3D-printable case around your PCB, from importing the board to the final shell.
+- [Design a Gridfinity Bin in FreeCAD](https://guides.dino.icu/guides/shipfinity-freecad.md): Design a 1x2 Gridfinity bin step by step in FreeCAD, from the base sketch to the lip and the holes.
+- [Design a mechanical keyboard](https://guides.dino.icu/guides/mechanical-keyboard.md): Plan and build a mechanical keyboard, from layout and schematic through PCB and case design.
+- [Design a MIDI controller](https://guides.dino.icu/guides/midi-keyboard.md): Trace a Raspberry Pi Pico-compatible MIDI controller with a key matrix, rotary encoders, a display, an audio DAC, and CircuitPython examples.
+- [Design a mouse in Onshape](https://guides.dino.icu/guides/squeak.md): Design the case of a custom mouse in Onshape, from the base sketch to the buttons, wheel cut-out and screw bosses.
+- [Design a PCB ornament in EasyEDA](https://guides.dino.icu/guides/christmas-ornament-pcb.md): Draw a round board outline, add multicolour silkscreen art and order your ornament.
+- [Design a Pegboard Hook in Onshape](https://guides.dino.icu/guides/printboard-onshape-skadis-hook.md): Model a hook for an IKEA Skadis pegboard in Onshape, step by step.
+- [Design a Pegboard Hook in Tinkercad](https://guides.dino.icu/guides/printboard-tinker-skadis-hook.md): Make your first IKEA Skadis hook with basic shapes in Tinkercad.
+- [Design a Playful Interface](https://guides.dino.icu/guides/design-a-playful-interface.md): Give an interface a clear visual hierarchy, consistent controls and accessible feedback.
+- [Design a Stationery Organiser in CAD](https://guides.dino.icu/guides/jus-study-stationery-organiser.md): Jus'STUDY's CAD tutorial for a stationery organiser.
+- [Design a USB LED Dongle](https://guides.dino.icu/guides/usb-led-dongle.md): Design a CH552 USB board in KiCad, give it a case and program it with Arduino.
+- [Design an RP2040 devboard](https://guides.dino.icu/guides/custom-devboard.md): Design your own RP2040 devboard, from the schematic to the finished PCB.
+- [Design an STM32 devboard](https://guides.dino.icu/guides/fabricate-devboard.md): Plan, wire and lay out your own STM32 development board in KiCad, from datasheet to production files.
+- [Design tips](https://guides.dino.icu/guides/hardware-codex-design-tips.md): Here are some tips on designing your own projects!
+- [Design your first PCB with Solder](https://guides.dino.icu/guides/solder-getting-started.md): What a PCB is, what makes a good one and how soldering works.
+- [Design Your Own Digital Store](https://guides.dino.icu/guides/online-store.md): Design your own online store with Figma, from products to colors and layout.
+- [Design your own KiCad footprint and symbol](https://guides.dino.icu/guides/hardware-codex-symbol-design.md): Who never encountered the eternal component that didn't have a footprint or symbol in KiCad?
+- [Design your own MIDI keypad](https://guides.dino.icu/guides/fabricate-midi-keypad.md): Design a MIDI controller PCB with capacitive touch keys, sliders and lights in KiCad.
+- [Designing for 3D Printing](https://guides.dino.icu/guides/designing-for-3d-printing.md): How to design functional parts that print well on an FDM printer.
+- [Designing with 5mm LEDs](https://guides.dino.icu/guides/leds-guide.md): Wire, drive, code and lay out circuit boards with ordinary and RGB LEDs.
+- [Designing with 7-segment displays](https://guides.dino.icu/guides/seven-segment-guide.md): Show numbers with 7-segment displays and driver chips on your own board.
+- [Designing with LED filament](https://guides.dino.icu/guides/led-filament-guide.md): Power and dim glowing LED filament for lamps, signs and clocks.
+- [Designing with LED matrices](https://guides.dino.icu/guides/led-matrices-guide.md): Scroll text and draw pictures on LED matrices and drive them from a microcontroller.
+- [Designing with NeoPixels](https://guides.dino.icu/guides/neopixels-guide.md): Control rings and strips of addressable colour LEDs from a single pin.
+- [Designing with OLED screens](https://guides.dino.icu/guides/oled-screens-guide.md): Add a small OLED screen to a board and draw text and menus on it.
+- [Designing with TFT screens](https://guides.dino.icu/guides/tft-screens-guide.md): Drive a full colour TFT screen over SPI for graphics, graphs and games.
+- [Designing your first module](https://guides.dino.icu/guides/hackxpansion-first-module.md): Design a simple expansion module in KiCad: schematic, footprints, PCB routing, ground fill, 3D export and ordering.
+- [Designing your own projects](https://guides.dino.icu/guides/highway-designing-your-own-project.md): Outline a hardware project and work through component selection, CAD, PCB design, and firmware.
+- [Designing your PCB](https://guides.dino.icu/guides/waypoint-designing-your-pcb.md): Design a custom robot controller PCB in KiCad, from schematic through routing and checks.
+- [Desktop pet: give it a second window](https://guides.dino.icu/guides/playground-second-window.md): Add a separate transparent window to a Godot desktop pet project.
+- [Desktop pet: make it burst into hearts](https://guides.dino.icu/guides/playground-particles.md): Add a one-shot particle burst to a Godot 2D project.
+- [Desktop pet: throw the pet](https://guides.dino.icu/guides/playground-throw.md): Measure mouse velocity and use it to throw a Godot desktop pet.
+- [Development Teams](https://guides.dino.icu/guides/club-development-teams.md): Split your club into small teams that build real projects for your community.
+- [Dialogue Tree](https://guides.dino.icu/guides/dialogue-tree.md): Create your own dialogue tree system with C#!
+- [Dice Game](https://guides.dino.icu/guides/dicegamereactnative.md): Learn react-native by making a cool Dice game.
+- [Dice Rolling](https://guides.dino.icu/guides/dice-rolling.md): Create a dice rolling simulator with Python and turtle!
+- [Discord Custom Message Bot](https://guides.dino.icu/guides/discord-message-bot.md): Save your own own custom messages with a Discord Bot!
+- [Discord poll bot in Rust](https://guides.dino.icu/guides/discord-bot-with-rust.md): Make a Discord polling bot in Rust using the Serenity library.
+- [Discussion Meetings](https://guides.dino.icu/guides/club-discussion-meetings.md): Run a relaxed, discussion based meeting instead of a workshop.
+- [Docker Basics](https://guides.dino.icu/guides/docker-basics.md): What containers are and how to run one with Docker Compose or docker run.
+- [Dodge](https://guides.dino.icu/guides/dodge.md): Make a bullet-dodging game using p5.js.
+- [Double Row Keyboards!](https://guides.dino.icu/guides/double-row-keyboards.md): Wire a big keyboard with encoders, a screen and RGB on a Pico without an IO expander.
+- [Draw a triangle mesh](https://guides.dino.icu/guides/blot-triangle-mesh.md): Build a jittered grid of points and connect it into triangles.
+- [Draw animated stripes with Verilog](https://guides.dino.icu/guides/verilog-vga-stripes.md): Write your first Verilog module and draw moving colour stripes on a simulated VGA screen.
+- [Drawing Shapes with Turtle](https://guides.dino.icu/guides/drawing-shapes.md): Make a shape drawing program with Python Turtle!
+- [Drum Pad](https://guides.dino.icu/guides/drum-pad.md): Create a drum pad with HTML, CSS and JavaScript.
+- [Dungeon Crawler Overworld](https://guides.dino.icu/guides/dungeon-crawler.md): Create your dungeon crawler overworld with Python!
+- [DVD and Blu-ray ripping](https://guides.dino.icu/guides/dvd-and-blu-ray-ripping.md): Ripping is the extraction of digital content from a container, such as a CD, onto a new digital form and location.
+- [Easel: read a program](https://guides.dino.icu/guides/easel-decoding-a-program.md): Work through an Easel program and what each line does.
+- [Easel: write a lexer](https://guides.dino.icu/guides/easel-writing-a-lexer.md): Split source code into tokens.
+- [Easel: write a parser](https://guides.dino.icu/guides/easel-writing-a-parser.md): Turn tokens into a syntax tree.
+- [Easel: write an interpreter](https://guides.dino.icu/guides/easel-writing-an-interpreter.md): Run the syntax tree.
+- [EasyEDA Tutorial](https://guides.dino.icu/guides/easyeda-tutorial.md): EasyEDA is a free web based PCB design software, go start using it here!
+- [Electronic Die](https://guides.dino.icu/guides/seven-segment-display.md): Create an electronic die using a seven segment LED display.
+- [Electronic parts for your first PCB](https://guides.dino.icu/guides/solder-parts.md): What common parts such as resistors, capacitors and LEDs do.
+- [Elementary Cellular Automata](https://guides.dino.icu/guides/blot-cellular-automata.md): Turn one-line rules into patterns with elementary cellular automata.
+- [Emailing Mentors](https://guides.dino.icu/guides/mentorship-outreach.md): Write to people you look up to and ask them to mentor your club.
+- [Event-Based Keyboard Teleop](https://guides.dino.icu/guides/waypoint-event-based-keyboard-teleop.md): Reuse a Tk keyboard teleop node that publishes while keys are held and stops on release.
+- [Explaining Hacking to Teachers](https://guides.dino.icu/guides/club-explaining-hacking.md): Ways to answer teachers and admins who worry about the word hack.
+- [Feature Extractor](https://guides.dino.icu/guides/feature-extractor.md): Build your first ML app, with just a little JavaScript.
+- [Fetch a Hack Clubber](https://guides.dino.icu/guides/fetch-a-hack-clubber.md): Learn data-fetching with Next.js and meet someone new!
+- [Fibonacci Graph Generator](https://guides.dino.icu/guides/fibonacci-sequence.md): Build a Fibonacci Graph Generator with Python!
+- [Find Bigfoot](https://guides.dino.icu/guides/find-bigfoot.md): Simple game to find Bigfoot using HTML, CSS and JS.
+- [Find unfocused moments in timelapses with machine learning](https://guides.dino.icu/guides/caught-slacking-with-machine-learning.md): Use CLIP embeddings and scikit-learn to find the stretches of a coding timelapse where someone stopped working.
+- [Fit a Program inside a QR Code](https://guides.dino.icu/guides/program-in-a-qr-code.md): Shrink an app under three kilobytes and pack it into a scannable data URI.
+- [Fixing DRC Errors](https://guides.dino.icu/guides/hardware-codex-drc-errors.md): When designing a PCB, it is inevitable that you will have some issues on your first try.
+- [Flask Login](https://guides.dino.icu/guides/flask-login.md): Make a Flask API that allows you to register and log in users.
+- [Flight Controller](https://guides.dino.icu/guides/flight-controller.md): Design your own flight controller, from the schematic to the finished PCB.
+- [Forge of Legends: Crafting Weapons, Shields, and Armor in TinkerCAD](https://guides.dino.icu/guides/3d-armory.md): Model an awesome sword (or another item) in TinkerCAD, and learn how designers think about the objects they make.
+- [Functional Programming with JS (Part 1)](https://guides.dino.icu/guides/functional-programming-1.md): Learn the basics of functional programming with JS!
+- [Functional Programming with JS (Part 2)](https://guides.dino.icu/guides/functional-programming-2.md): Understand Currying in Functional Programming with Ramda!
+- [Functional Programming with JS (Part 3)](https://guides.dino.icu/guides/functional-programming-3.md): Learn how to deal with arrays in Functional Programming with Ramda!
+- [Geometric Pattern](https://guides.dino.icu/guides/geometric-pattern.md): Generate geometric patterns using p5.js.
+- [Get started with Hack Club AI](https://guides.dino.icu/guides/ai-docs-getting-started.md): Make an API key, send requests and stay within the rules and rate limits.
+- [Get started with JavaScript](https://guides.dino.icu/guides/waffles-javascript.md): Make an HTML and CSS page react to clicks, typing and timers.
+- [Get your own domain](https://guides.dino.icu/guides/get-your-own-domain.md): Claim a free hackclub subdomain for your project by opening one pull request to the hackclub/dns repo. No prior GitHub experience needed.
+- [Getting Started with React](https://guides.dino.icu/guides/getting-started-with-react.md): Learn what React is and how components, props and state fit together.
+- [Getting started with Unreal Engine](https://guides.dino.icu/guides/unreal-engine-getting-started.md): Install Unreal Engine 5, create a project and learn the editor, Blueprints and input.
+- [Getting unstuck](https://guides.dino.icu/guides/pixl-getting-unstuck.md): Search well, describe the problem clearly, and ask for help with useful details.
+- [Git & GitHub](https://guides.dino.icu/guides/guide-to-web-dev-04-git-and-github.md): Set up Git, commit a project, push it to GitHub and use branches to try things safely.
+- [Git and GitHub from the terminal](https://guides.dino.icu/guides/embassy-git-and-github.md): Install Git, clone a repository, commit, branch and fix common mistakes.
+- [Give Your Website a Pulse](https://guides.dino.icu/guides/stardance-give-your-website-a-pulse.md): Build your own custom new tab page with the NASA API: layout, styling and interactivity, then deploy it.
+- [Godot desktop pet extras](https://guides.dino.icu/guides/playground-godot-pet-extras.md): Small features to add to a Godot desktop pet, from clicks and timers to speech bubbles and saving.
+- [Good Git commits](https://guides.dino.icu/guides/coral-good-git-commits.md): Save useful checkpoints and write commit messages that explain your changes.
+- [Growing Attendance with Handouts](https://guides.dino.icu/guides/club-growing-attendance.md): How one club leader went from eight to fourteen members in a week.
+- [Gyro Bias Calibration](https://guides.dino.icu/guides/waypoint-gyro-bias-calibration.md): Measure a stationary MPU6050 gyroscope bias with a small ROS 2 node.
+- [Hack Club AI API reference](https://guides.dino.icu/guides/ai-docs-api-reference.md): Every endpoint: chat, embeddings, images, OCR, moderation and more.
+- [Hack Club CDN Uploader](https://guides.dino.icu/guides/hcload.md): Legacy tutorial for a Hack Club CDN uploader using Deno 1.5.3 and older pinned dependencies.
+- [Hack Days](https://guides.dino.icu/guides/guide-hack-day.md): A suggested schedule and plan for running a Hack Day.
+- [Hack IDE](https://guides.dino.icu/guides/hackide.md): Make an IDE with HTML, Javascript and CSS!
+- [Hackatime](https://guides.dino.icu/guides/twisted-docs-hackatime.md): Set up Hack Club's free coding-time tracker so your hours count toward projects.
+- [Hackatime Extension](https://guides.dino.icu/guides/ship-docs-extenstions-hackatime.md): Build an editor extension that tracks your coding time for Hackatime.
+- [Hackatime setup](https://guides.dino.icu/guides/pixl-300-hackatime.md): Set up Hackatime so your coding hours are tracked automatically while you build.
+- [Hacking Kahoot](https://guides.dino.icu/guides/kahoot.md): Explore how Kahoot works by using its API.
+- [Hackpad](https://guides.dino.icu/guides/hackpad.md): Build a custom macropad — PCB, case, and firmware.
+- [Handwriting Recognition](https://guides.dino.icu/guides/digit-recognition.md): Meet machine learning by teaching a computer to read handwritten numbers, with TensorFlow and Keras.
+- [Hardlinks and Instant Moves (Atomic-Moves)](https://guides.dino.icu/guides/hardlinks-and-instant-moves-atomic-moves.md): If you’re wondering why hardlinks aren’t working or why a simple move is taking far longer than it should.
+- [Hardware design resources](https://guides.dino.icu/guides/stasis-design-resources.md): Here's a general list of resources & links that may be useful to you!
+- [Hardware design tips](https://guides.dino.icu/guides/stasis-design-tips.md): General advice for planning and designing a hardware project.
+- [Hardware Meetings with micro:bit](https://guides.dino.icu/guides/club-hardware-meetings.md): A meeting structure for running micro:bit and hardware sessions at your club.
+- [Hardware tools and software](https://guides.dino.icu/guides/macondo-hardware-tools-and-software.md): Choose browser-based or desktop CAD and PCB tools for a hardware project.
+- [Hello Bot](https://guides.dino.icu/guides/hello-bot.md): A Discord bot with a simple "Hello World!" command.
+- [Help Orpheus!](https://guides.dino.icu/guides/help-orpheus.md): Supercop Orpheus needs help to save Hack Island! and you are the one who can help them.
+- [Hinges for 3D-printed parts](https://guides.dino.icu/guides/jolts-concepts-hinges-index.md): Design butt, living and pin hinges in CAD so your 3D-printed parts can swing open.
+- [Host your API on Nest](https://guides.dino.icu/guides/nest.md): Put your API online with Nest, Hack Club's free hosting.
+- [Host your own media server with Jellyfin](https://guides.dino.icu/guides/jellyfin.md): Jellyfin is a free and open-source media server and suite of multimedia applications designed to organize, manage, and share digital media files to networked devices.
+- [Host your own music server with Navidrome](https://guides.dino.icu/guides/navidrome.md): Navidrome can be used as a standalone server, that allows you to browse and listen to your music collection using a web browser.
+- [Host your own photo library with Immich](https://guides.dino.icu/guides/immich.md): Here is a quick, no-choices path to install Immich and take it for a test drive.
+- [How Compose works](https://guides.dino.icu/guides/how-compose-works.md): Learn how Docker Compose works, from the application model to Compose files and CLI, whilst following a detailed example.
+- [How the BitTorrent Protocol Works](https://guides.dino.icu/guides/bittorrent.md): How BitTorrent shares files between people's computers without a central server.
+- [How to Build Your First PCB: A Heart of LEDs](https://guides.dino.icu/guides/sleepover-first-pcb-heart.md): Design a heart shaped LED board with a 555 timer in KiCad, from schematic to manufacturing files.
+- [How to draw a leaf with Blot](https://guides.dino.icu/guides/blot-draw-a-leaf.md): Draw a leaf with veins in the Blot editor using curves and the drawing toolkit.
+- [How to draw roots with Blot](https://guides.dino.icu/guides/blot-roots.md): Grow a branching root drawing step by step.
+- [How to fish](https://guides.dino.icu/guides/how-to-fish.md): Learn the fish shell's scripting language by building a small command line tool.
+- [How to Grow a Sprig](https://guides.dino.icu/guides/sprig-how-to-grow-a-sprig.md): Explore the PCB, RP2040, enclosure and JavaScript-based firmware behind the Sprig handheld game console.
+- [How to Import KiCad Libraries](https://guides.dino.icu/guides/waypoint-import-kicad-libraries.md): Add project-specific symbol and footprint libraries to a KiCad project.
+- [How to make beautiful READMEs](https://guides.dino.icu/guides/beautiful-readmes.md): Lay out a README with images, badges and sections so people want to read it.
+- [How to Make Your Own Macropad](https://guides.dino.icu/guides/hackpad-macropad.md): Design a three-key macropad in KiCad, model its case and set up its firmware.
+- [How to Order from JLCPCB](https://guides.dino.icu/guides/twisted-docs-jlc-ordering.md): Step-by-step guide to ordering PCBs, and optionally assembly, from JLCPCB.
+- [How to present different project types](https://guides.dino.icu/guides/coral-how-to-present-different-project-types.md): Choose clear demo materials for a website, game, app, command-line tool, hardware project, or creative work.
+- [How to Write a Guide](https://guides.dino.icu/guides/project-ysws-guide-writing.md): Project-YSWS's article on planning and writing a useful guide.
+- [HTML Basics](https://guides.dino.icu/guides/guide-to-web-dev-01-html-basics.md): Learn the skeleton of an HTML page, common tags and attributes.
+- [Image Editor](https://guides.dino.icu/guides/image-editor.md): Make your own image editor that runs in the browser.
+- [Intro to Raspberry Pi: meet it and set it up](https://guides.dino.icu/guides/intro-to-raspi.md): What a Raspberry Pi is, which model to pick, and how to install Raspberry Pi OS and boot it for the first time.
+- [Intro to Web Components](https://guides.dino.icu/guides/webcomponents.md): Learn to make your own HTML elements with web components.
+- [IoT with Arduino](https://guides.dino.icu/guides/iotworkshop.md): Control an Arduino servo from a web page using Node.js.
+- [Jamming with Muse](https://guides.dino.icu/guides/muse.md): Compose music with code.
+- [JavaScript Basics](https://guides.dino.icu/guides/guide-to-web-dev-03-javascript-basics.md): Add JavaScript to a page with variables, functions, events, DOM updates and fetch.
+- [JavaScript Clock](https://guides.dino.icu/guides/simple-clock.md): Build a clock using HTML, CSS, & JavaScript.
+- [JavaScript Snake](https://guides.dino.icu/guides/javascript-snake.md): A snake game made with HTML, CSS, and JavaScript!
+- [JavaScript Typing Test](https://guides.dino.icu/guides/javascript-typing-test.md): A Typing Test website built with HTML, CSS, and JavaScript.
+- [JLCPCB Cost optimizing](https://guides.dino.icu/guides/jlcpcb-cost-optimizing.md): Bring down the cost of a JLCPCB order, from board size to assembly choices.
+- [Joy Division](https://guides.dino.icu/guides/blot-joy-division.md): Draw the stacked wave lines from the Unknown Pleasures album cover.
+- [JsonDB](https://guides.dino.icu/guides/json-db.md): Create your own persistent database with JavaScript!
+- [Jukebox](https://guides.dino.icu/guides/jukebox.md): How one maker built a real version of the Minecraft jukebox.
+- [Julia Fractals](https://guides.dino.icu/guides/julia-fractals.md): Draw Julia fractals with math.js and HTML Canvas.
+- [Jumpstart: Build a Godot Platformer](https://guides.dino.icu/guides/godot-platformer.md): Create a platformer game using Godot, beginner-friendly.
+- [Kahoot Clone — Kuizzy](https://guides.dino.icu/guides/kuizzy.md): Make a Kahoot clone with SweetAlert, WebSockets, and Node.js.
+- [KanyeRest Quote Generator](https://guides.dino.icu/guides/kanye-rest-quote-generator.md): Make a quote generator with Flask.
+- [Keep a Useful Project Journal](https://guides.dino.icu/guides/trek-journaling.md): Trek's advice for documenting build decisions, progress and lessons learned.
+- [Keeping Apps Running with systemd](https://guides.dino.icu/guides/nest-systemd.md): Run a project around the clock on a Linux server as a systemd service.
+- [Keeping Bots Running with PM2](https://guides.dino.icu/guides/nest-pm2.md): Keep a bot or script alive in the background and across reboots with PM2.
+- [Keeping Members Engaged](https://guides.dino.icu/guides/club-engaging-members.md): Icebreakers, games and habits that keep club members coming back.
+- [Keyboard](https://guides.dino.icu/guides/keyboard.md): Design your own keyboard in KiCad: plan the layout, draw the schematic, pick the footprints and route the board.
+- [Keyboard and macropad design resources and tips](https://guides.dino.icu/guides/keyboard-design-resources.md): KiCad libraries, tutorials, 3D models, case measurements and tips for designing a macropad or keyboard.
+- [KiCad Tutorial](https://guides.dino.icu/guides/kicad-tutorial.md): For this tutorial we are just going to make two button controlled LEDs.
+- [Konami Code](https://guides.dino.icu/guides/konami-code.md): Add a fun Easter Egg to your website with JavaScript.
+- [Landscape](https://guides.dino.icu/guides/blot-landscape.md): Generate a layered landscape drawing with code.
+- [Leadership Team](https://guides.dino.icu/guides/leadership-team.md): Form a team to lead your club.
+- [Learn ARM assembly with ARMlite](https://guides.dino.icu/guides/arm-assembly-with-armlite.md): Learn registers, memory, branching and pixel drawing in ARM assembly using the free ARMlite simulator.
+- [Learn how to use an API](https://guides.dino.icu/guides/learn-how-to-use-an-api.md): Build a new-tab page with NASA's photo of the day, a live clock and your local weather, and learn to call REST APIs.
+- [Learning resources](https://guides.dino.icu/guides/learning-resources.md): Free places to keep learning, grouped by topic: web, games, graphics, hardware, CAD and 3D printing, Python and the terminal, servers, APIs, AI, and shipping your project.
+- [Let's Design a Bill of Materials!](https://guides.dino.icu/guides/twisted-docs-bom.md): Learn how to make a Bill of Materials for your hardware project.
+- [Let's draw a tree](https://guides.dino.icu/guides/blot-draw-a-tree.md): Turn abstract scribbles into a tree in the Blot editor.
+- [Let's make our first game in Sprig!](https://guides.dino.icu/guides/sprig-getting-started.md): All Sprig games take place on a grid of tiles.
+- [Light an LED with the right resistor](https://guides.dino.icu/guides/led-resistor-circuit.md): Build a simple LED circuit and calculate the resistor that protects it.
+- [Line Following Robot](https://guides.dino.icu/guides/line-following-robot.md): Make your very own Line Following Robot.
+- [Linux basics](https://guides.dino.icu/guides/linux-basics.md): What Linux is and how to move around it from the terminal.
+- [Linux on a Stick](https://guides.dino.icu/guides/linux-on-a-stick.md): Put a Linux system on a USB stick and carry it with you.
+- [LoRa Puck](https://guides.dino.icu/guides/lora-puck.md): Learn how basic RF boards work, and make your own.
+- [Mad Libs](https://guides.dino.icu/guides/mad-libs.md): Make a Mad Libs program in C#!
+- [Make a 3D printable ruler in Fusion 360](https://guides.dino.icu/guides/fusion-360-ruler.md): Sketch, extrude and pattern your way to a custom ruler you can 3D print.
+- [Make a 3D website with Three.js](https://guides.dino.icu/guides/polygon-3d-website.md): Set up Three.js and Vite, then build a 3D scene for the web from scratch.
+- [Make a Bill of Materials](https://guides.dino.icu/guides/make-a-bom.md): List, link, and cost the parts needed to build a hardware project.
+- [Make a blog with Astro and Markdown](https://guides.dino.icu/guides/astro-markdown-blog.md): Write posts in Markdown, render them with Astro content collections and deploy to Cloudflare Pages.
+- [Make a bootloader](https://guides.dino.icu/guides/bootos-make-a-bootloader.md): Boot your own 512 byte program in QEMU, then learn how to load more than one sector.
+- [Make a game in GameMaker](https://guides.dino.icu/guides/make-a-game-in-gamemaker.md): Build a top-down game with sprites, objects and rooms in GameMaker.
+- [Make a Ghost Catching Game with p5.js](https://guides.dino.icu/guides/p5js-ghost-game.md): Draw a creature, make it move and turn it into a timed clicking game.
+- [Make a Meshtastic LoRa board](https://guides.dino.icu/guides/stasis-meshtastic-lora.md): Hello! In this guide, you will create a custom Meshtastic-enabled LORA board with a microcontroller, antenna, radio chip, and other things.
+- [Make a one key gambling game](https://guides.dino.icu/guides/one-key-gambling-game.md): Build a random number game controlled by a single key with HTML, CSS and JavaScript.
+- [Make a page with CSS and no elements](https://guides.dino.icu/guides/tagless-css-only-site.md): Draw headings, shapes and layout from an empty body using CSS alone.
+- [Make a personal site in React that looks like yours](https://guides.dino.icu/guides/snowglobe-react-web-design.md): Build a React personal site with your own colors, fonts, story, motion and sound.
+- [Make a platformer in GameMaker: Heidi Jump](https://guides.dino.icu/guides/gamemaker-platformer-heidi-jump.md): Build your first platformer in GameMaker, with movement, gravity, collisions, spikes and a goal flag.
+- [Make a Roblox game in Luau](https://guides.dino.icu/guides/pixl-270-roblox.md): Make your first Roblox game with Roblox Studio, step by step.
+- [Make a Slack Bot](https://guides.dino.icu/guides/stardance-make-a-slack-bot.md): Make a Slack bot that responds to custom slash commands.
+- [Make a snowglobe with HTML, CSS and JavaScript](https://guides.dino.icu/guides/snowglobe-html-css-js.md): Build a small winter page with a snowglobe that shakes and hands you a kind message.
+- [Make a WarioWare Game](https://guides.dino.icu/guides/stardance-make-a-warioware-game.md): Build a Godot game that tests how fast a player is across a string of mini-games.
+- [Make a Web App Load Faster](https://guides.dino.icu/guides/make-a-web-app-load-faster.md): Measure the files a page loads, then trim the ones that slow it down.
+- [Make an AI Game in 40 Lines](https://guides.dino.icu/guides/wizard-orpheus.md): Make your own AI game in 40 lines of code with the Wizard Orpheus library.
+- [Make an AI Trip Planner for a Club Adventure](https://guides.dino.icu/guides/ai-travel.md): Build a trip planner with a browser form and a server endpoint that keeps your AI provider key private.
+- [Make an animal themed site with SvelteKit](https://guides.dino.icu/guides/sveltekit-animal-site.md): Set up SvelteKit, make components, store state with runes, add pages and deploy to GitHub Pages.
+- [Make an App That Runs over SSH](https://guides.dino.icu/guides/ssh-app.md): Build a terminal app people can reach with ssh, then host it on your own server.
+- [Make an interactive Christmas tree website](https://guides.dino.icu/guides/interactive-christmas-tree.md): Use HTML, CSS and JavaScript to build a tree that you can decorate in the browser.
+- [Make Music with One Line of Code](https://guides.dino.icu/guides/bytebeat-music.md): Learn bytebeat and build a short song with drums, melody and chords.
+- [Make Your First 2D Game with Sprig](https://guides.dino.icu/guides/sprig.md): Learn Sprig and JavaScript by building a Sokoban puzzle, then expanding it into a maze game with your own mechanics.
+- [Make your first commit with Git and Hackatime](https://guides.dino.icu/guides/making-your-first-commit.md): Set up VS Code or Codespaces, track your time with Hackatime, and save your work to GitHub.
+- [Make your first game in LÖVE](https://guides.dino.icu/guides/cupid-first-game.md): Build Coin Chase in LÖVE with Lua, learning movement, collisions, animation, sound, and saving.
+- [Make your first pull request: draw a dino](https://guides.dino.icu/guides/draw-a-dino.md): Draw a dinosaur and add it to Hack Club's dinosaurs repo with a pull request.
+- [Make Your Own Electronic Trash Out Of A Magical Hat](https://guides.dino.icu/guides/components-in-a-cap.md): Draw three components out of a cap and design a PCB that uses only those.
+- [Make Your Own Jekyll Theme](https://guides.dino.icu/guides/tonic-make-a-jekyll-theme.md): Build a Jekyll theme with layouts, includes and Sass, then publish it as a gem and on GitHub Pages.
+- [Make Your Own Music Visualizer](https://guides.dino.icu/guides/make-your-own-music-visualizer.md): Learn how to make a reactive music visualizer.
+- [Make your own PCB Hacker Card](https://guides.dino.icu/guides/hacker-card.md): Design a PCB business card that lights up and sends a link when someone taps it.
+- [Making 3D Worlds in HTML](https://guides.dino.icu/guides/3d-website.md): Build a 3D scene for your browser with A-Frame and plain HTML.
+- [Making a Basic Particle Physics Simulation](https://guides.dino.icu/guides/particle-physics.md): Creating a basic particle physics simulation and rendering using p5.js.
+- [Making a Custom Digital Snowglobe](https://guides.dino.icu/guides/custom-snowglobe.md): This workshop leads participants through a journey of creating their very own custom digital snowglobe that can even react to device motion!
+- [Making a Text Adventure Game](https://guides.dino.icu/guides/making-a-text-adventure-game.md): Learn the Python you need, then plan and write a text adventure game in Python, one room at a time.
+- [Making games with KABOOM!](https://guides.dino.icu/guides/kaboom.md): Learn how to use the Javascript-based game development framework by making a Platformer game.
+- [Making your first TUI with Bubble Tea](https://guides.dino.icu/guides/tty-bubbletea.md): A todo app in your terminal using Go and Bubble Tea.
+- [Making your first TUI with opentui](https://guides.dino.icu/guides/tty-opentui.md): A todo app in your terminal using react, bun and opentui.
+- [Map notes to a song with Godot's MIDI plugin](https://guides.dino.icu/guides/map-notes-to-a-song-with-godot-s-midi-plugin.md): Use a MIDI file and the Godot MIDI plugin to place a rhythm game's notes on the beat.
+- [Marketing Your Club](https://guides.dino.icu/guides/club-marketing.md): Pitch your club and get people to the meetings with fairs, announcements and posters.
+- [Mastering the Matrix: Crafting Your Own Web-based AR App](https://guides.dino.icu/guides/web-ar.md): This guide shows how to build a web AR scene with A-Frame and AR.js that places 3D models on markers, and how to add several models to one scene.
+- [Maze Game: adding gameplay mechanics](https://guides.dino.icu/guides/sprig-maze-game-mechanics.md): Add keys and locks, traps, portals, two players and moving obstacles to a Sprig maze game.
+- [Maze Game: Characters, Enemies and Maps.](https://guides.dino.icu/guides/sprig-maze-game-characters-enemies-maps.md): Build a tile-based maze game by creating sprites and maps, adding movement, walls, goals, and level changes.
+- [Mechanical Keyboard: Assigning footprints](https://guides.dino.icu/guides/jolts-guides-keeb-04-footprints.md): Assign switch, diode and MCU footprints to each part of your keyboard schematic.
+- [Mechanical Keyboard: Design the case](https://guides.dino.icu/guides/jolts-guides-keeb-06-case.md): Design a 3D-printable case that fits your keyboard PCB and switches.
+- [Mechanical Keyboard: KiCAD setup](https://guides.dino.icu/guides/jolts-guides-keeb-02-kicad-setup.md): Install KiCad and set up a new project for your keyboard PCB.
+- [Mechanical Keyboard: PCB layout](https://guides.dino.icu/guides/jolts-guides-keeb-05-pcb.md): Lay out the keyboard switches and route the key matrix traces on your PCB.
+- [Mechanical Keyboard: Plan your keyboard](https://guides.dino.icu/guides/jolts-guides-keeb-01-planning.md): Choose your keyboard layout, switches and features before you start the PCB.
+- [Mechanical Keyboard: Schematic](https://guides.dino.icu/guides/jolts-guides-keeb-03-schematic.md): Draw the key matrix and microcontroller connections in your keyboard schematic.
+- [Meeting Templates](https://guides.dino.icu/guides/guide-meetings-readme.md): Meeting templates for Hack Club clubs, alternating workshops with free-form hacking.
+- [Meme Generator](https://guides.dino.icu/guides/meme-generator.md): Create your own meme generator with HTML, CSS, and JavaScript!
+- [Meme Songs with Arduino](https://guides.dino.icu/guides/coffin-dance-arduino.md): Build an online Arduino project that plays the Coffin Dance.
+- [Memory Game](https://guides.dino.icu/guides/memory-game.md): Create your own memory game using JavaScript.
+- [micro:bit Flappy Bird](https://guides.dino.icu/guides/micro-bit-flappy-bird.md): Create a basic Flappy Bird Game using BBC micro:bit.
+- [Minecraft Mod](https://guides.dino.icu/guides/minecraft-modding.md): Make your first Minecraft mod using Forge and IntelliJ IDEA.
+- [Minecraft shaders 1: getting oriented](https://guides.dino.icu/guides/minecraft-shaders-1-getting-oriented.md): Learn what fragment and vertex shaders do before writing a Minecraft shader pack.
+- [Minecraft shaders 2: hello, world](https://guides.dino.icu/guides/minecraft-shaders-2-hello-world.md): Set up a shader pack template, run it in Minecraft and invert the colours.
+- [Minecraft shaders 3: passes](https://guides.dino.icu/guides/minecraft-shaders-3-passes.md): See how shader passes, uniforms, textures, light levels and render targets fit together.
+- [Minecraft shaders 4: lighting](https://guides.dino.icu/guides/minecraft-shaders-4-lighting.md): Add normals, sunlight, a sky light colour and gamma correction.
+- [Minecraft shaders 5: shadows](https://guides.dino.icu/guides/minecraft-shaders-5-shadows.md): Cast sharp, distorted and coloured shadows using a shadow map.
+- [Minecraft shaders 6: fog](https://guides.dino.icu/guides/minecraft-shaders-6-fog.md): Add distance fog to finish your first shader pack.
+- [Mini Calendar](https://guides.dino.icu/guides/react-calendar.md): Build a simple mini calendar with ReactJS.
+- [Move an EasyEDA project to KiCad](https://guides.dino.icu/guides/easyeda-2-kicad-guide.md): A lot of us probably went through the pain of using EasyEDA when starting pcb designing.
+- [Notes from Kovid Goyal](https://guides.dino.icu/guides/tty-kovid.md): Reference notes on terminal design, with advice and project ideas from the author of kitty.
+- [Opening Your First Meeting](https://guides.dino.icu/guides/club-first-meeting-talk.md): A starting talk and structure for a beginner friendly first club meeting.
+- [Ordering guide](https://guides.dino.icu/guides/hardware-codex-ordering.md): Before you actually order your parts, you should sanity check your design first!
+- [Ordering your PCB](https://guides.dino.icu/guides/ordering-your-pcb.md): Once your design is done, it's time to actually get it manufactured!
+- [Orpheus Run](https://guides.dino.icu/guides/orpheus-run.md): Create an endless running game with just HTML, CSS and some JavaScript!
+- [Oscillart: Create Sine Wave Music and Art](https://guides.dino.icu/guides/oscillart.md): Play music and draw its sine waves in a web app with the Web Audio API and Canvas, then record your artwork.
+- [p5.js Basics: Draw a Snowman](https://guides.dino.icu/guides/p5js-snowman.md): Learn p5.js drawing, input and images by animating a snowman who is scared of the dark.
+- [Pac-Man Game](https://guides.dino.icu/guides/pacman-game.md): Simple Pac-Man Game using Python.
+- [Packaging a Desktop App for Linux](https://guides.dino.icu/guides/ship-docs-desktop-apps-linux.md): Package Electron, Tauri, Python or native apps as AppImages and other Linux formats.
+- [Page Color Picker (advanced guide)](https://guides.dino.icu/guides/widget-page-color-picker.md): Build a Chrome extension that picks a color from the current page and copies its hex value.
+- [Painting App](https://guides.dino.icu/guides/painting-app.md): Create an MSPaint-style painting app on the web!
+- [Parallax Effect](https://guides.dino.icu/guides/parallax-effect.md): Give a web page depth with a parallax effect in JavaScript.
+- [Password cracker with Python!](https://guides.dino.icu/guides/passwordcracker.md): Learn how to create a password cracker with Python!
+- [Password Generator](https://guides.dino.icu/guides/password-generator.md): Build a password generator tool with HTML, CSS, and JavaScript.
+- [Password Hashing Demo with Python](https://guides.dino.icu/guides/python-password-generator.md): Explore password hashing by building a toy local sign-up and sign-in program.
+- [PCB Art](https://guides.dino.icu/guides/pcb-art.md): Here's how to add art and polish to your PCB!
+- [Persisting container data](https://guides.dino.icu/guides/persisting-container-data.md): Keep a container's data when the container is deleted: Docker volumes, bind mounts, Docker Compose, backups, and which one to use.
+- [Personal Site](https://guides.dino.icu/guides/stardance-personal-site.md): Make your own personal site, step by step.
+- [Personal Website](https://guides.dino.icu/guides/personal-website.md): Make your first website from scratch.
+- [Personal Website 2](https://guides.dino.icu/guides/personal-website-2.md): The personal website workshop, in the style of a slide deck.
+- [Pico-8](https://guides.dino.icu/guides/pico-8.md): Learn game development with the PICO-8 fantasy console.
+- [PICO-8 Maze](https://guides.dino.icu/guides/pico-8-maze.md): Make a scary maze game on the PICO-8.
+- [Pixel art guide](https://guides.dino.icu/guides/pixl-290-pixel-art.md): Draw pixel art for games and projects with a small palette and simple tools.
+- [Pixel Art Pad](https://guides.dino.icu/guides/pixel-art-pad.md): Build a pixel art pad using HTML and Java.
+- [Plan a custom 3D printer](https://guides.dino.icu/guides/plan-a-3d-printer.md): Set goals and map the major subsystems before you start the CAD model.
+- [Platformer](https://guides.dino.icu/guides/platformer.md): Make a simple side-scrolling platformer game.
+- [Pokedex with Python](https://guides.dino.icu/guides/python-pokedex.md): Create a Pokemon Simulator with Python.
+- [Polish your ROS 2 package](https://guides.dino.icu/guides/waypoint-polish-ros2-package.md): Tidy package metadata, prove your assets install, add an RViz model and write a README that explains the robot.
+- [Pomodoro App](https://guides.dino.icu/guides/pomodoro-app.md): I'm sure you've used a timer before, whether for work or just for fun!
+- [Populous Cities](https://guides.dino.icu/guides/populous-cities.md): Map the 50 most populous cities using React Leaflet.
+- [Predict project hours with machine learning](https://guides.dino.icu/guides/catch-fraud-with-machine-learning.md): Train a regression model that predicts hours_spent for each project from train.csv.
+- [Preface](https://guides.dino.icu/guides/preface.md): Read this before you begin any of the workshops.
+- [Prepare a hardware project repository](https://guides.dino.icu/guides/prepare-your-hardware-project-repository.md): Gather your firmware, PCB and CAD files, organize the repository, and add a bill of materials and a README.
+- [Preparing for Your First Meeting](https://guides.dino.icu/guides/club-first-meeting-prep.md): Lessons on preparing, running and judging a first club meeting.
+- [Publish IMU Data](https://guides.dino.icu/guides/waypoint-publish-imu-data.md): Read an MPU6050 over I2C and publish correctly scaled sensor_msgs/msg/Imu data.
+- [Publish Your First npm Package](https://guides.dino.icu/guides/firstnpmpackage.md): Learn how to create an npm package and then publish it!
+- [Publishing a Command Line Tool](https://guides.dino.icu/guides/ship-docs-cli.md): Publish a CLI to npm, PyPI, Crates.io or Go, or ship standalone binaries.
+- [Publishing a Crate to Crates.io](https://guides.dino.icu/guides/ship-docs-libraries-cargo.md): Set up a Rust project, publish it to Crates.io and release binaries.
+- [Publishing a Firefox Add-on](https://guides.dino.icu/guides/ship-docs-browser-extensions-firefox.md): Package a Firefox extension, get it signed by Mozilla and listed on AMO.
+- [Publishing a Package to npm](https://guides.dino.icu/guides/ship-docs-libraries-npm.md): Set up a Node.js package, publish it to npm and release updates.
+- [Publishing a Package to PyPI](https://guides.dino.icu/guides/ship-docs-libraries-pypi.md): Set up a Python project, publish it to PyPI and build executables.
+- [Publishing a VS Code Extension](https://guides.dino.icu/guides/ship-docs-extenstions-vscode.md): Package a VS Code extension and publish it to the Marketplace, Open VSX or GitHub.
+- [Publishing to the Chrome Web Store](https://guides.dino.icu/guides/ship-docs-browser-extensions-chrome.md): Package a Chrome extension and get it published on the Chrome Web Store.
+- [Put your API online with Cloudflare Tunnel](https://guides.dino.icu/guides/cloudflare-tunnels-selfhosted.md): Connect your selfhosted API to the internet with Cloudflare Tunnels.
+- [Put your API online with ngrok](https://guides.dino.icu/guides/ngrok-selfhosted.md): Connect your selfhosted API to the internet with Ngrok.
+- [Put Your Package on a Robot](https://guides.dino.icu/guides/waypoint-ros2-robot-bringup.md): Install a ROS 2 package on robot hardware and verify safe movement, sensors, and networking.
+- [Putting the You in CPU 1: The "Basics"](https://guides.dino.icu/guides/cpu-land-the-basics.md): How the processor, kernel mode and system calls let your computer run programs.
+- [Putting the You in CPU 2: Slice Dat Time](https://guides.dino.icu/guides/cpu-land-slice-dat-time.md): How the kernel uses hardware interrupts to share one processor between many programs.
+- [Putting the You in CPU 3: How to Run a Program](https://guides.dino.icu/guides/cpu-land-how-to-run-a-program.md): What the Linux kernel does when you ask it to execute a file.
+- [Putting the You in CPU 4: Becoming an Elf-Lord](https://guides.dino.icu/guides/cpu-land-becoming-an-elf-lord.md): A tour of the ELF executable format and how linking works.
+- [Putting the You in CPU 5: The Translator in Your Computer](https://guides.dino.icu/guides/cpu-land-the-translator-in-your-computer.md): How virtual memory, paging and demand paging work.
+- [Putting the You in CPU 6: Let's Talk About Forks and Cows](https://guides.dino.icu/guides/cpu-land-lets-talk-about-forks-and-cows.md): How fork, copy-on-write and the Linux boot process create new programs.
+- [PyChristmas](https://guides.dino.icu/guides/py-christmas.md): Make Christmas greetings with Turtle graphics in Python.
+- [PyCuriosity](https://guides.dino.icu/guides/pycuriosity.md): An API explorer that fetches images from the Curiosity Rover.
+- [Pyramid Bot](https://guides.dino.icu/guides/pyramid-discord-bot.md): Build a Discord bot that makes pyramids!
+- [Python Data Viz](https://guides.dino.icu/guides/python-data-viz.md): Use Python to make graphs from real data.
+- [Python Turtle](https://guides.dino.icu/guides/python-turtle.md): Draw shapes & patterns using Python’s Turtle library.
+- [QMK On a Keyboard](https://guides.dino.icu/guides/qmk-on-a-keyboard.md): Set up QMK firmware for a custom keyboard, with an RP2040 and Raspberry Pi Pico example.
+- [Quotes Generator](https://guides.dino.icu/guides/quotes-generator.md): Build a random quotes generator with ReactJS.
+- [Raising Money for Your Club](https://guides.dino.icu/guides/club-fundraising.md): Raise seed money through donations, swag and restaurant fundraisers.
+- [Raymarching in Blot](https://guides.dino.icu/guides/blot-raymarching.md): Render 3D shapes with lighting and shadows using raymarching.
+- [React Hooks API](https://guides.dino.icu/guides/react-hooks.md): Learn how React Hooks work, with small examples.
+- [React Native app guide](https://guides.dino.icu/guides/pixl-280-react-native.md): Build a React Native app that runs on your phone, from setup to your first screen.
+- [Reading the Internet](https://guides.dino.icu/guides/read-the-internet.md): Use Python to read HTML and extract any information you can find!
+- [Rebar](https://guides.dino.icu/guides/responsive-navbar.md): Build a fully responsive navbar for your websites.
+- [Remote Viewing on a Pi](https://guides.dino.icu/guides/remote-viewing-raspi.md): Use VNC to view or control a Raspberry Pi OS desktop from another device on your network.
+- [Reverse Workshop: Generative Art](https://guides.dino.icu/guides/reverse-workshop-generative-art.md): Use a toolbox of examples to compose moving art.
+- [Reverse Workshop: Stressed Ball](https://guides.dino.icu/guides/stressed-ball.md): Learn to code the way real programmers do, by looking everything up.
+- [Rice your Linux desktop 1: install Linux](https://guides.dino.icu/guides/riceathon-part-1-en-us.md): Install base Arch Linux from the live ISO, covering partitions, chroot setup, locale and networking.
+- [Rice your Linux desktop 2: install more packages](https://guides.dino.icu/guides/riceathon-part-2-en-us.md): Install and configure extra packages on an Arch Linux desktop.
+- [Rice your Linux desktop 3: make it yours](https://guides.dino.icu/guides/riceathon-part-3-en-us.md): Customize fonts, the Waybar status bar and other looks on a Linux desktop.
+- [Rickroll](https://guides.dino.icu/guides/rick-roll.md): Use the Nexmo API to call a phone and rickroll whoever picks up.
+- [Rickroll Leader Prep](https://guides.dino.icu/guides/rick-roll-leader.md): Club leaders: get ready to run the Rickroll workshop in a club meeting.
+- [Robotic Emails](https://guides.dino.icu/guides/robot-emails.md): Build a mass-emailer with easy templating in Python.
+- [Rock Paper Scissors](https://guides.dino.icu/guides/rock-paper-scissors.md): Make a simple rock paper scissors game using Python.
+- [ROS 2 fundamentals](https://guides.dino.icu/guides/ros2-fundamentals.md): Learn the ROS 2 environment, nodes, topics, message types, and Python nodes.
+- [ROS 2 Message Types for a Robot](https://guides.dino.icu/guides/waypoint-ros2-message-types.md): Understand common ROS 2 message fields and populate them from Python.
+- [Run your first Go program](https://guides.dino.icu/guides/go-first-program.md): Create a Go module, write a Hello World program, and run or build it.
+- [Run your own Minecraft server](https://guides.dino.icu/guides/minecraft-server.md): Host your own Minecraft server with Paper and Docker Compose, and manage updates, backups, access, and plugins.
+- [Running a Club Fair Booth](https://guides.dino.icu/guides/club-fairs.md): What one club did at its school club fair, the pitch they used and what they learned.
+- [Running a Hack Camp](https://guides.dino.icu/guides/club-hack-camp.md): Plan and run a week long summer coding camp for younger students.
+- [Running a Project with Docker Compose](https://guides.dino.icu/guides/nest-docker.md): Install Docker on a Linux server and run your app with a compose file.
+- [Running a Sprig Workshop](https://guides.dino.icu/guides/running-a-sprig-workshop.md): Spice up your club meetings or hackathon with Sprig.
+- [Running an Event](https://guides.dino.icu/guides/guide-events-readme.md): How to run a Hack Club event, from planning through the day itself.
+- [Rust Improvement Engine (JavaScript browser extension)](https://guides.dino.icu/guides/widget-rust-improvement-engine.md): Build a JavaScript Chrome extension content script that replaces every Rust mention on a page with Blazing Fast.
+- [Rust: Build a Desktop App with egui](https://guides.dino.icu/guides/rust-egui-desktop-app.md): Make a to-do list desktop app in Rust and publish it with GitHub Releases.
+- [Rust: Build a Programming Language](https://guides.dino.icu/guides/rust-programming-language.md): Write a grammar with LALRPOP and a small interpreter for your own language in Rust.
+- [Rust: Build a Terminal UI with ratatui](https://guides.dino.icu/guides/rust-ratatui-tui.md): Build a GitHub pull request comment viewer that runs in your terminal.
+- [Rust: Build a Web Service with Axum](https://guides.dino.icu/guides/rust-axum-web-service.md): Build an authenticated HTTP API in Rust with Axum and SQLite.
+- [Rust: Your First Command Line Tool](https://guides.dino.icu/guides/rust-getting-started.md): Install Rust, learn the basics and build a terminal viewer for top Hacker News stories.
+- [Save the Hack Club Bank!](https://guides.dino.icu/guides/save-hack-club-bank.md): Badlo is back and this time the target is the Hack Club Bank. no money = no bounty! save the bank!
+- [Save your code with GitHub Desktop](https://guides.dino.icu/guides/battletown-github-desktop.md): Put a project on GitHub with buttons instead of the terminal.
+- [Scalable Snowman](https://guides.dino.icu/guides/scalable-snowman.md): Create your own scalable snowman using Python Turtle!
+- [Schematic best practices](https://guides.dino.icu/guides/hardware-codex-schematic-practices.md): This guide is based on the amazing video from EEVBLOG.
+- [Self-hosting](https://guides.dino.icu/guides/self-hosting.md): Self-hosting is the practice of running a website or service on a home server instead of a web hosting service outside of the administrator's own control.
+- [Self-hosting basics](https://guides.dino.icu/guides/cloudfall-self-hosting-basics.md): Set up a small home server with Docker Compose, reach it safely with Tailscale, and keep a separate backup.
+- [Serverless Contact Form](https://guides.dino.icu/guides/contact-form-serverless.md): Make a website “contact me” form using Netlify serverless functions.
+- [Set up a place to code](https://guides.dino.icu/guides/place-to-code.md): Pick the language your workshop uses and get from nothing to a running file, in the browser or on your own computer.
+- [Set up an ST7789 TFT display](https://guides.dino.icu/guides/fabricate-blare-firmware.md): Initialize an ST7789 TFT display with an ESP32-C3 in the Arduino IDE, then draw text and shapes on its screen.
+- [Set up Bash on Windows with WSL](https://guides.dino.icu/guides/set-up-bash-on-windows-with-wsl.md): Install WSL so you can write and run Bash scripts on a Windows PC without a virtual machine.
+- [Set up Git and push your first project](https://guides.dino.icu/guides/set-up-git-and-push-your-first-project.md): Install Git, make your first commit and push a project to GitHub.
+- [Set up Go](https://guides.dino.icu/guides/go-setup.md): Install Go and verify your toolchain on macOS, Windows or Linux.
+- [Set up Ubuntu for ROS 2](https://guides.dino.icu/guides/ubuntu-setup-for-ros.md): Install Ubuntu 24.04 tools and ROS 2 Jazzy on a development computer.
+- [Set up your first Minecraft mod](https://guides.dino.icu/guides/hackcraft-first-mod.md): Install IntelliJ, create a Fabric mod project, run it and commit it with Git.
+- [Setting up a compact HTML app](https://guides.dino.icu/guides/shrink-setting-up-data-uri-app.md): Set up an HTML project that builds a compact data URI with Terser.
+- [Setting up Spaces and Python](https://guides.dino.icu/guides/folktale-setting-up-spaces-and-python.md): Create a Hack Club Spaces coding environment and set up Python in its browser-based VS Code editor.
+- [Share Your Project So People Notice](https://guides.dino.icu/guides/share-your-project.md): Polish your repository, write a technical post and launch on Reddit and Hacker News.
+- [Shared Clipboard](https://guides.dino.icu/guides/shared-clipboard.md): Sync clipboards across devices using Go.
+- [Simple Calculator](https://guides.dino.icu/guides/react-calculator.md): Build a simple calculator with ReactJS.
+- [Sketch Together](https://guides.dino.icu/guides/collaborative-sketch.md): Make a drawing pad where people sketch together in real time, using p5.js.
+- [Slack app guide](https://guides.dino.icu/guides/pixl-260-slack.md): Build a Slack app that responds to your messages and commands.
+- [Slack Todo List](https://guides.dino.icu/guides/slack-todo-list.md): Make a todo list Slack bot with Node.js and Bolt.
+- [Smart Calculator](https://guides.dino.icu/guides/smart-calculator.md): Build a human-like calculator that responds to text prompts using Python.
+- [Snake Game](https://guides.dino.icu/guides/python-snake.md): The classic snake game recreated in Python.
+- [Software setup](https://guides.dino.icu/guides/software-setup.md): Get your computer ready to build, install GitHub Desktop, VS Code, and connect Hackatime, all from scratch.
+- [Some Assembly Required 1: How a CPU Works](https://guides.dino.icu/guides/some-assembly-required-how-a-cpu-works.md): What a CPU is, how it runs instructions and how it talks to the rest of the computer.
+- [Some Assembly Required 2: Number Systems and Logic](https://guides.dino.icu/guides/some-assembly-required-math.md): Decimal, binary, hexadecimal and boolean logic for low level programming.
+- [Some Assembly Required 3: Writing Assembly](https://guides.dino.icu/guides/some-assembly-required-writing-code.md): Data, registers and the core x86 instructions, from mov to functions and calling conventions.
+- [Some Assembly Required 4: Build an Uppercaser](https://guides.dino.icu/guides/some-assembly-required-uppercaser.md): Write a complete x86-64 assembly program that turns text into upper case.
+- [Sound Galaxy](https://guides.dino.icu/guides/sound-galaxy.md): Visualize sound by making particles move in a galaxy.
+- [Sourcing parts](https://guides.dino.icu/guides/hardware-codex-part-sourcing.md): Find electronic parts for your project, and compare the shops that sell them.
+- [Space Bar Games](https://guides.dino.icu/guides/space-game.md): Make two games where you press the space bar as fast as possible!
+- [SparkleTilt: Design a Digital Level PCB](https://guides.dino.icu/guides/sparkletilt-pcb.md): Build your own Arduino-compatible board that measures how far it is tilted and shows it with lights.
+- [Speak & Color Your Screen Outloud](https://guides.dino.icu/guides/speak-colors.md): Color your screen with your voice via speech recognition.
+- [Speech Recognition](https://guides.dino.icu/guides/speech-recognition.md): Create a speech recognition app with JavaScript.
+- [Spin The Wheel](https://guides.dino.icu/guides/spinning-wheel.md): Build a random picker spinning wheel using HTML, CSS, and JavaScript.
+- [Splatter Paint in Your Browser](https://guides.dino.icu/guides/splatter-paint.md): Crazy colorful splatter paint in your browser with Paper.js.
+- [Split Keyboard](https://guides.dino.icu/guides/split-keyboard.md): Make your own split keyboard, from the PCB to the case.
+- [Spotify Display - A Tutorial](https://guides.dino.icu/guides/spotify-display-a-tutorial.md): Build an ESP32 screen that shows what you are playing on Spotify, from CAD to code.
+- [Sprig Dodging Game](https://guides.dino.icu/guides/sprig-dodge.md): Dodge falling obstacles. Learn how to make it using Sprig!
+- [Sprig: build a Sokoban puzzle game](https://guides.dino.icu/guides/sprig-sokoban-tutorial.md): Finish a half written box pushing puzzle game step by step in the Sprig editor.
+- [Square Disarray with Blot](https://guides.dino.icu/guides/blot-square-disarray.md): Make a generative art grid of squares that grows more chaotic, in the Blot editor.
+- [Starting a hardware project](https://guides.dino.icu/guides/coral-starting-a-hardware-project.md): Sketch a hardware idea, plan its parts, organize its files, and test the build in small steps.
+- [Starting a software project](https://guides.dino.icu/guides/coral-starting-a-software-project.md): Plan and start a small software project, build its first version, and make it easy for someone else to try.
+- [Starting with Next.js](https://guides.dino.icu/guides/nextjs-starter.md): Meet React and Next.js by building a shopping list website.
+- [Stock Visualizer in Python](https://guides.dino.icu/guides/python-stock-viewer.md): Make a stock visualizer in Python and learn how to use web requests.
+- [Stopwatch](https://guides.dino.icu/guides/stopwatch.md): Build a simple stopwatch with HTML, CSS, & JavaScript.
+- [Storyboard Quickstart Guide](https://guides.dino.icu/guides/storyboard-quickstart-guide.md): Set up Ren'Py and GitHub, write branching dialogue, and export a visual novel to share.
+- [Storytelling 101](https://guides.dino.icu/guides/storytelling-101.md): Stuck on how to write your visual novel? Or maybe just looking for some guidance? Read this awesome guide by @yunfei covering storytelling from start to finish :)
+- [Student Sign-ups](https://guides.dino.icu/guides/guide-student-signups.md): How to get students to sign up for your Hack Club.
+- [Syncthing](https://guides.dino.icu/guides/stern-docs-syncthing.md): Keep folders in sync across your devices with Syncthing, peer to peer.
+- [Synth](https://guides.dino.icu/guides/synth.md): Make a synth pad with Tone.js.
+- [Tamagotchi CAD: Design the case](https://guides.dino.icu/guides/fallen-cad-design-the-case.md): Sketch a case around your Tamagotchi, cut holes for the battery and USB-C, and build the two halves in Onshape.
+- [Tamagotchi console: Enclosure](https://guides.dino.icu/guides/jolts-guides-tamagotchi-07-enclosure.md): Design a case to hold your Tamagotchi board and display.
+- [Tamagotchi console: Footprint fixes](https://guides.dino.icu/guides/jolts-guides-tamagotchi-04-footprint-fixes.md): Fix footprint mismatches before routing your Tamagotchi PCB.
+- [Tamagotchi console: Getting started](https://guides.dino.icu/guides/jolts-guides-tamagotchi-01-getting-started.md): Set up your tools and project for building a handheld Tamagotchi-style game.
+- [Tamagotchi console: Order your board](https://guides.dino.icu/guides/jolts-guides-tamagotchi-06-order-your-board.md): Export files and order your Tamagotchi PCB from a board house.
+- [Tamagotchi console: PCB layout](https://guides.dino.icu/guides/jolts-guides-tamagotchi-03-pcb-layout.md): Place and arrange the parts on the handheld Tamagotchi board.
+- [Tamagotchi console: Routing & DRC](https://guides.dino.icu/guides/jolts-guides-tamagotchi-05-routing.md): Route the traces of your Tamagotchi board and clear the design rule checks.
+- [Tamagotchi console: Schematic](https://guides.dino.icu/guides/jolts-guides-tamagotchi-02-schematic.md): Draw the schematic for a Tamagotchi-style handheld game console.
+- [Tamagotchi console: the full build](https://guides.dino.icu/guides/jolts-guides-tamagotchi-index.md): Build a handheld Tamagotchi-style game console, from schematic and PCB to enclosure.
+- [Tamagotchi firmware: Draw it and run it](https://guides.dino.icu/guides/fallen-firmware-draw-it-and-run-it.md): Turn pixel art into sprites for your pet, then put the first code on your board.
+- [Tamagotchi firmware: Make it react](https://guides.dino.icu/guides/fallen-firmware-make-it-react.md): Make your pet's stats fall over time, and let the buttons bring them back up.
+- [Tamagotchi firmware: Match the pins to your schematic](https://guides.dino.icu/guides/fallen-firmware-match-the-pins-to-your-schematic.md): Read the pin numbers from your schematic, so the code talks to the right parts.
+- [Tamagotchi firmware: Set up the Arduino IDE](https://guides.dino.icu/guides/fallen-firmware-set-up-the-arduino-ide.md): Install the Arduino IDE and get it ready for the board in your Tamagotchi.
+- [Tamagotchi firmware: Set up the pet](https://guides.dino.icu/guides/fallen-firmware-set-up-the-pet.md): Add the required includes and configure the display and pin constants.
+- [Tamagotchi: Customize your board](https://guides.dino.icu/guides/fallen-tamagotchi-customize-your-board.md): Add your own name and art to your Tamagotchi board, then look at it in 3D.
+- [Tamagotchi: Design the board](https://guides.dino.icu/guides/fallen-tamagotchi-design-the-board.md): Place the parts of your Tamagotchi on a PCB and connect them with traces.
+- [Tamagotchi: Draw the schematic](https://guides.dino.icu/guides/fallen-tamagotchi-draw-the-schematic.md): Draw the wiring diagram of your Tamagotchi in KiCad: the screen, buttons and battery.
+- [Tamagotchi: How to make your own Tamagotchi pet](https://guides.dino.icu/guides/fallen-tamagotchi-how-to-make-your-own-tamagotchi-pet.md): Design a real circuit board for your own Tamagotchi, with a screen, three buttons and a battery. No experience needed.
+- [Tamagotchi: Setup](https://guides.dino.icu/guides/fallen-tamagotchi-setup.md): Install KiCad and the part libraries you need to design your Tamagotchi's board.
+- [Tamagotchi: the whole build on one page](https://guides.dino.icu/guides/fallen-tamagotchi-tutorial.md): Design a Tamagotchi pet in one long page: schematic, PCB, files, fabrication and the case.
+- [Teachable Machine](https://guides.dino.icu/guides/teachable-machine.md): Easily get started with machine learning—no coding required.
+- [Teacher Sponsor and Space](https://guides.dino.icu/guides/guide-teacher-sponsor.md): How to find a teacher sponsor and a meeting space for your school Hack Club.
+- [Teaching Git at a Club Meeting](https://guides.dino.icu/guides/club-git-meeting.md): A meeting plan that gets club members committing and collaborating on GitHub.
+- [Teaching Kids to Code](https://guides.dino.icu/guides/club-teaching-kids-to-code.md): How to teach middle and elementary school students and run your first event for them.
+- [Temperature Monitor](https://guides.dino.icu/guides/temperature-monitor.md): Build a temperature monitor with Arduino.
+- [Terminal App Ideas](https://guides.dino.icu/guides/tty-ideas.md): A reference list of 30 terminal app project prompts, from a few hours to a bigger build.
+- [Test a high-altitude balloon payload](https://guides.dino.icu/guides/balloon-payload-testing.md): Check battery life, cold and drop survival before your payload flies.
+- [Text Adventure Game in Rust](https://guides.dino.icu/guides/rust-text-game.md): Make a text adventure game while writing your first Rust program!
+- [That Was Easy](https://guides.dino.icu/guides/that-was-easy.md): Make a website with buttons that play sounds.
+- [The Anicept Vex: my adventures with a CoreXY 3D Printer](https://guides.dino.icu/guides/the-anicept-vex-my-adventures-with-a-corexy-3d-printer.md): How one maker designed and built a CoreXY 3D printer, with the safety rules to follow first.
+- [The checklist for making mass produced pcbs](https://guides.dino.icu/guides/the-checklist-for-making-mass-produced-pcbs.md): So I've been charged with the amazing opportunity of making the badges for undercity.
+- [The Dawgshop](https://guides.dino.icu/guides/dawgshop.md): Dynamically modify your page with jQuery, dawg.
+- [The First Meeting](https://guides.dino.icu/guides/guide-first-meeting.md): How to run your club's first meeting, step by step.
+- [The Second Meeting](https://guides.dino.icu/guides/guide-second-meeting.md): How to run your club's second meeting, picking up where the first one left off.
+- [The Sprig toolkit](https://guides.dino.icu/guides/sprig-toolkit-reference.md): Every function for building tile games in the Sprig editor, with examples.
+- [Thunderstorm](https://guides.dino.icu/guides/thunderstorm.md): Make a thunderstorm in your browser.
+- [Tic Tac Toe](https://guides.dino.icu/guides/tic-tac-toe.md): Make the Classic Tic Tac Toe Game in Python.
+- [Todo App](https://guides.dino.icu/guides/full-stack-todo-app.md): Create a full-stack To-do App using React and Firebase.
+- [Tree Machine](https://guides.dino.icu/guides/tree-machine.md): Generate virtual trees with p5.
+- [Tribute](https://guides.dino.icu/guides/tribute.md): Make a fan page about something you love.
+- [Troubleshooting 101](https://guides.dino.icu/guides/hardware-codex-troubleshooting.md): You're going to run into a LOT of issues while working on your project!
+- [Tunes on JS](https://guides.dino.icu/guides/tunes.md): Make a piano for your web browser with Tone.js.
+- [Twine](https://guides.dino.icu/guides/twine.md): Build a text adventure game with Twine.
+- [Twitter Automation](https://guides.dino.icu/guides/selenium.md): Automate Everything from twitter login to posting a tweet!
+- [Two-sided boards and copper pours](https://guides.dino.icu/guides/solder-advanced-tutorial.md): Route on both sides of a PCB and fill the empty copper.
+- [Understand Messages, Parameters, and Launch Files](https://guides.dino.icu/guides/waypoint-ros2-messages-parameters-launch.md): Read ROS 2 message fields, configure node parameters with YAML, and start nodes with launch files.
+- [USB hub: ordering](https://guides.dino.icu/guides/macondo-docs-en-usb-hub-ordering.md): Run the DRC, then order your USB hub as an assembled PCBA from JLCPCB with the right color, finish, quantity, and BOM settings.
+- [USB hub: PCB](https://guides.dino.icu/guides/macondo-docs-en-usb-hub-pcb.md): Turn your schematic into a real board, place components in functional groups, route the data pairs, pour copper for power and ground, and add custom flair.
+- [USB hub: schematic](https://guides.dino.icu/guides/macondo-docs-en-usb-hub-schematics.md): Draw the schematic for your USB hub in EasyEDA, from placing the SL2.1S and connectors to wiring power, data, pull resistors, and decoupling caps.
+- [USB hub: start here](https://guides.dino.icu/guides/macondo-docs-en-usb-hub-index.md): Design your first custom USB hub PCB from scratch in EasyEDA, no electronics background needed. Start here to learn the EasyEDA editors before you build.
+- [Using Replicate Models](https://guides.dino.icu/guides/ai-docs-replicate.md): Call Replicate-hosted models through the Hack Club AI API with JavaScript and cURL examples.
+- [Using with Vercel AI SDK](https://guides.dino.icu/guides/ai-docs-using-with-vercel-ai-sdk.md): Connect the Vercel AI SDK to Hack Club AI by swapping in the OpenRouter provider and base URL.
+- [Venue Hunting](https://guides.dino.icu/guides/guide-venue.md): How to find and book a venue for your Hack Club event.
+- [Vigenere Cipher](https://guides.dino.icu/guides/vigenere-cipher.md): Make a cryptographic cipher with python.
+- [VR World](https://guides.dino.icu/guides/vr-worlds.md): Create your own VR World.
+- [Weather App](https://guides.dino.icu/guides/weather-app.md): Making a Weather App using HTML, CSS and JavaScript.
+- [Weather Grapher](https://guides.dino.icu/guides/weather-grapher.md): Graph the average temperature in any major city by using a Web API.
+- [Web Chat](https://guides.dino.icu/guides/web-chat.md): Make a personal chat server for you and your friends with WebSockets and Deno.
+- [Web Login](https://guides.dino.icu/guides/login-auth.md): Build a secure web login page using Firebase & JavaScript.
+- [Web Scraper](https://guides.dino.icu/guides/web-scraping.md): Build a simple web scraping application with Typescript, Axios, and Cheerio.
+- [Web Search for AI](https://guides.dino.icu/guides/ai-docs-web-search.md): Add real-time web search to an AI app using the Hack Club AI API.
+- [Website Mockup Generator](https://guides.dino.icu/guides/website-mockup-generator.md): Build a website mockup generator with HTML, CSS, and JS.
+- [Whackamole!](https://guides.dino.icu/guides/whackamole.md): Build your own whack-a-mole game for the browser.
+- [What is a container?](https://guides.dino.icu/guides/what-is-a-container.md): What is a container? This concept page will teach you about containers and provide a quick hands-on where you will run your first container.
+- [What Makes a Good Project?](https://guides.dino.icu/guides/torque-what-makes-a-good-project.md): Choose a specific hardware project idea and design it to be useful, distinctive, and buildable.
+- [What the JLCPCB order settings mean](https://guides.dino.icu/guides/jlcpcb-order-settings.md): Upload your Gerbers and understand each board and assembly option before you pay.
+- [WikiBot](https://guides.dino.icu/guides/wikibot.md): Build a WhatsApp bot with Twilio APIs, in 30 minutes 🕐
+- [Wire a 555 timer](https://guides.dino.icu/guides/timer-555-circuit.md): Learn the pins of the 555 timer and change how fast it oscillates.
+- [Wire a USB connector on your PCB](https://guides.dino.icu/guides/usb-connector-wiring.md): What the USB pins do, and how to get power from a USB-C port.
+- [Wireless split](https://guides.dino.icu/guides/twisted-docs-split-keyboard.md): Make your own wireless split keyboard.
+- [Workshop Days](https://guides.dino.icu/guides/guide-workshop-day.md): A suggested schedule and plan for a Hack Club workshop day.
+- [Write a Dockerfile for React and Express](https://guides.dino.icu/guides/dockerfile-react-express.md): A line by line Dockerfile for a React and Express app with SQLite or PostgreSQL.
+- [Write a Global Descriptor Table](https://guides.dino.icu/guides/bootos-global-descriptor-table.md): Build an x86 GDT entry by entry and understand what each bit does.
+- [Write a Krita Plugin in Python](https://guides.dino.icu/guides/krita-plugin.md): Script Krita with Python, add actions and a window, then package it as a plugin.
+- [Write a README and Markdown files](https://guides.dino.icu/guides/markdown-files.md): Explain what your project does, show how to try and run it, and use Markdown for clear READMEs and project journals.
+- [Write a README people read](https://guides.dino.icu/guides/stardance-great-readme.md): A structure for a project README, section by section, and the mistakes to avoid.
+- [Write a useful project devlog](https://guides.dino.icu/guides/carnival-devlog.md): Keep clear notes about what changed, what you tried, and what you learned while building.
+- [Write good git commits](https://guides.dino.icu/guides/stardance-good-git-commits.md): One change per commit, messages the next reader understands, and the mistakes worth avoiding.
+- [Writing a README](https://guides.dino.icu/guides/coral-writing-a-readme.md): What to put in a project README, with Markdown basics and a template to copy.
+- [Writing your first app](https://guides.dino.icu/guides/hackxpansion-first-app.md): Build an embedded Rust app with a Slint interface that reacts to button presses.
+- [Writing your first driver](https://guides.dino.icu/guides/hackxpansion-first-driver.md): Write a Rust driver for a hardware module and add it to the HackXpansion firmware.
+- [x86 CPU modes for OS developers](https://guides.dino.icu/guides/bootos-x86-cpu-modes.md): Compare real, protected, virtual 8086 and long mode, with code that switches between them.
+- [Your First Ship](https://guides.dino.icu/guides/your-first-ship.md): Quick workshop for club members to ship their first hack!
+- [Your first site, line by line](https://guides.dino.icu/guides/pixl-130-first-site.md): Build a small personal site from two files, and learn what every line of its HTML and CSS does.
+- [Your Game, on Sprig ... in a Flash!](https://guides.dino.icu/guides/sprig-upload.md): Upload your finished Sprig game so it runs on your physical Sprig console.
+
+## Optional
+
+- [Sitemap](https://guides.dino.icu/sitemap.xml)
+- [Source on GitHub](https://github.com/fazin-ahamed/hackclub-guides)

@@ -1,0 +1,5 @@
+dist/guides/api-canvas/index.html
+dist/api/v1/catalog.json
+dist/api/v1/guides/by-topic/web.json
+dist/api/v1/guides/api-canvas.json
+dist/api/v1/guides.json

@@ -1,0 +1,24 @@
+{
+  "apiVersion": "1.1.0",
+  "description": "Static, read-only catalog API for Hack Club Workshops.",
+  "openapi": "https://guides.dino.icu/api/v1/openapi.json",
+  "endpoints": {
+    "catalog": "https://guides.dino.icu/api/v1/catalog.json",
+    "guides": "https://guides.dino.icu/api/v1/guides.json",
+    "guide": "https://guides.dino.icu/api/v1/guides/{slug}.json",
+    "programs": "https://guides.dino.icu/api/v1/programs.json",
+    "program": "https://guides.dino.icu/api/v1/programs/{slug}.json",
+    "topics": "https://guides.dino.icu/api/v1/topics.json",
+    "topic": "https://guides.dino.icu/api/v1/topics/{slug}.json",
+    "programsByStatus": "https://guides.dino.icu/api/v1/programs/status/{status}.json",
+    "guidesByProgram": "https://guides.dino.icu/api/v1/guides/by-program/{slug}.json",
+    "guidesByTopic": "https://guides.dino.icu/api/v1/guides/by-topic/{slug}.json",
+    "searchIndex": "https://guides.dino.icu/api/v1/search-index.json",
+    "stats": "https://guides.dino.icu/api/v1/stats.json"
+  },
+  "legacy": {
+    "guides": "https://guides.dino.icu/api/guides.json",
+    "programs": "https://guides.dino.icu/api/programs.json",
+    "topics": "https://guides.dino.icu/api/topics.json"
+  }
+}
