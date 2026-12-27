@@ -1,0 +1,21 @@
+name: Link check
+on:
+  push:
+    branches: [link-check]
+permissions:
+  contents: write
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git checkout --orphan link-check-results
+          git rm -rq --cached .
+          git add -f results.json
+          git commit -qm "Link check results"
+          git push -f origin link-check-results
