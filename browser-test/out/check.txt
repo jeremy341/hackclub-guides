@@ -1,0 +1,6 @@
+
+> hackclub-guides@2.0.0 check
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully

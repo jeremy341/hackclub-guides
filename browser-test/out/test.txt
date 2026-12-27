@@ -1,0 +1,120 @@
+  duration_ms: 11.260277
+  type: 'test'
+  ...
+# Subtest: the pages kept from the old sites are built
+ok 8 - the pages kept from the old sites are built
+  ---
+  duration_ms: 0.677237
+  type: 'test'
+  ...
+# Subtest: the API lists what someone needs to run a workshop
+ok 9 - the API lists what someone needs to run a workshop
+  ---
+  duration_ms: 4.605676
+  type: 'test'
+  ...
+# Subtest: pictures in guides say how big they are
+ok 10 - pictures in guides say how big they are
+  ---
+  duration_ms: 516.366097
+  type: 'test'
+  ...
+# Subtest: a Markdown copy keeps the code samples whole
+ok 11 - a Markdown copy keeps the code samples whole
+  ---
+  duration_ms: 0.328853
+  type: 'test'
+  ...
+# Subtest: the search index covers every guide
+ok 12 - the search index covers every guide
+  ---
+  duration_ms: 0.338225
+  type: 'test'
+  ...
+# Subtest: moves the pictures and leaves code samples alone
+ok 13 - moves the pictures and leaves code samples alone
+  ---
+  duration_ms: 2837.859032
+  type: 'test'
+  ...
+# Subtest: takes several at once from a site, and never more than six
+ok 14 - takes several at once from a site, and never more than six
+  ---
+  duration_ms: 0.282429
+  type: 'test'
+  ...
+# Subtest: gets through a site that says slow down
+ok 15 - gets through a site that says slow down
+  ---
+  duration_ms: 0.192582
+  type: 'test'
+  ...
+# Subtest: stops asking a site that only says no, and leaves its pictures for the next run
+ok 16 - stops asking a site that only says no, and leaves its pictures for the next run
+  ---
+  duration_ms: 0.379684
+  type: 'test'
+  ...
+# Subtest: uploads the same picture once
+ok 17 - uploads the same picture once
+  ---
+  duration_ms: 0.296999
+  type: 'test'
+  ...
+# Subtest: finds a lost picture in the archive and notes one that is gone
+ok 18 - finds a lost picture in the archive and notes one that is gone
+  ---
+  duration_ms: 0.435961
+  type: 'test'
+  ...
+# Subtest: keeps a picture for the next run when the archive gives no answer
+ok 19 - keeps a picture for the next run when the archive gives no answer
+  ---
+  duration_ms: 0.319164
+  type: 'test'
+  ...
+# Subtest: names a picture after what it is, not after the script that sends it
+ok 20 - names a picture after what it is, not after the script that sends it
+  ---
+  duration_ms: 0.617852
+  type: 'test'
+  ...
+# Subtest: lets the CDN try when a site says no to us, and never keeps a web page
+ok 21 - lets the CDN try when a site says no to us, and never keeps a web page
+  ---
+  duration_ms: 1.153084
+  type: 'test'
+  ...
+# Subtest: moves the slides of a workshop, and keeps a poster for each YouTube video
+ok 22 - moves the slides of a workshop, and keeps a poster for each YouTube video
+  ---
+  duration_ms: 0.512425
+  type: 'test'
+  ...
+# Subtest: a second run asks only for what was left
+ok 23 - a second run asks only for what was left
+  ---
+  duration_ms: 3002.59698
+  type: 'test'
+  ...
+# Subtest: a full account stops the run, and it says what is left
+ok 24 - a full account stops the run, and it says what is left
+  ---
+  duration_ms: 194.734765
+  type: 'test'
+  ...
+# Subtest: a CDN that is busy for longer than the run may take is not a failure
+ok 25 - a CDN that is busy for longer than the run may take is not a failure
+  ---
+  duration_ms: 267.950089
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6376.645185

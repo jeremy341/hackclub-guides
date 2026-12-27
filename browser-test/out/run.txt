@@ -1,0 +1,25 @@
+home | Hack Club Workshops: free guides for coding, hardware and CAD | https://workshops.hackclub.com/
+beginner link -> http://localhost:4321/?level=beginner#guides 390 guides found
+guides | All Hack Club guides | Hack Club Workshops | https://workshops.hackclub.com/guides/
+count link -> http://localhost:4321/guides/
+list link -> http://localhost:4321/guides/blink/
+guide | Blink | Hack Club Workshops | https://workshops.hackclub.com/guides/blink/
+program | Hackpad | Hack Club Workshops | https://workshops.hackclub.com/ysws/hackpad/
+docs | Workshops docs | Hack Club Workshops | https://workshops.hackclub.com/docs/
+docs-api | Workshops API | Hack Club Workshops | https://workshops.hackclub.com/docs/api/
+search-docs | Search engines and assistants | Hack Club Workshops | https://workshops.hackclub.com/docs/website/search-engines-and-assistants/
+home-dark | Hack Club Workshops: free guides for coding, hardware and CAD | https://workshops.hackclub.com/
+phone-home | Hack Club Workshops: free guides for coding, hardware and CAD | https://workshops.hackclub.com/
+phone-guides | All Hack Club guides | Hack Club Workshops | https://workshops.hackclub.com/guides/
+phone-guide | Blink | Hack Club Workshops | https://workshops.hackclub.com/guides/blink/
+phone overflow / 0
+phone overflow /guides/ 0
+phone overflow /guides/blink/ 0
+/guides 308 /guides/
+/sitemap-index.xml 308 /sitemap.xml
+/llms.txt 200 
+/robots.txt 200 
+/api/v1/index.json 200 
+/jam/onboard-grant 308 /jam/onboard-grant/
+/blink 308 /blink/
+errors []
