@@ -1,0 +1,10 @@
+
+> hackclub-guides@2.0.0 check
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+src/lib/content.ts(119,71): error TS2304: Cannot find name 'SITE'.
+src/lib/content.ts(119,87): error TS2304: Cannot find name 'HOME'.
+src/lib/content.ts(119,129): error TS2304: Cannot find name 'SITE'.
+src/lib/embeds.ts(509,97): error TS2304: Cannot find name 'abs'.

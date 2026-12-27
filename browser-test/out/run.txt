@@ -1,0 +1,17 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4321/
+Call log:
+  - navigating to "http://localhost:4321/", waiting until "networkidle"
+
+    at shot (/home/runner/work/hackclub-guides/hackclub-guides/browser-test/run.mjs:12:66)
+    at /home/runner/work/hackclub-guides/hackclub-guides/browser-test/run.mjs:13:7 {
+  log: [
+    '  - navigating to "http://localhost:4321/", waiting until "networkidle"'
+  ],
+  name: 'Error'
+}
+
+Node.js v22.24.0

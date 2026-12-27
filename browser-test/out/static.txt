@@ -1,0 +1,18 @@
+
+> hackclub-guides@2.0.0 build:static
+> node scripts/build-static.mjs
+
+▲ Next.js 16.3.6 (Turbopack)
+✓ Running next.config.ts took 25ms
+- Experiments (use with caution):
+  · optimizePackageImports
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.5s
+  Running TypeScript ...
+src/lib/content.ts(119,71): error TS2304: Cannot find name 'SITE'.
+src/lib/content.ts(119,87): error TS2304: Cannot find name 'HOME'.
+src/lib/content.ts(119,129): error TS2304: Cannot find name 'SITE'.
+src/lib/embeds.ts(509,97): error TS2304: Cannot find name 'abs'.
+Failed to type check.
+

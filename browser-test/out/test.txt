@@ -1,0 +1,120 @@
+  location: '/home/runner/work/hackclub-guides/hackclub-guides/tests/site.test.mjs:113:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open '.next/server/app/md/guides/typescript-with-hono.md.body'"
+  code: 'ENOENT'
+  stack: |-
+    readFileSync (node:fs:440:20)
+    TestContext.<anonymous> (file:///home/runner/work/hackclub-guides/hackclub-guides/tests/site.test.mjs:114:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: the search index covers every guide
+not ok 12 - the search index covers every guide
+  ---
+  duration_ms: 0.156521
+  type: 'test'
+  location: '/home/runner/work/hackclub-guides/hackclub-guides/tests/site.test.mjs:118:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'public/pagefind/pagefind-entry.json'"
+  code: 'ENOENT'
+  stack: |-
+    readFileSync (node:fs:440:20)
+    TestContext.<anonymous> (file:///home/runner/work/hackclub-guides/hackclub-guides/tests/site.test.mjs:120:28)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: moves the pictures and leaves code samples alone
+ok 13 - moves the pictures and leaves code samples alone
+  ---
+  duration_ms: 2727.214339
+  type: 'test'
+  ...
+# Subtest: takes several at once from a site, and never more than six
+ok 14 - takes several at once from a site, and never more than six
+  ---
+  duration_ms: 0.225153
+  type: 'test'
+  ...
+# Subtest: gets through a site that says slow down
+ok 15 - gets through a site that says slow down
+  ---
+  duration_ms: 0.150522
+  type: 'test'
+  ...
+# Subtest: stops asking a site that only says no, and leaves its pictures for the next run
+ok 16 - stops asking a site that only says no, and leaves its pictures for the next run
+  ---
+  duration_ms: 0.224442
+  type: 'test'
+  ...
+# Subtest: uploads the same picture once
+ok 17 - uploads the same picture once
+  ---
+  duration_ms: 0.301195
+  type: 'test'
+  ...
+# Subtest: finds a lost picture in the archive and notes one that is gone
+ok 18 - finds a lost picture in the archive and notes one that is gone
+  ---
+  duration_ms: 0.28412
+  type: 'test'
+  ...
+# Subtest: keeps a picture for the next run when the archive gives no answer
+ok 19 - keeps a picture for the next run when the archive gives no answer
+  ---
+  duration_ms: 0.199535
+  type: 'test'
+  ...
+# Subtest: names a picture after what it is, not after the script that sends it
+ok 20 - names a picture after what it is, not after the script that sends it
+  ---
+  duration_ms: 0.319002
+  type: 'test'
+  ...
+# Subtest: lets the CDN try when a site says no to us, and never keeps a web page
+ok 21 - lets the CDN try when a site says no to us, and never keeps a web page
+  ---
+  duration_ms: 0.915324
+  type: 'test'
+  ...
+# Subtest: moves the slides of a workshop, and keeps a poster for each YouTube video
+ok 22 - moves the slides of a workshop, and keeps a poster for each YouTube video
+  ---
+  duration_ms: 0.412069
+  type: 'test'
+  ...
+# Subtest: a second run asks only for what was left
+ok 23 - a second run asks only for what was left
+  ---
+  duration_ms: 3197.346509
+  type: 'test'
+  ...
+# Subtest: a full account stops the run, and it says what is left
+ok 24 - a full account stops the run, and it says what is left
+  ---
+  duration_ms: 202.989618
+  type: 'test'
+  ...
+# Subtest: a CDN that is busy for longer than the run may take is not a failure
+ok 25 - a CDN that is busy for longer than the run may take is not a failure
+  ---
+  duration_ms: 275.842453
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 15
+# fail 10
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6475.047013
