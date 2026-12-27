@@ -1,0 +1,33 @@
+# Temporary: runs the Build workflow's steps for both builds. Lives only on the remove-weak-guides-test branch.
+name: Removal test
+on:
+  push:
+    branches: [remove-weak-guides-test]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      SITE_URL: https://guides.dino.icu
+    strategy:
+      fail-fast: false
+      matrix:
+        script: [build, 'build:static']
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run check
+      - run: npm run ${{ matrix.script }}
+      - run: npm test
+      - if: matrix.script == 'build'
+        run: |
+          cat > show.mjs <<'E'
+          import { readFileSync } from 'node:fs';
+          import { oldAddresses } from './src/lib/old-addresses.mjs';
+          const g = JSON.parse(readFileSync('.next/server/app/api/v1/guides.json.body','utf8')).guides;
+          console.log('GUIDES', g.length);
+          for (const r of oldAddresses()) if (/^.(control_an_led|hcload|kahoot|minecraft_modding|personal_website_2|preface|selenium|your_first_ship)$/.test(r.source)) console.log('OLD', r.source, r.destination);
+          E
+          node show.mjs
